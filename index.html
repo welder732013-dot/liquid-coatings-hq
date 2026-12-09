@@ -1,0 +1,1505 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Liquid Coatings LLC operations dashboard"><title>Liquid Coatings HQ</title><style>@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap');:root{color-scheme:dark;--bg:#0c1420;--panel:#142131;--line:#2a3b50;--text:#f0f5fb;--muted:#a8bbd0;--accent:#83e1fc;--ink:#091a27}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}aside{background:#101c2b;border-right:1px solid var(--line);padding:26px 17px;display:flex;flex-direction:column;gap:30px;position:sticky;top:0;height:100vh;overflow:auto}a{color:var(--accent);text-underline-offset:4px}.brand{display:flex;gap:11px;align-items:center;color:var(--text);text-decoration:none;font-weight:800;font-size:14px}.brand b{display:grid;place-items:center;width:43px;height:43px;border:1px solid #6ed1ee;border-radius:9px;color:var(--accent);font-size:21px}.brand small{display:block;color:var(--muted);letter-spacing:.14em;margin-top:3px;font-size:10px}nav{display:grid;gap:4px}nav a{color:var(--muted);padding:9px 10px;border-radius:7px;font-size:14px;text-decoration:none;display:flex;align-items:center;gap:10px}nav a[aria-current=page],nav a:hover{background:#21364b;color:var(--accent)}.symbol{font-size:1.15rem;width:1.35rem;text-align:center;color:var(--accent)}footer{margin-top:auto;color:var(--muted);font-size:13px;line-height:1.65}main{min-width:0;padding:0 32px 45px}header{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:69px;border-bottom:1px solid var(--line);margin-bottom:24px;color:var(--muted);font-size:14px}.view{max-width:1260px;margin:auto}h1,h2,h3,p{margin-top:0}h1{font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(2.7rem,6vw,4.5rem);line-height:1;margin-bottom:14px}h2{font-size:1.45rem}h3{font-size:1.13rem}p{color:var(--muted);line-height:1.55}small{font-weight:700}.hero{padding:45px 35px;display:flex;align-items:center;min-height:280px;border:1px solid #33546b;border-radius:15px;background:linear-gradient(90deg,#142b40 12%,#163751b8 55%,#0d223485),repeating-linear-gradient(124deg,#233e52 0 60px,#244057 60px 62px);overflow:hidden}.hero small{color:var(--accent);letter-spacing:.16em}.hero h1{font-size:clamp(3.5rem,8vw,6rem);margin:9px 0}.hero p{font-size:1.1rem;color:#c9dbea}.sectionhead,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 0 13px}.sectionhead h2{margin:0}.actions{justify-content:flex-start}.sectionhead span{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card,.panel,details{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:19px;margin:0 0 13px}.cards .card{margin:0}.card-link{display:block;color:var(--text);text-decoration:none}.card-link:hover{border-color:var(--accent);background:#192e42}.card h3{margin:10px 0 5px}.card p{margin:0;font-size:.94rem}.panel p:last-child{margin-bottom:0}button,.primary{display:inline-flex;align-items:center;justify-content:center;min-height:41px;border:1px solid #46627d;color:var(--text);background:#21374b;border-radius:7px;padding:8px 14px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}.primary{background:var(--accent);color:var(--ink);border-color:var(--accent)}button:hover,.primary:hover{filter:brightness(1.12)}:focus-visible{outline:3px solid #f7c86d;outline-offset:2px}label{display:grid;gap:5px;color:#d8e6f3;font-size:.925rem}input,textarea{background:#0b1725;color:var(--text);border:1px solid #47607a;border-radius:7px;padding:9px;font:inherit;min-width:0;width:100%}textarea{resize:vertical}.fields,.inline{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:13px}.fields label,.inline label{flex:1 1 145px}form>label{margin-bottom:12px}#property-map{border:0;width:100%;height:450px;border-radius:10px}.check{display:flex;align-items:flex-start;gap:9px;padding:8px 0}.check input{width:auto;margin-top:4px;accent-color:#72cdef}summary{cursor:pointer;font-weight:700}details p{margin:12px 0 0}.flag{color:#ffcf7f;font-weight:700}.good{color:#92e6b4;font-weight:700}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:9px;border-bottom:1px solid var(--line);white-space:nowrap}#weather-status,#crm-status,#work-status{margin-top:12px;color:var(--muted)}#choices button{margin:8px 8px 0 0}.note{padding-top:8px}.card a:not(.card-link){display:inline-block;margin-top:10px}[hidden]{display:none!important}@media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:730px){body{display:block}aside{position:static;height:auto;gap:13px;padding:12px}nav{display:flex;overflow:auto;white-space:nowrap}aside footer{display:none}main{padding:0 14px 28px}header{min-height:48px;margin-bottom:16px}.hero{padding:22px;min-height:215px}.card,.panel,details{padding:14px}}@media(max-width:420px){.cards{grid-template-columns:1fr}}
+select{background:#0b1725;color:var(--text);border:1px solid #47607a;border-radius:7px;padding:9px;font:inherit;width:100%}.fields textarea{min-height:65px}.tool-record img{width:145px;height:105px;object-fit:cover;border-radius:7px}.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:15px}.calendar-day{min-height:65px;border:1px solid var(--line);padding:5px;overflow-wrap:anywhere;font-size:.83rem}.calendar-day button{display:block;padding:4px;min-height:0;font-size:.72rem;text-align:left;width:100%;margin-top:4px}.calendar-header{text-align:center;color:var(--muted);font-size:.78rem}.compare-stage{position:relative;overflow:hidden;background:#0b1725;margin-bottom:10px}.compare-stage img{display:block;width:100%}.compare-stage #after-preview{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 50% 0 0)}#compare-divider{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;pointer-events:none}#concept-canvas{display:block;width:100%;height:auto;cursor:crosshair}.training-tabs button[aria-pressed=true]{background:var(--accent);color:var(--ink)}@media(max-width:510px){.calendar-day{min-height:52px;font-size:.72rem}.calendar-day button{font-size:.64rem}}
+</style></head><body>
+<aside><a class="brand" href="#home"><b>LC</b><span>LIQUID COATINGS<small>OPERATIONS HQ</small></span></a><nav aria-label="HQ tools" id="nav"></nav><footer>Liquid Coatings LLC<br>Maryland operations</footer></aside>
+<main><header><div id="crumb">Operations / Overview</div><time id="today"></time></header>
+<section id="home" class="view"><div class="hero"><div><small>LIQUID COATINGS LLC</small><h1>Operations HQ</h1><p>Find leads, price work, and plan the crew’s week.</p><a class="primary" href="#weather">Check job weather</a></div></div><div class="sectionhead"><h2>Tools</h2><span id="week-progress"></span></div><div id="cards" class="cards"></div></section>
+<section id="weather" class="view" hidden><h1>Weather score</h1><p>Check an hourly forecast for a property and work window.</p><div class="panel"><form id="weather-form"><div class="fields"><label>Town and state, or ZIP<input name="place" value="Annapolis, MD" required></label><label>Site date and start time<input type="datetime-local" name="start" required></label><label>Work hours<input type="number" name="hours" min="1" max="12" value="3" required></label><label>Hours after work to check<input type="number" name="after" min="0" max="48" value="12" required></label></div><button class="primary">Check forecast</button></form><div id="weather-status" role="status"></div><div id="choices"></div></div><div id="weather-results"></div><details><summary>How the scores work</summary><p>The score starts at 100 and deducts 25 for each failed weather check. Any failed check gives a Hold. Forecasts cover air temperature, precipitation and wind. Surface conditions, material limits, and cure time require a field check. Set the post-work window to the product’s required dry time.</p></details><p><a href="#rwis">Check pavement temperature with Maryland RWIS</a></p><p><a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather data from Open-Meteo</a></p></section>
+<section id="rwis" class="view" hidden><h1>Maryland RWIS pavement temperature</h1><p>Look up a Maryland CHART station near the job, then enter its observed pavement temperature and reading time. Check the job surface separately.</p><div class="actions"><a class="primary" href="https://chart.maryland.gov/LocalWeatherData/GetWeatherStationData" target="_blank" rel="noopener noreferrer">Open Maryland CHART station readings</a><a href="#weather">Open Weather Score</a></div><div class="panel"><form id="rwis-form"><div class="fields"><label>Station or roadway<input name="station" required maxlength="100"></label><label>Observation time (Maryland)<input name="observed" type="datetime-local" required></label><label>Pavement temperature (°F)<input name="temp" type="number" min="-60" max="200" step="any" required></label><label>Product minimum pavement temperature (°F)<input name="minimum" type="number" min="-60" max="200" step="any" required></label></div><button class="primary">Compare temperatures</button></form><p id="rwis-result" role="status"></p></div></section><section id="properties" class="view" hidden><h1>Property research</h1><p>Search a property, inspect the satellite view, then open the same location in Google Earth for a closer look.</p><div class="panel"><form id="property-form" class="inline"><label>Property address<input name="address" placeholder="Street address, city, state" required></label><button class="primary">Search satellite map</button></form><div id="map-action"></div><iframe id="property-map" title="Google Maps satellite view" hidden loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></section>
+<section id="training" class="view" hidden><h1>Video training</h1><p>Pick a topic to find field demonstrations and equipment training.</p><div id="training-cards" class="cards"></div></section>
+<section id="manual" class="view" hidden><h1>Tool manuals</h1><div id="manual-list"></div></section>
+<section id="growth" class="view" hidden><h1>Weekly growth playbook</h1><p>Build a repeatable pipeline for Liquid Coatings. Progress saves in this browser for each Monday-start week.</p><div class="panel"><label>Choose a week<input type="date" id="growth-week"></label><p id="growth-progress" role="status"></p><div id="growth-list"></div></div></section>
+<section id="work" class="view" hidden><h1>Jobber work playbook</h1><p>Review this week’s jobs in Jobber, then track execution here by job number.</p><div class="actions"><a class="primary" href="https://secure.getjobber.com/" target="_blank" rel="noopener">Open Jobber</a></div><div class="panel"><form id="work-form" class="inline"><label>Job number<input name="number" maxlength="40" required></label><label>Property or job name<input name="title" maxlength="120" required></label><label>Scheduled date<input type="date" name="date" required></label><button class="primary">Track job</button></form><p id="work-status" role="status"></p></div><div id="work-list"></div></section>
+<section id="crm" class="view" hidden><h1>Jobber CRM handoff</h1><p class="flag">Live sync disconnected</p><p>Queue qualified leads from your Lead Desk, then copy details into Jobber. Use the Jobber record ID to track completed handoffs.</p><div class="panel"><form id="crm-form"><div class="fields"><label>First name<input name="first"></label><label>Last name<input name="last"></label><label>Company<input name="company"></label><label>Email<input type="email" name="email"></label><label>Phone<input type="tel" name="phone"></label><label>Property address<input name="address"></label></div><label>Scope or follow-up notes<textarea name="notes"></textarea></label><button class="primary">Queue lead</button></form><p id="crm-status" role="status"></p></div><div class="actions"><button id="crm-export">Export queue CSV</button><a href="https://secure.getjobber.com/" target="_blank" rel="noopener">Open Jobber</a></div><div id="crm-list"></div></section>
+<section id="daily-log" class="view" hidden><h1>Daily job log</h1><p>Record production, site conditions, crew activity, and photos.</p><div id="daily-log-tool"></div></section>
+<section id="materials" class="view" hidden><h1>Materials calculator</h1><p>Enter coverage from the product label or supplier. Quantities are rounded up for purchasing.</p><div class="panel"><form id="materials-form"><div class="fields"><label>Service<select name="service"><option>Sealcoating</option><option>Line striping</option><option>Crack sealing</option><option>Asphalt paving</option><option>Sport court coating</option></select></label><label id="material-quantity-label">Area (sq ft)<input name="quantity" type="number" min=".01" step="any" required></label><label id="material-coverage-label">Coverage (sq ft/gal)<input name="coverage" type="number" min=".001" step="any" required></label><label id="material-coats-label">Coats<input name="coats" type="number" min="1" max="20" value="1" required></label><label>Waste allowance (%)<input name="waste" type="number" min="0" max="100" step="any" value="10" required></label><label>Cost per unit ($)<input name="price" type="number" min="0" step=".01"></label></div><button class="primary">Calculate materials</button></form><p id="materials-result" role="status"></p></div></section>
+<section id="support" class="view" hidden><h1>AI question support</h1><p>Build a question with Liquid Coatings context, then open ChatGPT to get an answer.</p><div class="panel"><form id="support-form"><label>Topic<select name="topic"><option>Using HQ</option><option>Field troubleshooting</option><option>Estimating and pricing</option><option>Customer communication</option><option>Equipment</option></select></label><label>Your question<textarea name="question" required></textarea></label><button class="primary">Prepare question</button></form><div id="support-results" hidden><label>Prompt<textarea id="support-prompt" rows="6"></textarea></label><div class="actions"><button type="button" id="copy-question">Copy question</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a></div><p id="support-status" role="status"></p></div></div></section>
+<section id="maintenance" class="view" hidden><h1>Property maintenance calendar</h1><p>Track site visits and recurring service dates for each property.</p><div class="panel"><label>Calendar month<input id="maintenance-month" type="month"></label><div id="maintenance-grid" class="calendar-grid"></div></div><div id="maintenance-tool"></div></section>
+<section id="profit" class="view" hidden><h1>Job profit tracker</h1><p>Compare job income against worker pay, materials, and billing costs.</p><div id="profit-summary" class="panel" role="status"></div><div id="profit-tool"></div></section>
+<section id="marketing" class="view" hidden><h1>Marketing studio</h1><p>Build editable ads, outreach emails, social posts, flyers, and follow-ups.</p><div class="panel"><form id="marketing-form"><div class="fields"><label>Format<select name="format"><option>Social post</option><option>Short ad</option><option>Outreach email</option><option>Flyer copy</option><option>Quote follow-up</option></select></label><label>Service<input name="service" placeholder="Parking lot striping" required></label><label>Audience<input name="audience" placeholder="Maryland property managers" required></label><label>Service area<input name="area" value="Maryland" required></label></div><label>Offer or project detail<input name="offer" placeholder="Optional"></label><label>Contact or call to action<input name="action" value="Request a site walkthrough and estimate." required></label><button class="primary">Build draft</button></form><div id="marketing-results" hidden><label>Editable draft<textarea id="marketing-draft" rows="9"></textarea></label><div class="actions"><button id="copy-marketing">Copy draft</button><button id="download-marketing">Download draft</button></div><p id="marketing-status" role="status"></p></div></div><div class="panel" id="facebook-builder"><h2>Facebook business post</h2><form id="facebook-form"><div class="fields"><label>Post type<select name="kind"><option>Service spotlight</option><option>Project highlight</option><option>Seasonal reminder</option></select></label><label>Service<input name="service" value="Parking lot line striping" required maxlength="100"></label><label>Service area<input name="area" value="Maryland" required maxlength="100"></label><label>Optional job photo<input type="file" id="facebook-photo" accept="image/*"></label></div><label>Job details or offer<textarea name="detail" maxlength="600"></textarea></label><label>Call to action<input name="action" value="Message Liquid Coatings LLC to schedule a site walkthrough." required maxlength="180"></label><button class="primary">Create Facebook post</button></form><div id="facebook-preview" hidden><h3>Review your post</h3><label>Editable caption<textarea id="facebook-caption" rows="8"></textarea></label><img id="facebook-image" alt="Preview of selected Facebook photo" style="max-width:100%;max-height:340px;object-fit:contain" hidden><div class="actions"><button id="facebook-copy">Copy caption</button><a class="primary" href="https://business.facebook.com/" target="_blank" rel="noopener noreferrer">Open Meta Business Suite</a></div><p>Choose your Liquid Coatings Page, select Create post, paste the caption and attach the original photo. Select Publish when ready.</p><p id="facebook-status" role="status"></p></div></div></section>
+<section id="comparison" class="view" hidden><h1>Before and after</h1><p>Compare two photos, or mark the pavement on the original and generate a sealcoating concept.</p><div class="panel"><div class="fields"><label>Before photo<input id="before-photo" type="file" accept="image/*"></label><label>After photo (optional)<input id="after-photo" type="file" accept="image/*"></label></div><p id="comparison-status" role="status"></p><div id="concept-editor" hidden><p>Tap at least three points around the pavement you want to darken.</p><canvas id="concept-canvas" role="img" aria-label="Pavement selection on the before photo"></canvas><div class="actions"><button id="concept-clear">Reset points</button><button class="primary" id="concept-make">Generate sealcoat concept</button></div></div><div id="comparison-result" hidden><div class="compare-stage"><img id="before-preview" alt="Before"><img id="after-preview" alt="After"><span id="compare-divider"></span></div><label>Reveal after image<input id="compare-slider" type="range" min="0" max="100" value="50"></label><div class="actions"><a id="download-concept" download="liquid-coatings-sealcoat-concept.png" hidden>Download concept</a></div></div></div></section>
+<section id="equipment" class="view" hidden><h1>Equipment and inspections</h1><p>Track what you own, what you owe, and the most recent inspection for each item.</p><div id="equipment-summary" class="panel"></div><div id="equipment-tool"></div></section>
+<section id="lead-desk" class="view" hidden><iframe title="lead-desk" style="width:100%;height:80vh;border:0" srcdoc="<!doctype html>
+<html lang=&quot;en&quot;><meta charset=&quot;utf-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;><title>Liquid Coatings | Lead Desk</title>
+<style>
+:root{font:16px/1.5 system-ui;color:#e8eef7;background:#0b1421;color-scheme:dark;--line:#293a4c;--muted:#aebed0;--accent:#6cdef4}*{box-sizing:border-box}body{margin:0}header,main{padding:24px max(24px,calc((100vw - 1300px)/2))}header{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:center;background:#101e30}.brand{font-weight:800;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font-weight:500}h1{font-size:clamp(2rem,5vw,4.2rem);margin:0;letter-spacing:-.055em;line-height:1.1}h2{margin:0 0 12px;font-size:1.24rem}p{margin:8px 0 14px;color:var(--muted)}button,input,select,textarea{font:inherit;color:inherit;background:#101e30;border:1px solid var(--line);border-radius:8px;padding:9px 12px}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.5;cursor:wait}.primary{background:var(--accent);color:#08202d;border-color:transparent}a{color:var(--accent)}.hero{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:24px;padding:26px 0 32px}.check,.panel,dialog{background:#142235;border:1px solid var(--line);border-radius:14px;padding:20px}.checks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.checks strong{font-size:1.5rem;display:block}.checks small,.muted{color:var(--muted)}.territories{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:8px;margin-bottom:18px}.territories button{text-align:left}.territories small{display:block;color:var(--muted)}[aria-pressed=&quot;true&quot;]{border-color:var(--accent);color:var(--accent)}.toolbar,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.toolbar{margin:10px 0}.toolbar input{min-width:180px;flex:1}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;min-width:685px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.85rem;color:var(--muted)}dialog{width:min(840px,calc(100vw - 24px));max-height:90vh;margin:auto;color:inherit}dialog::backdrop{background:#000a}form{margin:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:grid;gap:5px}textarea{min-height:80px;resize:vertical}input,textarea,select{min-width:0;width:100%}.toolbar select{width:auto}.wide{grid-column:1/-1}.photos img{width:100%;max-height:180px;object-fit:contain;background:#0b1421}.top{display:flex;align-items:center;justify-content:space-between;gap:8px}.top button{flex-shrink:0}.chip{color:#c5edf5;background:#173b49;padding:3px 9px;border-radius:30px;white-space:nowrap;font-size:.85rem}.error{color:#ffb7a9}.hero p{max-width:57ch}@media(max-width:670px){.hero,.grid{grid-template-columns:1fr}.wide{grid-column:auto}header,main{padding:16px}}
+#previewBody article{background:white;color:#18293c;padding:20px;border-radius:10px;margin-top:14px}#previewBody article img{display:block;max-width:100%;max-height:420px;object-fit:contain}#previewBody article p{color:inherit;white-space:pre-wrap}.draft-row{padding:14px 0;border-top:1px solid var(--line)}[hidden]{display:none!important}</style>
+<header><div class=&quot;brand&quot;>LIQUID COATINGS LLC<small>Anne Arundel County, Maryland</small></div><button id=&quot;settings&quot;>Company settings</button></header>
+<main>
+<section class=&quot;hero&quot;><div><h1>Parking Lot Lead Desk</h1><p>Find commercial lots, review the pavement, and prepare a before-and-after email for the property manager.</p></div><div class=&quot;check&quot;><h2>Daily check-in</h2><div id=&quot;counts&quot; class=&quot;checks&quot;></div><p id=&quot;next&quot;></p></div></section>
+<nav class=&quot;actions&quot; aria-label=&quot;Lead Desk views&quot; style=&quot;margin-bottom:18px&quot;><button id=&quot;pipelineTab&quot; aria-pressed=&quot;true&quot;>Lead pipeline</button><button id=&quot;draftTab&quot; aria-pressed=&quot;false&quot;>Drafts <span id=&quot;draftCount&quot;></span></button></nav><div id=&quot;pipelineView&quot;><h2>Research territories</h2><div id=&quot;territories&quot; class=&quot;territories&quot;></div>
+<section class=&quot;panel&quot;><div class=&quot;top&quot;><h2>Lead pipeline</h2><button class=&quot;primary&quot; id=&quot;add&quot;>Add lead</button></div>
+<div class=&quot;toolbar&quot;><input id=&quot;filter&quot; aria-label=&quot;Filter leads&quot; placeholder=&quot;Filter by ZIP, property or address&quot;><select id=&quot;statusFilter&quot; aria-label=&quot;Filter by stage&quot;></select><button id=&quot;export&quot;>Export backup</button><button id=&quot;restore&quot;>Restore backup</button><input hidden type=&quot;file&quot; id=&quot;import&quot; accept=&quot;.json&quot;></div>
+<div class=&quot;actions&quot;><input id=&quot;zip&quot; style=&quot;max-width:180px&quot; inputmode=&quot;numeric&quot; maxlength=&quot;5&quot; placeholder=&quot;Search ZIP&quot; aria-label=&quot;Search ZIP&quot;><button id=&quot;scan&quot;>Find mapped lots</button><span class=&quot;muted&quot;>© <a href=&quot;https://www.openstreetmap.org/copyright&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>OpenStreetMap contributors</a></span></div><p id=&quot;scanStatus&quot; role=&quot;status&quot;></p>
+<div class=&quot;scroll&quot;><table><thead><tr><th>Property</th><th>Stage</th><th>Source and map</th><th></th></tr></thead><tbody id=&quot;rows&quot;></tbody></table></div></section>
+</div><section class=&quot;panel&quot; id=&quot;draftView&quot; hidden><h2>Drafts ready to send</h2><p>Review the recipient, subject, logo and both photos before sending.</p><div id=&quot;draftList&quot;></div></section></main>
+<dialog id=&quot;leadDialog&quot;><form id=&quot;leadForm&quot;><div class=&quot;top&quot;><h2 id=&quot;leadTitle&quot;>Lead review</h2><button type=&quot;button&quot; data-close=&quot;leadDialog&quot;>Close</button></div><div class=&quot;grid&quot;>
+<label>Property name<input required name=&quot;name&quot; maxlength=&quot;160&quot;></label><label>ZIP code<input name=&quot;zip&quot; pattern=&quot;[0-9]{5}&quot; required></label><label class=&quot;wide&quot;>Site address or coordinates<input required name=&quot;address&quot;></label>
+<label>Public property listing<input name=&quot;source&quot; type=&quot;url&quot;></label><label>Public management contact page<input name=&quot;contactUrl&quot; type=&quot;url&quot;></label><label>Manager or referral contact<input name=&quot;manager&quot;></label><label>Verified business email<input name=&quot;email&quot; type=&quot;email&quot;></label>
+<label>Stage<select name=&quot;stage&quot; id=&quot;stage&quot;></select></label><label>Service to discuss<select name=&quot;service&quot;><option>Sealcoating and line striping</option><option>Line striping</option><option>Sealcoating</option><option>Pothole repair</option><option>Sealcoating, line striping and pothole repair</option></select></label>
+<label>Follow-up date<input name=&quot;followup&quot; type=&quot;date&quot;></label><label>Site review notes<textarea name=&quot;notes&quot; placeholder=&quot;Record image date and findings from your site visit&quot;></textarea></label>
+<label>Original photo<input id=&quot;before&quot; type=&quot;file&quot; accept=&quot;image/jpeg,image/png,image/webp&quot;></label><label>AI concept image<input id=&quot;after&quot; type=&quot;file&quot; accept=&quot;image/jpeg,image/png,image/webp&quot;></label>
+<div class=&quot;wide photos grid&quot; id=&quot;photos&quot;></div><label class=&quot;wide&quot; style=&quot;display:block&quot;><input style=&quot;width:auto&quot; type=&quot;checkbox&quot; name=&quot;rights&quot;> We have permission to use the original and concept image in this email.</label>
+<label class=&quot;wide&quot;>Email draft<textarea id=&quot;draft&quot; rows=&quot;13&quot;></textarea></label>
+</div><p id=&quot;leadMessage&quot; role=&quot;status&quot;></p><div class=&quot;actions&quot;><button class=&quot;primary&quot;>Save lead</button><button type=&quot;button&quot; id=&quot;hqHandoff&quot;>Queue in HQ</button><button type=&quot;button&quot; id=&quot;prompt&quot;>Copy AI photo prompt</button><button type=&quot;button&quot; id=&quot;redraft&quot;>Build email draft</button><button type=&quot;button&quot; id=&quot;queueDraft&quot;>Save to Drafts</button><button type=&quot;button&quot; id=&quot;eml&quot;>Download branded email</button><button type=&quot;button&quot; id=&quot;gmail&quot;>Open Gmail draft</button></div>
+</form></dialog>
+<dialog id=&quot;previewDialog&quot;><div class=&quot;top&quot;><h2>Review email</h2><button type=&quot;button&quot; data-close=&quot;previewDialog&quot; id=&quot;previewClose&quot;>Close</button></div><div id=&quot;previewBody&quot;></div><p role=&quot;status&quot; id=&quot;sendStatus&quot;></p><div class=&quot;actions&quot;><button id=&quot;editPreview&quot;>Edit draft</button><button class=&quot;primary&quot; id=&quot;sendNow&quot;>Send email</button></div></dialog><dialog id=&quot;settingsDialog&quot;><form id=&quot;settingsForm&quot;><div class=&quot;top&quot;><h2>Company settings</h2><button type=&quot;button&quot; data-close=&quot;settingsDialog&quot;>Close</button></div><div class=&quot;grid&quot;>
+<label>Sender name<input name=&quot;sender&quot; required></label><label>Business phone<input name=&quot;phone&quot; required></label><label>Business email<input name=&quot;email&quot; type=&quot;email&quot;></label><label>Website<input name=&quot;website&quot; type=&quot;url&quot;></label><label class=&quot;wide&quot;>Business postal address<input name=&quot;postal&quot; placeholder=&quot;Street address, PO box, or registered private mailbox&quot;></label>
+<label class=&quot;wide&quot;>Company logo<input id=&quot;logo&quot; type=&quot;file&quot; accept=&quot;image/jpeg,image/png,image/webp&quot;></label><div class=&quot;photos&quot; id=&quot;logoPreview&quot;></div></div><p id=&quot;settingsMsg&quot; role=&quot;status&quot;></p><button class=&quot;primary&quot;>Save settings</button></form></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const territories=[
+ ['Annapolis / Parole','21401 21403 21409'],['Glen Burnie / Pasadena','21060 21061 21122'],['Severna Park / Arnold','21146 21012 21108'],['Odenton / Crofton','21113 21054 21114 21144'],['South County','21037 21035 20751 20758 20764 20776 20778'],['Hanover / Jessup','21076 20794 20724 21077'],['Linthicum / Brooklyn Park','21090 21225 21226 21240']
+].map(([name,zips])=>({name,zips:zips.split(' ').filter(z=>/^\d{5}$/.test(z))}));
+const stages=['New prospect','Needs site review','Contact verified','Draft ready','Sent','Replied','Quoted','Closed','Do not contact'];
+const defaultCompany={sender:'Craig Varva',phone:'443-510-3696',email:'',website:'',postal:'',logo:''};
+const seed=[[&quot;Annapolis Town Center&quot;,&quot;1906 Towne Centre Blvd, Annapolis, MD 21401&quot;,&quot;https://annapolistowncenter.com/contact/&quot;,&quot;Management office 410-573-9050&quot;],[&quot;Festival at Riva&quot;,&quot;2323 Forest Dr, Annapolis, MD 21401&quot;,&quot;https://members.annearundelchamber.org/list/member/festival-at-riva-annapolis-1850&quot;,&quot;Rappaport leasing&quot;],[&quot;Glen Burnie Crossing&quot;,&quot;81–93 Dover Road, Glen Burnie, MD 21060&quot;,&quot;https://sjpi.com/properties/maryland/flex/glen-burnie-crossing&quot;,&quot;Keenan Wilkinson, St. John Properties&quot;,&quot;https://sjpi.com/tenant-services/property-management-contacts&quot;],[&quot;Lakeshore Plaza&quot;,&quot;4103–4211 Mountain Road, Pasadena, MD 21122&quot;,&quot;https://sjpi.com/properties/maryland/retail/lakeshore-plaza&quot;,&quot;Vicki Keating, St. John Properties&quot;,&quot;https://sjpi.com/tenant-services/property-management-contacts&quot;],[&quot;Severna Park Marketplace&quot;,&quot;575 Ritchie Highway, Severna Park, MD 21146&quot;,&quot;https://www.saulcenters.com/properties-metro/md/severna/index.htm&quot;,&quot;Saul Centers leasing&quot;],[&quot;Arnold Station&quot;,&quot;1450–1460 Ritchie Highway, Arnold, MD 21012&quot;,&quot;https://www.crcrealty.com/retail/arnold-station/&quot;,&quot;Lauren Abernethy, 443-921-4403&quot;],[&quot;Odenton Shopping Center&quot;,&quot;1103–1185 Annapolis Road, Odenton, MD 21113&quot;,&quot;https://nelliscorp.com/portfolio-items/odenton/&quot;,&quot;Heather Palma, 240-660-2586&quot;],[&quot;Waugh Chapel Towne Centre&quot;,&quot;1417 S Main Chapel Way, Gambrills, MD 21054&quot;,&quot;https://www.ggcommercial.com/portfolio/mixed-use-properties/waugh-chapel-towne-centre/&quot;,&quot;Management inquiry form&quot;,&quot;https://www.visitwaughchapel.com/contact/&quot;],[&quot;Edgewater Village Center&quot;,&quot;52 West Central Ave, Edgewater, MD 21037&quot;,&quot;https://www.ggcommercial.com/portfolio/retail-properties/edgewater-village-center/&quot;,&quot;Greenberg Gibbons leasing&quot;],[&quot;Market at South River Colony&quot;,&quot;3209 Solomons Island Rd, Edgewater, MD 21037&quot;,&quot;https://hyattcommercial.com/the-reliable-group-acquires-118000-square-feet-to-revitalize-the-market-at-south-river-colony/&quot;,&quot;Hyatt Commercial&quot;],[&quot;Arundel Mills&quot;,&quot;7000 Arundel Mills Circle, Hanover, MD 21076&quot;,&quot;https://business.simon.com/leasing/arundel-mills&quot;,&quot;Simon center team, 410-540-5110&quot;],[&quot;The Corporate Park at Arundel Preserve&quot;,&quot;7740 Milestone Parkway, Hanover, MD 21076&quot;,&quot;https://www.arundelpreserve.com/corporate-park.php&quot;,&quot;COPT management, 443-285-5400&quot;],[&quot;Airport Square&quot;,&quot;1201 Winterson Road, Linthicum Heights, MD 21090&quot;,&quot;https://www.copt.com/properties/1201-winterson-road/&quot;,&quot;COPT leasing&quot;],[&quot;Brooklyn Park Plaza&quot;,&quot;5001 Ritchie Highway, Brooklyn Park, MD 21225&quot;,&quot;https://www.mfirealty.com/property/brooklyn-park-plaza/&quot;,&quot;MFI Realty leasing&quot;]].map(([name,address,source,manager,contactUrl],i)=>({id:'seed-'+i,name,address,zip:address.slice(-5),source,manager,contactUrl:contactUrl||'',stage:'New prospect'}));
+const esc=x=>String(x??'').replace(/[&amp;<>&quot;']/g,c=>({'&amp;':'&amp;amp;','<':'&amp;lt;','>':'&amp;gt;','&quot;':'&amp;quot;',&quot;'&quot;:'&amp;#39;'}[c]));
+const isImage=s=>typeof s==='string'&amp;&amp;/^data:image\/(?:jpeg|png|webp);base64,[\w+/=]+$/.test(s);
+function safeUrl(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}}
+const link=(url,name)=>safeUrl(url)?'<a href=&quot;'+esc(safeUrl(url))+'&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>'+esc(name)+'</a>':'';
+const picker=(id,list,all)=>$(id).innerHTML=(all?'<option value=&quot;&quot;>All stages</option>':'')+list.map(s=>'<option>'+esc(s)+'</option>').join('');
+let state, db, activeTerritory=-1, current=null, currentImages={}, currentLogo='';
+function database(){return new Promise((resolve,reject)=>{const r=indexedDB.open('liquid-coatings-lead-desk',1);r.onupgradeneeded=()=>r.result.createObjectStore('app');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+function persisted(mode,fn){return new Promise((resolve,reject)=>{const tx=db.transaction('app',mode);const r=fn(tx.objectStore('app'));tx.oncomplete=()=>resolve(r.result);tx.onabort=tx.onerror=()=>reject(tx.error)})}
+async function persist(next){await persisted('readwrite',store=>store.put(next,'workspace'));state=next;render()}
+function localDay(){const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts();return ['year','month','day'].map(k=>parts.find(p=>p.type===k).value).join('-')}
+const complete=new Set(['Closed','Do not contact']);
+function render(){
+ const q=$('filter').value.trim().toLowerCase(), stage=$('statusFilter').value, z=territories[activeTerritory]?.zips, leads=state.leads;
+ $('territories').innerHTML=territories.map((t,i)=>'<button data-territory=&quot;'+i+'&quot; aria-pressed=&quot;'+(i===activeTerritory)+'&quot;>'+esc(t.name)+'<small>'+esc(t.zips.join(' · '))+'</small></button>').join('');
+ const today=localDay(), due=leads.filter(l=>l.followup&amp;&amp;l.followup<=today&amp;&amp;!complete.has(l.stage)), review=leads.filter(l=>['New prospect','Needs site review'].includes(l.stage)), drafts=leads.filter(l=>l.stage==='Draft ready');
+ $('counts').innerHTML=[[review.length,'Sites to review'],[drafts.length,'Drafts ready'],[due.length,'Follow-ups due']].map(([n,k])=>'<div><strong>'+n+'</strong><small>'+k+'</small></div>').join('');
+ renderDrafts(drafts);
+ $('next').textContent=due.length?'Follow up with '+due.slice(0,3).map(l=>l.name).join(', ')+(due.length>3?' and '+(due.length-3)+' more':'')+'.':'Confirm site conditions, find the manager, and review the email before sending.';
+ const matches=leads.filter(l=>(!z||z.includes(l.zip))&amp;&amp;(!stage||stage===l.stage)&amp;&amp;(!q||[l.name,l.address,l.zip,l.manager].join(' ').toLowerCase().includes(q)));
+ $('rows').innerHTML=matches.map(l=>'<tr><td><strong>'+esc(l.name)+'</strong><br><span class=&quot;muted&quot;>'+esc(l.address)+'</span>'+(l.manager?'<br><small>'+esc(l.manager)+'</small>':'')+'</td><td><span class=&quot;chip&quot;>'+esc(l.stage)+'</span>'+(l.followup?'<br><small>'+esc(l.followup)+'</small>':'')+'</td><td>'+[link(l.source,'Listing'),link(l.contactUrl,'Manager'),link('https://earth.google.com/web/search/'+encodeURIComponent(l.address),'Google Earth')].filter(Boolean).join(' · ')+'</td><td><button data-lead=&quot;'+esc(l.id)+'&quot;>Review</button></td></tr>').join('')||'<tr><td colspan=&quot;4&quot;>No matching leads.</td></tr>';
+}
+function data(form){const d=Object.fromEntries(new FormData(form));return Object.fromEntries(Object.entries(d).filter(([,v])=>typeof v==='string').map(([k,v])=>[k,v.trim()]))}
+function message(id,t){$(id).textContent=t}
+function openLead(id){
+ current=state.leads.find(x=>x.id===id)||{id:crypto.randomUUID(),stage:'New prospect',service:'Sealcoating and line striping',zip:$('zip').value};
+ const f=$('leadForm');f.reset();for(const key of ['name','zip','address','source','contactUrl','manager','email','stage','service','followup','notes']){if(current[key])f.elements.namedItem(key).value=current[key]}
+ f.elements.rights.checked=!!current.rights; currentImages={before:current.before||'',after:current.after||''};$('draft').value=current.draft||'';message('leadMessage','');showPhotos();$('leadDialog').showModal()
+}
+function imageTag(value,alt){return isImage(value)?'<img src=&quot;'+value+'&quot; alt=&quot;'+esc(alt)+'&quot;>':''}
+function showPhotos(){$('photos').innerHTML=imageTag(currentImages.before,'Original lot photo')+imageTag(currentImages.after,'AI concept image')}
+function photo(file){return new Promise((resolve,reject)=>{if(file.size>20*1024*1024||!['image/jpeg','image/png','image/webp'].includes(file.type)){reject(new Error('Choose a PNG, JPG or WebP image under 20 MB.'));return}const reader=new FileReader();reader.onerror=()=>reject(new Error('Could not read photo.'));reader.onload=()=>{const img=new Image();img.onerror=()=>reject(new Error('Could not decode photo.'));img.onload=()=>{const canvas=document.createElement('canvas'),scale=Math.min(1,1440/Math.max(img.width,img.height));canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);resolve(canvas.toDataURL('image/jpeg',.86))};img.src=reader.result};reader.readAsDataURL(file)})}
+for(const key of ['before','after','logo']) $(key).addEventListener('change',async e=>{
+ const file=e.target.files[0], leadId=current?.id; if(!file)return;try{const result=await photo(file);
+ if(key==='logo'){$('logoPreview').innerHTML=imageTag(currentLogo=result,'Liquid Coatings logo')}
+ else if(current?.id===leadId&amp;&amp;$('leadDialog').open){currentImages[key]=result;$('leadForm').elements.rights.checked=false;showPhotos()}
+ }catch(e){message(key==='logo'?'settingsMsg':'leadMessage',e.message)}
+});
+$('hqHandoff').onclick=()=>{const l=leadValues();if(!l.name?.trim()){message('leadMessage','Enter a property or company name first.');return}try{sessionStorage.setItem('lc-hq:lead-handoff',JSON.stringify({company:l.name,email:l.email,address:l.address,notes:[l.manager,l.notes].filter(Boolean).join(' · ')}));parent.location.replace(parent.location.href.split('#')[0]+'#crm');parent.location.reload()}catch(e){message('leadMessage','Could not open the HQ queue. '+e.message)}};
+function leadValues(){return {...current,...data($('leadForm')),...currentImages,rights:$('leadForm').elements.rights.checked,draft:$('draft').value.trim()}}
+$('leadForm').onsubmit=async e=>{e.preventDefault();const l=leadValues();if(l.stage==='Draft ready'){const v=outreach();if(!v)return;l.draft=v.body}try{const leads=state.leads.some(x=>x.id===l.id)?state.leads.map(x=>x.id===l.id?l:x):[l,...state.leads];await persist({...state,leads});$('leadDialog').close()}catch(e){message('leadMessage','Could not save the lead. '+e.message)}};
+$('settings').onclick=()=>{const f=$('settingsForm');f.reset();for(const key of ['sender','phone','email','website','postal'])f.elements.namedItem(key).value=state.company[key]||'';currentLogo=state.company.logo;$('logoPreview').innerHTML=imageTag(currentLogo,'Liquid Coatings logo');message('settingsMsg','');$('settingsDialog').showModal()};
+$('settingsForm').onsubmit=async e=>{e.preventDefault();try{await persist({...state,company:{...data(e.target),logo:currentLogo}});$('settingsDialog').close()}catch(e){message('settingsMsg',e.message)}};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
+$('territories').onclick=e=>{const b=e.target.closest('[data-territory]');if(!b)return;const i=Number(b.dataset.territory);activeTerritory=activeTerritory===i?-1:i;$('zip').value=territories[activeTerritory]?.zips[0]||'';render()};
+$('rows').onclick=e=>{const b=e.target.closest('[data-lead]');if(b)openLead(b.dataset.lead)};
+$('add').onclick=()=>openLead();$('filter').oninput=$('statusFilter').onchange=render;
+function draft(l,c){return ['Hi '+(l.manager&amp;&amp;l.manager.length<45&amp;&amp;!/\d/.test(l.manager)?l.manager:'there')+',','','I’m '+c.sender+' with Liquid Coatings LLC. We provide commercial sealcoating, parking lot line striping, and pothole repair in Anne Arundel County. I’m reaching out about '+l.name+' at '+l.address+'.','','I’ve included an original site photo and an AI-generated concept showing how the lot could look after '+(l.service||'sealcoating and line striping').toLowerCase()+'. The concept is illustrative and is subject to an on-site review.','','If you’d like a free quote, please reply to this email and we’ll arrange a site visit. If someone else handles the parking lot, I’d appreciate being pointed in the right direction.','','Thanks,',c.sender,'Liquid Coatings LLC',c.phone,c.email,c.website,'','Commercial solicitation from Liquid Coatings LLC.',c.postal,'To opt out of future marketing emails from us, reply with “unsubscribe.”'].filter(x=>x!==undefined).join('\n')}
+$('redraft').onclick=()=>{const l=leadValues();if(!l.name||!l.address){message('leadMessage','Enter the property and address first.');return}$('draft').value=draft(l,state.company);message('leadMessage','Draft generated. Review the recipient and wording before sending.')};
+$('prompt').onclick=async()=>{const l=leadValues();const p='Edit my attached original parking lot photo into a realistic concept for '+l.service.toLowerCase()+'. Preserve camera view, buildings, curbs, islands, lane and stall positions, signage and property boundaries. Only show the selected service: renew the existing stripe markings for line striping; darken only the paved surfaces for sealcoating; depict localized asphalt patches only if pothole repair is selected and I point out the exact locations. Do not redesign traffic flow or imply ADA compliance. Add a small clear label reading AI-GENERATED CONCEPT. Keep this a realistic visual proposal.';try{await navigator.clipboard.writeText(p);message('leadMessage','AI prompt copied. Paste it into ChatGPT with your authorized original photo, then upload the resulting concept here.')}catch{message('leadMessage',p)}};
+function download(name,body,type){const url=URL.createObjectURL(new Blob([body],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),10000)}
+const normalizeEmail=s=>String(s??'').trim().toLowerCase();
+function outreach(l=leadValues(),validateForm=true){
+ const c=state.company, notice=$('previewDialog').open?'sendStatus':'leadMessage';
+ if(validateForm&amp;&amp;!$('leadForm').reportValidity())return;
+ if(!l.name||!l.address||!/^\d{5}$/.test(l.zip)){message(notice,'Enter a property name, address and ZIP first.');return}
+ if(l.stage==='Do not contact'||state.leads.some(x=>x.stage==='Do not contact'&amp;&amp;((l.email&amp;&amp;normalizeEmail(x.email)===normalizeEmail(l.email))||x.id===l.id))){message(notice,'This lead or business email is on the do-not-contact list.');return}
+ if(!l.email||!c.postal||!c.email){message(notice,'Add the verified manager email, your business email, and a valid business postal address first.');return}
+ if(!l.rights||![c.logo,l.before,l.after].every(isImage)){message(notice,'Add your logo, both photos, and confirm permission to share the photos.');return}
+ const body=l.draft||draft(l,c);
+ if(!body.includes(c.postal)||!body.toLowerCase().includes('unsubscribe')||!body.includes('Commercial solicitation')){message(notice,'Restore the postal address, commercial solicitation disclosure, and unsubscribe line in the draft.');return}
+ return {l,c,body,subject:'Free parking lot quote for '+l.name}
+}
+const b64=s=>btoa(Array.from(new TextEncoder().encode(s),v=>String.fromCharCode(v)).join(''));
+const fold=s=>(s.match(/.{1,76}/g)||[]).join('\r\n');
+
+let selectedDraft;
+let isSending=false;
+function draftTab(show){
+ $('pipelineView').hidden=show;
+ $('draftView').hidden=!show;
+ $('pipelineTab').setAttribute('aria-pressed',String(!show));
+ $('draftTab').setAttribute('aria-pressed',String(show));
+}
+$('pipelineTab').onclick=()=>draftTab(false);
+$('draftTab').onclick=()=>draftTab(true);
+$('queueDraft').onclick=async()=>{
+ const v=outreach();if(!v)return;
+ if(state.leads.find(x=>x.id===v.l.id)?.sentAt || ['Sent','Replied','Quoted','Closed'].includes(v.l.stage)){
+  message('leadMessage','This lead already has outreach history.');return;
+ }
+ const l={...v.l,draft:v.body,stage:'Draft ready'};
+ try{
+  await persist({...state,leads:[l,...state.leads.filter(x=>x.id!==l.id)]});
+  $('leadDialog').close();draftTab(true);
+ }catch(e){message('leadMessage','Could not save draft. '+e.message)}
+};
+function renderDrafts(drafts){
+ $('draftCount').textContent='('+drafts.length+')';
+ $('draftList').innerHTML=drafts.map(l=>'<div class=&quot;top draft-row&quot;><div><strong>'+esc(l.name)+'</strong><br><span class=&quot;muted&quot;>'+esc(l.email||'Recipient needed')+'</span></div><button data-preview=&quot;'+esc(l.id)+'&quot;>Preview email</button></div>').join('')||'<p>Open a lead and choose Save to Drafts to queue an email.</p>';
+}
+$('draftList').onclick=e=>{
+ const button=e.target.closest('[data-preview]');if(!button)return;
+ const lead=state.leads.find(l=>l.id===button.dataset.preview);if(!lead)return;
+ const company=state.company, subject='Free parking lot quote for '+lead.name;
+ selectedDraft={lead,company,subject};
+ $('previewBody').innerHTML='<div><strong>From</strong> '+esc(company.email||'Business email needed')+'</div><div><strong>To</strong> '+esc(lead.email||'Recipient needed')+'</div><div><strong>Subject</strong> '+esc(subject)+'</div><article>'+imageTag(company.logo,'Liquid Coatings logo')+'<p>'+esc(lead.draft||draft(lead,company))+'</p><h3>Original site photo</h3>'+imageTag(lead.before,'Original site photo')+'<h3>AI-generated concept</h3>'+imageTag(lead.after,'AI-generated concept')+'</article>';
+ $('sendNow').disabled=!window.google?.script?.run;
+ message('sendStatus',$('sendNow').disabled?'Open the private Gmail-connected web app to send directly.':'');
+ $('previewDialog').showModal();
+};
+$('editPreview').onclick=()=>{$('previewDialog').close();openLead(selectedDraft.lead.id)};
+$('previewDialog').addEventListener('cancel',e=>{if(isSending)e.preventDefault()});
+$('sendNow').onclick=()=>{
+ if(isSending||!selectedDraft||!window.google?.script?.run)return;
+ const {lead,company,subject}=selectedDraft;
+ if(state.leads.find(l=>l.id===lead.id)!==lead||state.company!==company||lead.stage!=='Draft ready'){
+  message('sendStatus','The draft changed. Close and reopen the preview.');return;
+ }
+ const v=outreach(lead,false);if(!v)return;
+ isSending=true;
+ for(const id of ['sendNow','editPreview','previewClose'])$(id).disabled=true;
+ message('sendStatus','Sending through Gmail…');
+ google.script.run.withSuccessHandler(async result=>{
+  try{
+   const updated={...lead,stage:'Sent',sentAt:result.sentAt,messageId:result.messageId};
+   await persist({...state,leads:state.leads.map(l=>l.id===lead.id?updated:l)});
+   message('sendStatus',result.alreadySent?'Gmail previously sent this draft. The lead is now marked Sent.':'Sent to '+lead.email+'.');
+  }catch(e){message('sendStatus','Gmail sent the email, but the lead could not be updated. The Gmail app records the send to prevent a duplicate.')}
+  finally{isSending=false;$('previewClose').disabled=false}
+ }).withFailureHandler(error=>{
+  isSending=false;
+  for(const id of ['sendNow','editPreview','previewClose'])$(id).disabled=false;
+  message('sendStatus',error.message||'Gmail could not confirm the send.');
+ }).sendReviewedLead({id:lead.id,to:lead.email,from:company.email,postal:company.postal,body:v.body,subject,logo:company.logo,before:lead.before,after:lead.after,rights:lead.rights});
+};
+
+$('eml').onclick=()=>{
+ const v=outreach();if(!v)return;const {l,c,body,subject}=v,b='lc-'+crypto.randomUUID();
+ const markup='<html><body style=&quot;font:16px Arial;color:#18293c&quot;><img src=&quot;cid:logo&quot; width=&quot;180&quot; alt=&quot;Liquid Coatings LLC&quot;><p>'+esc(body).replace(/\n/g,'<br>')+'</p><p>Original site photo</p><img src=&quot;cid:before&quot; width=&quot;600&quot; alt=&quot;Original lot photo&quot;><p>AI-generated concept</p><img src=&quot;cid:after&quot; width=&quot;600&quot; alt=&quot;Illustrative AI concept&quot;></body></html>';
+ const lines=['To: '+l.email,'X-Unsent: 1','Subject: =?UTF-8?B?'+b64(subject)+'?=','MIME-Version: 1.0','Content-Type: multipart/related; boundary=&quot;'+b+'&quot;','','--'+b,'Content-Type: text/html; charset=UTF-8','Content-Transfer-Encoding: base64','',fold(b64(markup))];
+ for(const [key,val] of [['logo',c.logo],['before',l.before],['after',l.after]]){const [type,encoded]=val.split(',');lines.push('--'+b,'Content-Type: '+type.slice(5).split(';')[0],'Content-ID: <'+key+'>','Content-Transfer-Encoding: base64','Content-Disposition: inline','',''+fold(encoded))}
+ lines.push('--'+b+'--','');download('Liquid-Coatings-Email.eml',lines.join('\r\n'),'message/rfc822');message('leadMessage','Open the .eml in a compatible mail client and verify the sender, wording, and inline images before sending.')
+};
+$('gmail').onclick=()=>{
+ const v=outreach();if(!v)return;
+ for(const [key,value] of [['Logo',v.c.logo],['Original',v.l.before],['AI-Concept',v.l.after]]){const [head,raw]=value.split(',');const type=head.slice(5).split(';')[0];const bytes=Uint8Array.from(atob(raw),ch=>ch.charCodeAt(0));download('Liquid-Coatings-'+key+'.'+(type==='image/jpeg'?'jpg':type.split('/')[1]),bytes,type)}
+ const params=new URLSearchParams({view:'cm',fs:'1',to:v.l.email,su:v.subject,body:v.body});window.open('https://mail.google.com/mail/?'+params,'_blank','noopener,noreferrer');message('leadMessage','Insert the downloaded logo, original photo and AI concept into Gmail before sending. Your browser may ask to allow multiple downloads.')
+};
+$('export').onclick=()=>download('Liquid-Coatings-Lead-Backup.json',JSON.stringify({version:1,...state},null,2),'application/json');
+$('restore').onclick=()=>$('import').click();
+$('import').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{
+ const copy=JSON.parse(await f.text());if(copy.version!==1||!Array.isArray(copy.leads)||!copy.company||copy.leads.some(l=>!l||typeof l.id!=='string'||typeof l.name!=='string'||typeof l.address!=='string'||!/^\d{5}$/.test(l.zip)||!stages.includes(l.stage)))throw new Error('Choose a valid Lead Desk backup.');
+ if(confirm('Replace the current leads and settings with this backup?'))await persist({leads:copy.leads,company:{...defaultCompany,...copy.company}});
+ }catch(e){message('scanStatus',e.message)}};
+$('scan').onclick=async()=>{
+ const zip=$('zip').value.trim();if(!territories.some(t=>t.zips.includes(zip))){message('scanStatus','Enter a ZIP listed in the Anne Arundel County territory cards.');return}
+ const button=$('scan');button.disabled=true;message('scanStatus','Searching mapped parking lots with this address ZIP…');
+ try{
+ const exact='[out:json][timeout:25];area[&quot;boundary&quot;=&quot;administrative&quot;][&quot;name&quot;=&quot;Anne Arundel County&quot;][&quot;admin_level&quot;=&quot;6&quot;]->.county;nwr[&quot;amenity&quot;=&quot;parking&quot;][&quot;addr:postcode&quot;=&quot;'+zip+'&quot;](area.county);out center 60;';
+ let result=await fetch('https://overpass.kumi.systems/api/interpreter?'+new URLSearchParams({data:exact}),{signal:AbortSignal.timeout(35000)});
+ if(!result.ok)throw new Error('The map provider is unavailable. Try again later.');
+ const response=await result.json();if(response.remark)throw new Error('The map search timed out. Try again later.');
+ const lots=response.elements.filter(o=>o.tags?.access!=='private'&amp;&amp;o.tags?.parking!=='underground'&amp;&amp;o.tags?.parking!=='multi-storey'&amp;&amp;o.tags?.parking!=='garage').map(o=>{
+ const t=o.tags||{}, p=o.center||o, street=[t['addr:housenumber'],t['addr:street']].filter(Boolean).join(' ');
+ return {id:'osm-'+o.type+'-'+o.id,name:t.name||'Mapped parking lot',zip,address:street?[street,t['addr:city'],'MD '+zip].filter(Boolean).join(', '):p.lat+', '+p.lon,source:'https://www.openstreetmap.org/'+o.type+'/'+o.id,stage:'Needs site review',notes:'Map candidate. Verify property type, decision-maker and pavement condition.'}
+ });
+ const added=lots.filter(l=>!state.leads.some(existing=>l.id===existing.id||l.address.toLowerCase()===existing.address.toLowerCase()));
+ activeTerritory=-1;$('filter').value=zip;$('statusFilter').value='';
+ if(added.length)await persist({...state,leads:[...added,...state.leads]});else render();
+ message('scanStatus',added.length?added.length+' mapped candidate(s) added for '+zip+'.':'No new lots with a mapped address ZIP were found. Some lots have no ZIP tag. Seeded leads and manual entry are available.');
+ }catch(e){message('scanStatus',e.message)}finally{button.disabled=false}
+};
+(async()=>{picker('statusFilter',stages,true);picker('stage',stages,false);try{db=await database();state=await persisted('readonly',store=>store.get('workspace'))||{leads:seed,company:defaultCompany};render()}catch(e){document.querySelectorAll('button').forEach(b=>b.disabled=true);message('scanStatus','Storage is unavailable. Download the HTML and open it in a full browser. '+e.message)}})();
+</script></html>
+"></iframe></section><section id="estimator" class="view" hidden><iframe title="estimator" style="width:100%;height:80vh;border:0" srcdoc="<!doctype html>
+<html lang=&quot;en&quot;><head><meta charset=&quot;utf-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;><title>Liquid Coatings | Parking Takeoff</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f6;color:#142434;font:16px system-ui,sans-serif}header{background:#122337;color:white;padding:20px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}header small{color:#7ed8ff;letter-spacing:.16em;font-weight:800}h1{font-size:25px;margin:4px 0}header p{margin:0;color:#b9ccdc;font-size:14px}.pill{border:1px solid #44637b;border-radius:20px;padding:8px 14px;color:#e0f3ff;font-size:14px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:18px;padding:20px;max-width:1800px;margin:auto}.card{background:white;border:1px solid #dae2e8;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #14243409}.pad{padding:18px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h2{font-size:18px;margin:0 0 10px}p{line-height:1.5}.muted{color:#687987;font-size:14px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px;background:#edf3f7;border-top:1px solid #dce5eb;border-bottom:1px solid #dce5eb}button,.upload{font:inherit;font-size:14px;font-weight:700;padding:10px 14px;border-radius:7px;border:1px solid #becdd7;background:white;color:#18354b;cursor:pointer;display:inline-block}button:hover,.upload:hover{background:#e7f2fb}button.primary,.upload{background:#0878b5;color:white;border-color:#0878b5}button.active{background:#18354b;color:white;border-color:#18354b}button:disabled{opacity:.45;cursor:not-allowed}input[type=file]{display:none}.stage{position:relative;min-height:320px;background:#152736;display:flex;align-items:center;justify-content:center;overflow:auto}.stage canvas{display:block;max-width:none;cursor:crosshair;touch-action:none}.empty{max-width:440px;text-align:center;color:#c6d8e4;padding:45px 20px}.empty strong{display:block;color:white;font-size:22px;margin-bottom:8px}.notice{padding:12px 18px;background:#f1f9fd;font-size:14px;color:#235574;line-height:1.5}.settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;font-size:14px;color:#506575;margin-bottom:5px;font-weight:600}.field input{width:100%;padding:9px 10px;border:1px solid #c7d4df;border-radius:7px;font:inherit;color:#152736}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}.metric{padding:12px;background:#edf5f9;border-radius:8px}.metric b{display:block;font-size:26px;color:#0878b5}.metric small{color:#4b6575}.total{background:#132d42;color:white;border-radius:9px;padding:16px;margin-top:17px}.total b{display:block;font-size:30px;margin-top:4px}.side{display:flex;flex-direction:column;gap:14px}.rows{margin-top:16px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e4ebef}th{color:#607180;font-size:13px}td button{padding:6px 9px}tr.selected{background:#e7f5ff}.note{font-size:13px;color:#774d0d;background:#fff6db;padding:12px;border-radius:7px}.line{display:flex;align-items:center;gap:8px;margin-top:12px}input[type=range]{width:100%}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#596d7d;margin-top:8px}.swatch{display:inline-block;width:12px;height:4px;vertical-align:middle;margin-right:5px;background:#49ffad}.swatch.manual{background:#ffcd45}.swatch.row{background:#39baff}@media(max-width:900px){.layout{grid-template-columns:1fr;padding:12px}.stage{min-height:240px}}
+[hidden]{display:none!important}.stage:has(canvas:not([hidden])){justify-content:flex-start;align-items:flex-start}
+</style></head><body>
+<header><div><small>LIQUID COATINGS LLC</small><h1>Parking Takeoff</h1><p>Image-based pavement striping estimator</p></div><span class=&quot;pill&quot;>Annapolis, Maryland · 443-510-3696</span></header>
+<main class=&quot;layout&quot;><section>
+<div class=&quot;card&quot;><div class=&quot;pad topline&quot;><div><h2>Parking lot imagery</h2><div class=&quot;muted&quot;>Upload a Google Earth screenshot or aerial photo. No image leaves this browser.</div></div><label class=&quot;upload&quot;>Upload image<input id=&quot;file&quot; type=&quot;file&quot; accept=&quot;image/*&quot;></label></div>
+<div class=&quot;toolbar&quot;><button id=&quot;row&quot; class=&quot;primary&quot;>+ Scan a row</button><button id=&quot;add&quot;>+ Add line</button><button id=&quot;remove&quot;>Remove line</button><button id=&quot;undo&quot;>Undo</button><button id=&quot;clear&quot;>Clear takeoff</button><button id=&quot;zin&quot;>Zoom +</button><button id=&quot;zout&quot;>Zoom −</button><button id=&quot;fit&quot;>Fit</button></div>
+<div class=&quot;stage&quot; id=&quot;stage&quot;><div class=&quot;empty&quot; id=&quot;empty&quot;><strong>Start with an aerial image</strong>For best accuracy, use a straight-down, 2D Google Earth image with visible paint, minimal labels and the entire parking area in view.</div><canvas id=&quot;canvas&quot; hidden></canvas></div>
+<div class=&quot;notice&quot; id=&quot;status&quot;>Upload your image to start. Scan each parking row using three clicks; detected divider lines will appear in green.</div>
+<div class=&quot;pad&quot;><div class=&quot;topline&quot;><h2>Row takeoff</h2><div class=&quot;legend&quot;><span><i class=&quot;swatch&quot;></i>Detected</span><span><i class=&quot;swatch manual&quot;></i>Manual</span><span><i class=&quot;swatch row&quot;></i>Row boundary</span></div></div>
+<div class=&quot;rows&quot;><table><thead><tr><th>Row</th><th>Paint lines</th><th>Est. stalls</th><th>Line length</th><th>Actions</th></tr></thead><tbody id=&quot;rows&quot;></tbody></table><p class=&quot;muted&quot; id=&quot;norows&quot;>No parking rows scanned yet.</p></div></div></div>
+</section><aside class=&quot;side&quot;>
+<div class=&quot;card pad&quot;><h2>Job summary</h2><div class=&quot;field&quot;><label>Property / job name</label><input id=&quot;job&quot; placeholder=&quot;e.g. Retail center – Annapolis&quot;></div><div class=&quot;stats&quot; style=&quot;margin-top:15px&quot;><div class=&quot;metric&quot;><b id=&quot;lineCount&quot;>0</b><small>Paint lines</small></div><div class=&quot;metric&quot;><b id=&quot;stallCount&quot;>0</b><small>Estimated stalls</small></div><div class=&quot;metric&quot;><b id=&quot;lf&quot;>0</b><small>Linear feet</small></div><div class=&quot;metric&quot;><b id=&quot;rowCount&quot;>0</b><small>Rows scanned</small></div></div>
+<div class=&quot;settings&quot;><div class=&quot;field&quot;><label>Default line length (ft)</label><input id=&quot;length&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.5&quot; value=&quot;18&quot;></div><div class=&quot;field&quot;><label>Rate per linear ft ($)</label><input id=&quot;rate&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.05&quot; value=&quot;.65&quot;></div><div class=&quot;field&quot;><label>Mobilization ($)</label><input id=&quot;mob&quot; type=&quot;number&quot; min=&quot;0&quot; value=&quot;150&quot;></div><div class=&quot;field&quot;><label>Other markings ($)</label><input id=&quot;extras&quot; type=&quot;number&quot; min=&quot;0&quot; value=&quot;0&quot;></div></div><div class=&quot;total&quot;>Estimated striping price<b id=&quot;price&quot;>$150.00</b></div><div class=&quot;line&quot;><button id=&quot;csv&quot; class=&quot;primary&quot;>Export CSV</button><button id=&quot;imgExport&quot;>Export marked image</button></div></div>
+<div class=&quot;card pad&quot;><h2>Detection settings</h2><div class=&quot;field&quot;><label>Sensitivity <span id=&quot;sensLabel&quot;>55</span>%</label><input id=&quot;sens&quot; type=&quot;range&quot; min=&quot;10&quot; max=&quot;95&quot; value=&quot;55&quot;></div><div class=&quot;field&quot;><label>Minimum line spacing (% of row depth)</label><input id=&quot;spacing&quot; type=&quot;number&quot; min=&quot;5&quot; max=&quot;80&quot; value=&quot;25&quot;></div><div class=&quot;line&quot;><button id=&quot;rescan&quot;>Rescan selected row</button></div><p class=&quot;muted&quot;>Increase sensitivity for faded paint. Reduce sensitivity if cracks or shadows are detected. Select any row in the table to rescan.</p><div class=&quot;note&quot;>Review every result before quoting. Faded or hidden paint, shadows, islands and angled imagery can cause errors. Stalls are estimated as divider lines minus one per continuous row; verify end stalls separately.</div></div>
+<div class=&quot;card pad&quot;><h2>How to scan a row</h2><p class=&quot;muted&quot;><b>1.</b> Click the first end of the parking stall row along the front edge.<br><b>2.</b> Click the opposite end of that same edge.<br><b>3.</b> Click the rear corner corresponding to the first point, along the direction of the painted lines.</p><p class=&quot;muted&quot;>The tool scans for bright, straight dividers inside that row. Split rows at islands or gaps. Add a missing line or remove a false detection with the toolbar.</p></div></aside></main>
+<script>
+const $=id=>document.getElementById(id), c=$('canvas'), ctx=c.getContext('2d'), source=document.createElement('canvas'), sc=source.getContext('2d',{willReadFrequently:true});
+let image=null,pixels=null,rows=[],draft=[],mode='row',selected=-1,zoom=1,history=[],manualStart=null,uid=1;
+const num=id=>Math.max(0,Number($(id).value)||0),money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'}),message=s=>$('status').textContent=s;
+function snapshot(){history.push(JSON.stringify({rows,selected,uid}));if(history.length>80)history.shift()}
+function setMode(m){mode=m;draft=[];manualStart=null;for(const id of ['row','add','remove'])$(id).classList.toggle('active',id===m);message(m==='row'?'Scan a continuous row: click its first front corner, opposite front corner, then first rear corner.':m==='add'?'Click inside a scanned row to add a parallel divider, or click two endpoints outside rows.':'Click a marked divider to remove it.');draw()}
+function pAt(r,t,s){return {x:r.a.x+(r.b.x-r.a.x)*t+(r.d.x-r.a.x)*s,y:r.a.y+(r.b.y-r.a.y)*t+(r.d.y-r.a.y)*s}}
+function gray(x,y){x=Math.round(x);y=Math.round(y);if(x<0||y<0||x>=source.width||y>=source.height)return 0;let i=(y*source.width+x)*4;return .299*pixels[i]+.587*pixels[i+1]+.114*pixels[i+2]}
+function detect(r){const width=Math.hypot(r.b.x-r.a.x,r.b.y-r.a.y),depth=Math.hypot(r.d.x-r.a.x,r.d.y-r.a.y);if(width<8||depth<8)return [];let n=Math.min(4000,Math.ceil(width)),scores=[],off=Math.max(2,depth*.045)/width;for(let i=0;i<=n;i++){let t=i/n,contrast=0,bright=0,good=0;for(let k=1;k<=20;k++){let s=.08+k*.84/21,p=pAt(r,t,s),l=pAt(r,t-off,s),q=pAt(r,t+off,s),v=gray(p.x,p.y),co=v-(gray(l.x,l.y)+gray(q.x,q.y))/2;contrast+=Math.max(-15,co);bright+=v;if(co>4)good++}scores[i]=contrast/20+Math.max(0,bright/20-145)*.10+good*.28}let threshold=3+(100-num('sens'))*.25,spacing=Math.max(3,depth*num('spacing')/100)/width*n,candidates=[];for(let i=2;i<n-1;i++){if(scores[i]>=threshold&amp;&amp;scores[i]>=scores[i-1]&amp;&amp;scores[i]>scores[i+1])candidates.push(i)}candidates.sort((a,b)=>scores[b]-scores[a]);let chosen=[];for(let i of candidates){if(chosen.every(j=>Math.abs(j-i)>spacing))chosen.push(i)}return chosen.sort((a,b)=>a-b).map(i=>({t:i/n,manual:false}))}
+function draw(){if(!image)return;c.width=source.width;c.height=source.height;ctx.drawImage(source,0,0);const lw=Math.max(2,c.width/650);function stroke(a,b,col,w=lw){ctx.strokeStyle=col;ctx.lineWidth=w;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}for(let i=0;i<rows.length;i++){let r=rows[i];if(r.free){stroke(r.a,r.b,'#ffcd45');continue}let end=pAt(r,1,1);ctx.strokeStyle=i===selected?'#00c5ff':'#3b9cda';ctx.lineWidth=lw;ctx.setLineDash([7,5]);ctx.beginPath();ctx.moveTo(r.a.x,r.a.y);ctx.lineTo(r.b.x,r.b.y);ctx.lineTo(end.x,end.y);ctx.lineTo(r.d.x,r.d.y);ctx.closePath();ctx.stroke();ctx.setLineDash([]);for(let l of r.lines)stroke(pAt(r,l.t,0),pAt(r,l.t,1),l.manual?'#ffcd45':'#49ffad');ctx.fillStyle='#082337';ctx.fillRect(r.a.x,r.a.y-20,46,20);ctx.fillStyle='white';ctx.font='bold 14px system-ui';ctx.fillText('R'+r.id,r.a.x+5,r.a.y-5)}for(let p of draft.concat(manualStart?[manualStart]:[])){ctx.fillStyle='#ffcd45';ctx.beginPath();ctx.arc(p.x,p.y,lw*2.5,0,Math.PI*2);ctx.fill()}if(draft.length>1)stroke(draft[0],draft[1],'#ffcd45');}
+function update(){let lines=0,stalls=0,lf=0;$('rows').innerHTML='';rows.forEach((r,i)=>{let count=r.free?1:r.lines.length,est=r.free?0:Math.max(0,count-1),len=r.len??num('length');lines+=count;stalls+=est;lf+=count*len;let tr=document.createElement('tr');tr.className=i===selected?'selected':'';tr.innerHTML='<td>'+ (r.free?'Manual line':'Row '+r.id)+'</td><td>'+count+'</td><td>'+est+'</td><td><input aria-label=&quot;Line length&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.5&quot; value=&quot;'+len+'&quot; style=&quot;width:75px;padding:5px;border:1px solid #c7d4df;border-radius:5px&quot;> ft</td><td><button>Select</button> <button>Delete</button></td>';let inp=tr.querySelector('input');inp.onchange=()=>{snapshot();r.len=Math.max(0,+inp.value||0);update()};let buttons=tr.querySelectorAll('button');buttons[0].onclick=()=>{selected=i;update();message('Selected '+(r.free?'manual line':'row '+r.id)+'.')};buttons[1].onclick=()=>{snapshot();rows.splice(i,1);selected=-1;update()};$('rows').append(tr)});$('norows').hidden=rows.length>0;$('lineCount').textContent=lines;$('stallCount').textContent=stalls;$('lf').textContent=lf.toFixed(1);$('rowCount').textContent=rows.filter(r=>!r.free).length;$('price').textContent=money(lf*num('rate')+num('mob')+num('extras'));draw()}
+function fit(){if(!image)return;zoom=Math.min(1.5,Math.max(.1,($('stage').clientWidth-4)/source.width));resize()}
+function resize(){if(!image)return;c.style.width=source.width*zoom+'px';c.style.height=source.height*zoom+'px'}
+$('file').onchange=e=>{let f=e.target.files[0];if(!f)return;if(rows.length&amp;&amp;!confirm('Replace imagery and clear this takeoff?')){e.target.value='';return}let im=new Image();im.onload=()=>{image=im;const scale=Math.min(1,2400/Math.max(im.width,im.height));source.width=Math.round(im.width*scale);source.height=Math.round(im.height*scale);sc.drawImage(im,0,0,source.width,source.height);pixels=sc.getImageData(0,0,source.width,source.height).data;rows=[];history=[];selected=-1;uid=1;$('empty').hidden=true;c.hidden=false;fit();setMode('row');update();URL.revokeObjectURL(im.src)};im.onerror=()=>message('Could not open that image. Try a PNG or JPEG.');im.src=URL.createObjectURL(f)};
+function coords(e){let b=c.getBoundingClientRect();return{x:(e.clientX-b.left)*c.width/b.width,y:(e.clientY-b.top)*c.height/b.height}}
+function uv(r,p){let x=r.b.x-r.a.x,y=r.b.y-r.a.y,u=r.d.x-r.a.x,v=r.d.y-r.a.y,det=x*v-y*u;if(Math.abs(det)<.01)return null;return {t:((p.x-r.a.x)*v-(p.y-r.a.y)*u)/det,s:(x*(p.y-r.a.y)-y*(p.x-r.a.x))/det}}
+function dist(p,a,b){let dx=b.x-a.x,dy=b.y-a.y,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/(dx*dx+dy*dy||1)));return Math.hypot(p.x-a.x-t*dx,p.y-a.y-t*dy)}
+c.onclick=e=>{if(!image)return;let p=coords(e);if(mode==='row'){draft.push(p);if(draft.length===1)message('Now click the opposite end of the same front edge.');if(draft.length===2)message('Now click the rear corner corresponding to your first point.');if(draft.length===3){let [a,b,d]=draft;let r={a,b,d,id:uid,lines:[]};let v=uv(r,d);if(!v||Math.hypot(b.x-a.x,b.y-a.y)<10||Math.hypot(d.x-a.x,d.y-a.y)<10){draft=[];message('Row too small or points are collinear. Try again.');draw();return}snapshot();uid++;r.lines=detect(r);rows.push(r);selected=rows.length-1;draft=[];message('Row '+r.id+': detected '+r.lines.length+' dividers. Review the green marks, then scan another row.');update()}else draw()}else if(mode==='add'){let found=rows.findIndex(r=>!r.free&amp;&amp;(()=>{let v=uv(r,p);return v&amp;&amp;v.t>=0&amp;&amp;v.t<=1&amp;&amp;v.s>=0&amp;&amp;v.s<=1})());if(found>=0&amp;&amp;!manualStart){snapshot();rows[found].lines.push({t:uv(rows[found],p).t,manual:true});selected=found;update();message('Manual divider added.')}else if(!manualStart){manualStart=p;message('Click the other endpoint of the manual paint line.');draw()}else{snapshot();rows.push({free:true,a:manualStart,b:p,id:uid++});manualStart=null;update();message('Manual paint line added.')}}else{let best=null,threshold=15/zoom;rows.forEach((r,i)=>{if(r.free){let d=dist(p,r.a,r.b);if(d<threshold&amp;&amp;(!best||d<best.d))best={i,d}}else r.lines.forEach((l,j)=>{let d=dist(p,pAt(r,l.t,0),pAt(r,l.t,1));if(d<threshold&amp;&amp;(!best||d<best.d))best={i,j,d}})});if(best){snapshot();if(rows[best.i].free){rows.splice(best.i,1);selected=-1}else rows[best.i].lines.splice(best.j,1);update();message('Line removed.')}else message('No marked line nearby. Click closer to a green or yellow divider.')}};
+for(let id of ['row','add','remove'])$(id).onclick=()=>setMode(id);$('undo').onclick=()=>{if(draft.length){draft.pop();draw();return}if(!history.length)return;let s=JSON.parse(history.pop());rows=s.rows;selected=s.selected;uid=s.uid;update();message('Last takeoff change undone.')};$('clear').onclick=()=>{if(rows.length&amp;&amp;confirm('Clear all marked lines and rows?')){snapshot();rows=[];selected=-1;update();setMode('row')}};$('zin').onclick=()=>{zoom=Math.min(5,zoom*1.3);resize()};$('zout').onclick=()=>{zoom=Math.max(.1,zoom/1.3);resize()};$('fit').onclick=fit;$('sens').oninput=()=>$('sensLabel').textContent=$('sens').value;$('rescan').onclick=()=>{let r=rows[selected];if(!r||r.free){message('Select a scanned row in the table first.');return}snapshot();let manual=r.lines.filter(l=>l.manual);r.lines=detect(r).filter(l=>manual.every(m=>Math.abs(m.t-l.t)>.012)).concat(manual);update();message('Rescan complete. '+r.lines.length+' lines including manual additions.')};for(let id of ['length','rate','mob','extras'])$(id).oninput=update;
+function download(name,url){let a=document.createElement('a');a.href=url;a.download=name;a.click()}
+$('csv').onclick=()=>{let esc=v=>'&quot;'+String(v).replaceAll('&quot;','&quot;&quot;')+'&quot;',out=[['Property',$('job').value],['Row','Paint lines','Estimated stalls','Length per line (ft)','Total LF'],...rows.map(r=>{let n=r.free?1:r.lines.length,len=r.len??num('length');return[r.free?'Manual line':'Row '+r.id,n,r.free?0:Math.max(0,n-1),len,n*len]}),['Total paint lines',$('lineCount').textContent],['Estimated stalls',$('stallCount').textContent],['Total linear feet',$('lf').textContent],['Rate per LF',num('rate')],['Mobilization',num('mob')],['Other markings',num('extras')],['Estimated price',$('price').textContent]].map(a=>a.map(esc).join(',')).join('\n');let url=URL.createObjectURL(new Blob([out],{type:'text/csv'}));download('Liquid-Coatings-parking-takeoff.csv',url);setTimeout(()=>URL.revokeObjectURL(url),1000)};$('imgExport').onclick=()=>{if(image)download('Liquid-Coatings-marked-takeoff.png',c.toDataURL('image/png'));else message('Upload an image before exporting.')};setMode('row');update();
+</script>
+<script>
+// V2 marking detection and estimating layer. All processing is local.
+const kinds=[
+ ['ada','ADA wheelchair symbol','each',35,'#38bdf8'],
+ ['access','ADA access aisle','each',85,'#a78bfa'],
+ ['cross','Crosswalk','each',150,'#fb923c'],
+ ['straight','Straight arrow','each',45,'#f472b6'],
+ ['left','Left-turn arrow','each',55,'#ec4899'],
+ ['right','Right-turn arrow','each',55,'#db2777'],
+ ['stop','STOP stencil','each',65,'#ef4444'],
+ ['bar','Stop bar','LF',2.5,'#facc15']
+];
+const kind=id=>kinds.find(k=>k[0]===id), options=()=>kinds.map(k=>'<option value=&quot;'+k[0]+'&quot;>'+k[1]+'</option>').join('');
+document.title='Liquid Coatings | Parking Takeoff V2';document.querySelector('h1').textContent='Parking Takeoff V2';
+document.querySelector('header p').textContent='Parking lines, symbols, arrows and crosswalk takeoffs';
+const panel=document.createElement('div');panel.className='card pad';panel.style.marginTop='14px';panel.innerHTML=`
+<div class=&quot;topline&quot;><div><h2>Special marking detection</h2><div class=&quot;muted&quot;>Find candidate markings, then confirm them before they enter your estimate.</div></div><span id=&quot;v2count&quot; class=&quot;pill&quot; style=&quot;color:#18354b&quot;>0 candidates</span></div>
+<div class=&quot;settings&quot; style=&quot;margin-top:14px&quot;><div class=&quot;field&quot;><label>Marking type</label><select id=&quot;v2type&quot;>${options()}</select></div><div class=&quot;field&quot;><label>Detection confidence (%)</label><input id=&quot;v2conf&quot; type=&quot;number&quot; min=&quot;50&quot; max=&quot;95&quot; value=&quot;76&quot;></div><div class=&quot;field&quot;><label>Minimum marking size (image pixels)</label><input id=&quot;v2min&quot; type=&quot;number&quot; min=&quot;8&quot; max=&quot;500&quot; value=&quot;18&quot;></div><div class=&quot;field&quot;><label>Maximum marking size (image pixels)</label><input id=&quot;v2max&quot; type=&quot;number&quot; min=&quot;12&quot; max=&quot;600&quot; value=&quot;100&quot;></div></div>
+<div class=&quot;toolbar&quot; style=&quot;margin-top:14px&quot;><button class=&quot;primary&quot; id=&quot;v2scan&quot;>Find selected type</button><button id=&quot;v2all&quot;>Find all types</button><button id=&quot;v2add&quot;>+ Mark manually</button><button id=&quot;v2teach&quot;>Learn from image</button><label class=&quot;upload&quot; style=&quot;background:white;color:#18354b&quot;>Load example crop<input type=&quot;file&quot; accept=&quot;image/*&quot; id=&quot;v2example&quot;></label><button id=&quot;v2cancel&quot; disabled>Cancel scan</button></div>
+<p class=&quot;muted&quot; id=&quot;v2message&quot;>Select a type and find matching shapes. Better results: teach a tightly cropped example from this same lot, then scan that type. Sizes refer to the uploaded image, not feet.</p>
+<p class=&quot;muted&quot;><span id=&quot;v2templates&quot;>Built-in shape templates ready.</span> Loaded/learned examples are kept on this page for the current session.</p>
+<div class=&quot;line&quot;><button id=&quot;v2confirmAll&quot;>Confirm all candidates</button><button id=&quot;v2dismiss&quot;>Dismiss unconfirmed</button><button id=&quot;v2clear&quot;>Clear markings</button></div>
+<div class=&quot;rows&quot; style=&quot;max-height:360px&quot;><table><thead><tr><th>Marking</th><th>Match</th><th>Qty / LF</th><th>Status</th><th>Review</th></tr></thead><tbody id=&quot;v2list&quot;></tbody></table></div>
+<div class=&quot;note&quot;>Detection is experimental: look at every box before confirming it. Symbols and markings may be missed or confused with vehicles, lines, shadows or pavement features. STOP text recognition uses visual shape matching, not OCR. Stop bars start at a placeholder of 10 LF: replace this with measured footage. For tiny symbols, upload a closer Google Earth screenshot.</div>`;
+document.querySelector('main > section').append(panel);
+const itemized=document.createElement('div');itemized.className='card pad';itemized.innerHTML='<h2>Itemized special markings</h2><p class=&quot;muted&quot;>Only confirmed markings contribute to pricing. Edit unit prices for this job.</p><div class=&quot;rows&quot;><table><thead><tr><th>Type</th><th>Qty</th><th>Rate</th><th>Total</th></tr></thead><tbody id=&quot;v2rates&quot;></tbody></table></div><div class=&quot;total&quot; style=&quot;margin-top:10px&quot;>Special markings subtotal<b id=&quot;v2subtotal&quot;>$0.00</b></div>';
+document.querySelector('aside').insertBefore(itemized,document.querySelector('aside').children[1]);
+const css=document.createElement('style');css.textContent='select{width:100%;font:inherit;border:1px solid #c7d4df;border-radius:7px;background:white;padding:9px;color:#152736}#v2rates input,#v2list input{width:65px;padding:6px;border:1px solid #c7d4df;border-radius:5px;font:inherit}#v2list select{font-size:13px;padding:5px;min-width:122px}#v2list button{margin:2px;padding:5px 8px}#v2list tr.pending{background:#fff7dd}#v2rates td{padding:8px 4px}#v2rates th{padding:8px 4px}';document.head.append(css);
+let markings=[],templates=[],markMode='',markDraft=null,nextMark=1,scanning=false,cancelScan=false,scanVersion=0,markHistory=[];
+let rates=Object.fromEntries(kinds.map(k=>[k[0],k[3]]));
+const saveMarks=()=>{markHistory.push(JSON.stringify(markings));if(markHistory.length>40)markHistory.shift()};
+const msg=s=>$('v2message').textContent=s;
+const mbox=(x,y,w,h)=>({x,y,w,h});
+function overlap(a,b){let ix=Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x)),iy=Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));return ix*iy/Math.max(1,Math.min(a.w*a.h,b.w*b.h))}
+const originalDraw=draw,originalUpdate=update,originalSetMode=setMode;
+draw=function(){originalDraw();if(!image)return;ctx.save();let lw=Math.max(2,c.width/650);for(const m of markings){const k=kind(m.type);ctx.strokeStyle=k[4];ctx.lineWidth=lw;ctx.setLineDash(m.confirmed?[]:[6,4]);ctx.strokeRect(m.x,m.y,m.w,m.h);ctx.setLineDash([]);ctx.font='bold '+Math.max(12,c.width/130)+'px system-ui';let label=(m.confirmed?'✓ ':'? ')+m.id+' '+k[1];let th=Math.max(17,c.width/100);ctx.fillStyle='#132d42';ctx.fillRect(m.x,m.y-th,ctx.measureText(label).width+8,th);ctx.fillStyle=k[4];ctx.fillText(label,m.x+4,m.y-4)}if(markDraft){ctx.fillStyle='#ffcd45';ctx.beginPath();ctx.arc(markDraft.x,markDraft.y,lw*3,0,Math.PI*2);ctx.fill()}ctx.restore()};
+function markupTotals(){let totals={};for(let k of kinds)totals[k[0]]=0;for(let m of markings)if(m.confirmed)totals[m.type]+=m.qty;return totals}
+function markingPrice(){return Object.entries(markupTotals()).reduce((s,[id,n])=>s+n*rates[id],0)}
+function renderMarkings(){let t=markupTotals(),body=$('v2list');body.innerHTML='';for(let m of markings){let tr=document.createElement('tr');tr.className=m.confirmed?'':'pending';tr.innerHTML='<td><select aria-label=&quot;Marking type&quot;>'+options()+'</select></td><td>'+(m.manual?'Manual':Math.round(m.score*100)+'%')+'</td><td><input aria-label=&quot;Quantity&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;'+(m.type==='bar'?'.5':'1')+'&quot; value=&quot;'+m.qty+'&quot;></td><td>'+(m.confirmed?'Confirmed':'Review')+'</td><td><button>'+(m.confirmed?'Unconfirm':'Confirm')+'</button><button>Locate</button><button>Delete</button></td>';let sel=tr.querySelector('select');sel.value=m.type;sel.onchange=()=>{saveMarks();m.type=sel.value;m.qty=m.type==='bar'?10:1;renderMarkings()};tr.querySelector('input').onchange=e=>{saveMarks();m.qty=Math.max(0,Number(e.target.value)||0);renderMarkings()};let [ok,loc,del]=tr.querySelectorAll('button');ok.onclick=()=>{saveMarks();m.confirmed=!m.confirmed;renderMarkings()};loc.onclick=()=>{let stage=$('stage');stage.scrollLeft=Math.max(0,(m.x+m.w/2)*zoom-stage.clientWidth/2);stage.scrollTop=Math.max(0,(m.y+m.h/2)*zoom-stage.clientHeight/2);message('Marking '+m.id+': '+kind(m.type)[1]);draw()};del.onclick=()=>{saveMarks();markings=markings.filter(x=>x.id!==m.id);renderMarkings()};body.append(tr)}
+let rbody=$('v2rates');rbody.innerHTML='';for(let k of kinds){let tr=document.createElement('tr');tr.innerHTML='<td><span style=&quot;color:'+k[4]+'&quot;>■</span> '+k[1]+'</td><td>'+t[k[0]].toFixed(k[2]==='LF'?1:0)+'</td><td><input aria-label=&quot;'+k[1]+' rate&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.25&quot; value=&quot;'+rates[k[0]]+'&quot;></td><td>'+money(t[k[0]]*rates[k[0]])+'</td>';tr.querySelector('input').onchange=e=>{rates[k[0]]=Math.max(0,+e.target.value||0);renderMarkings()};rbody.append(tr)}$('v2count').textContent=markings.filter(m=>!m.confirmed).length+' pending / '+markings.filter(m=>m.confirmed).length+' confirmed';$('v2subtotal').textContent=money(markingPrice());let base=Number($('lf').textContent)||0;$('price').textContent=money(base*num('rate')+num('mob')+num('extras')+markingPrice());draw()}
+update=function(){originalUpdate();renderMarkings()};setMode=function(m){markMode='';markDraft=null;originalSetMode(m);$('v2add').classList.remove('active');$('v2teach').classList.remove('active')};
+for(let id of ['row','add','remove'])$(id).onclick=()=>setMode(id);for(let id of ['length','rate','mob','extras'])$(id).oninput=update;
+const oldClick=c.onclick;c.onclick=e=>{if(!markMode){oldClick(e);return}if(!image)return;let p=coords(e);if(!markDraft){markDraft=p;msg('Click the opposite corner of a tight box around the marking.');draw();return}let box=mbox(Math.min(p.x,markDraft.x),Math.min(p.y,markDraft.y),Math.abs(p.x-markDraft.x),Math.abs(p.y-markDraft.y));markDraft=null;if(box.w<5||box.h<5){msg('Box too small. Click two opposite corners again.');draw();return}let type=$('v2type').value;if(markMode==='teach'){const crop=document.createElement('canvas');crop.width=Math.ceil(box.w);crop.height=Math.ceil(box.h);crop.getContext('2d').drawImage(source,box.x,box.y,box.w,box.h,0,0,crop.width,crop.height);addTemplate(type,crop,true);$('v2min').value=Math.max(8,Math.round(Math.max(box.w,box.h)*.55));$('v2max').value=Math.min(600,Math.round(Math.max(box.w,box.h)*1.8));msg('Learned '+kind(type)[1]+' from your example. Click Find selected type to search.');markMode='';$('v2teach').classList.remove('active');draw()}else{saveMarks();markings.push({...box,id:nextMark++,type,qty:type==='bar'?10:1,confirmed:true,manual:true,score:1});msg('Manual marking added. Adjust quantity or footage in the review table.');renderMarkings()}};
+function specialMode(m){if(!image){msg('Upload the parking lot image first.');return}markMode=m;markDraft=null;draft=[];manualStart=null;for(let id of ['row','add','remove'])$(id).classList.remove('active');$('v2add').classList.toggle('active',m==='manual');$('v2teach').classList.toggle('active',m==='teach');msg(m==='teach'?'Click two opposite corners tightly around a representative example of the selected type.':'Click two opposite corners around each marking to add it to the estimate.');draw()}
+$('v2add').onclick=()=>specialMode('manual');$('v2teach').onclick=()=>specialMode('teach');
+const oldFile=$('file').onchange;$('file').onchange=e=>{if(markings.length&amp;&amp;!rows.length&amp;&amp;!confirm('Replace image and clear markings?')){e.target.value='';return}const f=e.target.files[0];if(!f)return;const prior=image;oldFile(e);if(!e.target.value)return;let timer=setInterval(()=>{if(image!==prior){clearInterval(timer);scanVersion++;cancelScan=true;markings=[];markHistory=[];markMode='';renderMarkings()}},80);setTimeout(()=>clearInterval(timer),10000)};
+const oldClear=$('clear').onclick;$('clear').onclick=()=>{if(!rows.length&amp;&amp;markings.length){if(confirm('Clear special markings?')){saveMarks();markings=[];renderMarkings()}return}oldClear()};$('v2clear').onclick=()=>{if(markings.length&amp;&amp;confirm('Clear all special markings?')){saveMarks();markings=[];renderMarkings()}};
+$('v2confirmAll').onclick=()=>{if(!confirm('Confirm all candidates? Only do this after reviewing every box.'))return;saveMarks();markings.forEach(m=>m.confirmed=true);renderMarkings()};$('v2dismiss').onclick=()=>{saveMarks();markings=markings.filter(m=>m.confirmed);renderMarkings()};
+const undoMark=document.createElement('button');undoMark.textContent='Undo marking edit';undoMark.onclick=()=>{if(markHistory.length){markings=JSON.parse(markHistory.pop());renderMarkings()}};panel.querySelector('.line').append(undoMark);
+// Template masks: representative shapes matching the user-provided visual categories.
+function icon(type){let z=document.createElement('canvas');z.width=96;z.height=96;let x=z.getContext('2d');x.fillStyle='#303840';x.fillRect(0,0,96,96);x.fillStyle='#fff';x.strokeStyle='#fff';x.lineWidth=7;x.lineCap='round';x.lineJoin='round';const poly=pts=>{x.beginPath();pts.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.closePath();x.fill()};
+if(type==='ada'){x.fillStyle='#2865a0';x.fillRect(8,8,80,80);x.fillStyle='#fff';x.beginPath();x.arc(47,23,7,0,Math.PI*2);x.fill();x.beginPath();x.arc(45,58,20,.07,Math.PI*1.65);x.stroke();x.beginPath();x.moveTo(47,34);x.lineTo(49,52);x.lineTo(68,52);x.lineTo(77,70);x.stroke();x.beginPath();x.moveTo(49,43);x.lineTo(66,43);x.stroke()}
+else if(type==='straight'){poly([[48,6],[75,37],[59,37],[59,89],[37,89],[37,37],[21,37]])}
+else if(type==='left'||type==='right'){if(type==='left'){x.translate(96,0);x.scale(-1,1)}x.lineWidth=20;x.beginPath();x.moveTo(26,86);x.lineTo(26,51);x.quadraticCurveTo(26,27,52,27);x.lineTo(64,27);x.stroke();poly([[59,5],[88,27],[59,49]])}
+else if(type==='cross'){for(let i=0;i<6;i++)x.fillRect(12,10+i*13,72,8)}
+else if(type==='access'){x.lineWidth=4;x.strokeRect(20,5,56,86);x.save();x.beginPath();x.rect(20,5,56,86);x.clip();for(let i=-60;i<120;i+=15){x.beginPath();x.moveTo(20,i);x.lineTo(76,i+38);x.stroke()}x.restore()}
+else if(type==='stop'){x.font='bold 27px Arial';x.textAlign='center';x.textBaseline='middle';x.fillText('STOP',48,48,86)}
+else if(type==='bar'){x.fillRect(8,39,80,18)}return z}
+function addTemplate(type,canvas,learned=false){templates.push({type,canvas,learned});$('v2templates').textContent=templates.filter(t=>t.learned).length+' learned example(s) plus built-in shape templates.'}
+for(let k of kinds)addTemplate(k[0],icon(k[0]));
+$('v2example').onchange=e=>{let f=e.target.files[0];if(!f)return;let im=new Image();im.onload=()=>{let z=document.createElement('canvas');z.width=im.width;z.height=im.height;z.getContext('2d').drawImage(im,0,0);addTemplate($('v2type').value,z,true);msg('Example loaded. Use a tightly cropped image containing only one marking.');URL.revokeObjectURL(im.src);e.target.value=''};im.src=URL.createObjectURL(f)};
+// Multi-angle, scale-tolerant normalized grayscale correlation. Small 12×12 signatures allow browser-local scanning.
+const N=12;
+function descriptors(t){let results=[];for(let deg=0;deg<360;deg+=45){let ang=deg*Math.PI/180,z=document.createElement('canvas');z.width=z.height=96;let x=z.getContext('2d');x.fillStyle='#303840';x.fillRect(0,0,96,96);let ratio=t.canvas.width/t.canvas.height,w=ratio>=1?80:80*ratio,h=ratio>=1?80/ratio:80;let max=Math.max(Math.abs(Math.cos(ang))*w+Math.abs(Math.sin(ang))*h,Math.abs(Math.sin(ang))*w+Math.abs(Math.cos(ang))*h),factor=Math.min(1,86/max);x.translate(48,48);x.rotate(ang);x.drawImage(t.canvas,-w*factor/2,-h*factor/2,w*factor,h*factor);let small=document.createElement('canvas');small.width=small.height=N;small.getContext('2d').drawImage(z,0,0,N,N);let data=small.getContext('2d').getImageData(0,0,N,N).data,values=Array.from({length:N*N},(_,i)=>.299*data[i*4]+.587*data[i*4+1]+.114*data[i*4+2]);let mean=values.reduce((s,v)=>s+v,0)/values.length,dev=Math.sqrt(values.reduce((s,v)=>s+(v-mean)**2,0));if(dev<20)continue;results.push({type:t.type,values:Float32Array.from(values,v=>(v-mean)/dev),learned:t.learned})}return results}
+function waitFrame(){return new Promise(r=>setTimeout(r,0))}
+async function scanMarkings(all){if(scanning||!image){msg(!image?'Upload a parking lot image first.':'A scan is already running.');return}let min=Math.max(8,num('v2min')),max=Math.max(min,Math.min(600,num('v2max'))),threshold=Math.min(.95,Math.max(.50,num('v2conf')/100));let type=$('v2type').value,types=all?kinds.map(k=>k[0]):[type];let ts=templates.filter(t=>types.includes(t.type)).flatMap(descriptors);if(!ts.length)return;scanning=true;cancelScan=false;let version=++scanVersion;$('v2scan').disabled=$('v2all').disabled=true;$('v2cancel').disabled=false;markMode='';markDraft=null;msg('Scanning visual patterns at several sizes and orientations…');
+try{let scale=Math.min(1,1000/Math.max(source.width,source.height)),w=Math.round(source.width*scale),h=Math.round(source.height*scale),z=document.createElement('canvas');z.width=w;z.height=h;let x=z.getContext('2d',{willReadFrequently:true});x.drawImage(source,0,0,w,h);let d=x.getImageData(0,0,w,h).data,gray=new Float32Array(w*h);for(let i=0;i<gray.length;i++)gray[i]=.299*d[4*i]+.587*d[4*i+1]+.114*d[4*i+2];let sizes=[];for(let v=Math.max(N,min*scale);v<=Math.max(N,max*scale)*1.001;v*=1.35)sizes.push(Math.ceil(v));if(!sizes.length)sizes=[N];let candidates=[],buf=new Float32Array(N*N);let loops=0;
+for(let size of sizes){let step=Math.max(3,Math.round(size/5));for(let yy=0;yy+size<=h;yy+=step){if(cancelScan||version!==scanVersion)return;for(let xx=0;xx+size<=w;xx+=step){let mean=0,ss=0,i=0;for(let j=0;j<N;j++){let sy=Math.min(h-1,yy+Math.floor((j+.5)*size/N))*w;for(let k=0;k<N;k++){let v=gray[sy+Math.min(w-1,xx+Math.floor((k+.5)*size/N))];buf[i++]=v;mean+=v;ss+=v*v}}let dev=Math.sqrt(Math.max(0,ss-mean*mean/(N*N)));if(dev<170)continue;mean/=(N*N);for(let i=0;i<buf.length;i++)buf[i]=(buf[i]-mean)/dev;let best=null;for(let t of ts){let score=0;for(let i=0;i<buf.length;i++)score+=buf[i]*t.values[i];if(score>=threshold&amp;&amp;(!best||score>best.score))best={type:t.type,score}}if(best)candidates.push({...best,x:xx/scale,y:yy/scale,w:size/scale,h:size/scale})}
+if(++loops%20===0){msg('Scanning '+size+' px patterns… '+candidates.length+' raw matches');await waitFrame()}}}
+candidates.sort((a,b)=>b.score-a.score);let accepted=[];for(let m of candidates){if(accepted.length>=250)break;if(accepted.some(a=>overlap(a,m)>.45)||markings.some(a=>a.confirmed&amp;&amp;overlap(a,m)>.45))continue;accepted.push(m)}saveMarks();markings=markings.filter(m=>m.confirmed||!types.includes(m.type));for(let m of accepted)markings.push({...m,id:nextMark++,confirmed:false,manual:false,qty:m.type==='bar'?10:1});renderMarkings();msg('Scan complete: '+accepted.length+' candidate(s). Confirm correct markings and delete false matches. If none found, try a learned example or adjust size/confidence.')}
+finally{scanning=false;$('v2scan').disabled=$('v2all').disabled=false;$('v2cancel').disabled=true;if(cancelScan)msg('Scan canceled. Existing markings retained.')}}
+$('v2scan').onclick=()=>scanMarkings(false);$('v2all').onclick=()=>scanMarkings(true);$('v2cancel').onclick=()=>{cancelScan=true;msg('Canceling scan…')};
+$('csv').onclick=()=>{let esc=v=>'&quot;'+String(v).replaceAll('&quot;','&quot;&quot;')+'&quot;',total=markupTotals(),data=[['Property',$('job').value],['Row','Paint lines','Estimated stalls','Length per line (ft)','Total LF'],...rows.map(r=>{let n=r.free?1:r.lines.length,len=r.len??num('length');return[r.free?'Manual line':'Row '+r.id,n,r.free?0:Math.max(0,n-1),len,n*len]}),['Total paint lines',$('lineCount').textContent],['Estimated stalls',$('stallCount').textContent],['Total linear feet',$('lf').textContent],['Parking line rate',num('rate')],['Parking line total',Number($('lf').textContent)*num('rate')],[],['Special marking','Confirmed quantity','Unit','Rate','Total'],...kinds.map(k=>[k[1],total[k[0]],k[2],rates[k[0]],total[k[0]]*rates[k[0]]]),['Special markings subtotal',markingPrice()],['Pending candidates (excluded)',markings.filter(m=>!m.confirmed).length],['Mobilization',num('mob')],['Other markings',num('extras')],['Estimated price',$('price').textContent]].map(a=>a.map(esc).join(',')).join('\n');let url=URL.createObjectURL(new Blob([data],{type:'text/csv'}));download('Liquid-Coatings-parking-takeoff-V2.csv',url);setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('imgExport').onclick=()=>{if(image)download('Liquid-Coatings-marked-takeoff-V2.png',c.toDataURL('image/png'));else message('Upload an image before exporting.')};
+renderMarkings();
+</script>
+<script>
+// V2.1: native-resolution color and contrast search for accessible parking symbols.
+document.title='Liquid Coatings | Parking Takeoff V2.1';
+document.querySelector('h1').textContent='Parking Takeoff V2.1';
+const adaCard=document.createElement('div');adaCard.className='notice';adaCard.style.marginTop='12px';adaCard.innerHTML='<b>Improved ADA recognition</b><br>Search for blue painted symbol backgrounds and pale wheelchair paint. This works on small and faded blue squares at the uploaded image resolution. Every result is a candidate, not a guaranteed accessible parking space.<div class=&quot;line&quot;><button id=&quot;adaQuick&quot; class=&quot;primary&quot;>Find blue ADA symbols</button><button id=&quot;adaShapes&quot;>Find ADA shapes (including white-only)</button></div><div class=&quot;line&quot;><label><input id=&quot;adaFaded&quot; type=&quot;checkbox&quot; checked> Include faded / pale blue paint</label></div><div class=&quot;muted&quot; id=&quot;adaStatus&quot;>Start with the blue search. Review the boxes; use shape matching for symbols without blue backgrounds.</div>';
+panel.querySelector('.toolbar').after(adaCard);
+$('v2type').value='ada';$('v2conf').value=60;$('v2min').value=8;$('v2max').value=120;
+// Integral images make color-window scores constant-time, even on large lot screenshots.
+function blueADACandidates(rgba,w,h,minSize,maxSize,faded,confidence){
+ const stride=w+1,total=stride*(h+1);
+ const color=new Float64Array(total),blue=new Uint32Array(total),white=new Uint32Array(total),light=new Float64Array(total);
+ for(let y=0;y<h;y++){
+   let cs=0,bs=0,ws=0,ls=0,prev=y*stride,next=(y+1)*stride;
+   for(let x=0;x<w;x++){
+     let p=(y*w+x)*4,r=rgba[p],g=rgba[p+1],b=rgba[p+2],l=.299*r+.587*g+.114*b;
+     let chroma=Math.max(0,b-r+.35*(g-r));
+     const isWhite=l>112&amp;&amp;Math.max(r,g,b)-Math.min(r,g,b)<32&amp;&amp;b-r<23;
+     cs+=chroma;bs+=(!isWhite&amp;&amp;(b-r>= (faded?7:14))&amp;&amp;(g-r>= (faded?2:5))&amp;&amp;b>=g-5&amp;&amp;l>40)?1:0;
+     ws+=isWhite?1:0;ls+=l;
+     let i=next+x+1,j=prev+x+1;color[i]=color[j]+cs;blue[i]=blue[j]+bs;white[i]=white[j]+ws;light[i]=light[j]+ls;
+   }
+ }
+ const sum=(a,x,y,s)=>a[(y+s)*stride+x+s]-a[y*stride+x+s]-a[(y+s)*stride+x]+a[y*stride+x];
+ const clamp=v=>Math.max(0,Math.min(1,v));let candidates=[];
+ let sizes=[];for(let s=Math.max(6,minSize);s<=Math.min(maxSize,Math.max(w,h))+.01;s*=1.25)sizes.push(Math.max(6,Math.round(s)));
+ for(let s of [...new Set(sizes)]){
+   let a=s*s,margin=Math.max(2,Math.round(s*.35)),outer=s+2*margin,ringArea=outer*outer-a,step=Math.max(2,Math.round(s/5));
+   if(outer>w||outer>h)continue;
+   for(let y=margin;y+s+margin<=h;y+=step)for(let x=margin;x+s+margin<=w;x+=step){
+     let blues=sum(blue,x,y,s)/a;if(blues<(faded?.17:.25)||blues>.96)continue;
+     let chroma=sum(color,x,y,s)/a,ring=(sum(color,x-margin,y-margin,outer)-chroma*a)/ringArea;
+     let delta=chroma-ring;if(chroma<(faded?7:16)||delta<(faded?3.0:7))continue;
+     let whites=sum(white,x,y,s)/a,lum=sum(light,x,y,s)/a,ringLum=(sum(light,x-margin,y-margin,outer)-lum*a)/ringArea;
+     // Pale/white paint should occupy part of the square, not the entire region.
+     if(whites<.035||whites>.84)continue;
+     let inset=Math.max(1,Math.round(s*.18)),inner=s-2*inset,centerWhite=sum(white,x+inset,y+inset,inner)/(inner*inner);
+     if(centerWhite<.035)continue;
+     let blueFit=clamp(blues/.45),colorFit=delta/(delta+(faded?6:12)),whiteFit=clamp(whites/.19),lumFit=clamp((lum-ringLum+12)/32);
+     let score=.23*blueFit+.36*colorFit+.17*whiteFit+.10*lumFit+.14*clamp(centerWhite/.20);
+     if(score>=Math.max(.43,Math.min(.90,confidence-.08)))candidates.push({type:'ada',score,x,y,w:s,h:s,method:'Blue color/paint'});
+   }
+ }
+ // One box per symbol; discard intersecting windows and keep the highest-scoring scale.
+ candidates.sort((a,b)=>b.score-a.score||b.w-a.w);let accepted=[];
+ for(let m of candidates){if(accepted.length>=300)break;if(accepted.some(a=>overlap(a,m)>.20||Math.hypot(a.x+a.w/2-m.x-m.w/2,a.y+a.h/2-m.y-m.h/2)<.85*Math.max(a.w,m.w)))continue;accepted.push(m)}
+ return accepted;
+}
+function findBlueCandidates(){return blueADACandidates(pixels,source.width,source.height,Math.max(6,num('v2min')),Math.max(num('v2min'),num('v2max')),$('adaFaded').checked,num('v2conf')/100)}
+function appendBlueMatches(matches, replace){
+ saveMarks();if(replace)markings=markings.filter(m=>m.confirmed||m.type!=='ada');
+ let added=0;for(let m of matches){if(markings.some(a=>a.type==='ada'&amp;&amp;overlap(a,m)>.35))continue;markings.push({...m,id:nextMark++,confirmed:false,manual:false,qty:1});added++}
+ renderMarkings();return added;
+}
+async function quickADA(){if(!image){msg('Upload the parking lot first.');return}if(scanning)return;$('v2type').value='ada';scanning=true;let version=scanVersion;cancelScan=false;$('adaQuick').disabled=$('adaShapes').disabled=$('v2scan').disabled=$('v2all').disabled=true;msg('Searching at full image resolution for blue painted symbols…');$('adaStatus').textContent='Searching…';await waitFrame();
+ try{let matches=findBlueCandidates();if(version!==scanVersion)return;let added=appendBlueMatches(matches,true);$('adaStatus').textContent=added+' blue ADA candidate(s) found. Review each square and confirm real symbols.';msg('Blue ADA search complete: '+added+' candidate(s). If faded or uncolored symbols are missing, try Find ADA shapes.') }
+ catch(e){msg('ADA search could not complete. Try a smaller aerial screenshot.');$('adaStatus').textContent='Unable to scan this image.'}
+ finally{scanning=false;$('adaQuick').disabled=$('adaShapes').disabled=$('v2scan').disabled=$('v2all').disabled=false}
+}
+// Preserve original template matching for every marking type and add blue candidates to hybrid scans.
+const shapeScan=scanMarkings;
+async function hybridADA(){if(!image||scanning){if(!image)msg('Upload the parking lot first.');return}$('v2type').value='ada';$('adaStatus').textContent='Searching template shapes, then blue paint…';await shapeScan(false);if(cancelScan)return;let blueMatches=findBlueCandidates(),added=appendBlueMatches(blueMatches,false);$('adaStatus').textContent='Hybrid search complete. '+added+' additional blue candidate(s). Review all pending ADA boxes.';msg('ADA shape + color search complete. Confirm actual wheelchair symbols.')}
+$('adaQuick').onclick=quickADA;$('adaShapes').onclick=hybridADA;
+$('v2scan').onclick=()=>{if($('v2type').value==='ada')quickADA();else shapeScan(false)};
+$('v2all').onclick=async()=>{if(!image||scanning){if(!image)msg('Upload the parking lot first.');return}await shapeScan(true);if(cancelScan)return;let added=appendBlueMatches(findBlueCandidates(),false);msg('All-type scan complete, including '+added+' additional blue ADA candidate(s). Review every pending box.')};
+</script>
+<script>
+// V3: customer proposal and review-before-send email composer.
+document.title='Liquid Coatings | Parking Takeoff &amp; Quotes V3';
+document.querySelector('h1').textContent='Parking Takeoff &amp; Quotes V3';
+document.querySelector('header p').textContent='Image takeoff, itemized pricing and customer quote generator';
+const quotePanel=document.createElement('div');quotePanel.id='quotePanel';quotePanel.className='card pad';quotePanel.style.marginTop='14px';
+quotePanel.innerHTML=`
+<div class=&quot;topline&quot;><div><h2>Customer quote generator</h2><p class=&quot;muted&quot; style=&quot;margin:0&quot;>Turn confirmed takeoff quantities into a professional proposal and personalized email.</p></div><span id=&quot;qstatus&quot; class=&quot;pill&quot; style=&quot;color:#18354b&quot;>Not generated</span></div>
+<div class=&quot;quote-fields&quot;>
+<div class=&quot;field&quot;><label>Customer / contact name</label><input id=&quot;qcustomer&quot; placeholder=&quot;e.g. Jack Smith&quot;></div>
+<div class=&quot;field&quot;><label>Company / property manager</label><input id=&quot;qcompany&quot; placeholder=&quot;e.g. ABC Property Management&quot;></div>
+<div class=&quot;field&quot;><label>Customer email</label><input id=&quot;qemail&quot; type=&quot;email&quot; placeholder=&quot;customer@example.com&quot;></div>
+<div class=&quot;field&quot;><label>Property / job name</label><input id=&quot;qproperty&quot; placeholder=&quot;Uses job name if blank&quot;></div>
+<div class=&quot;field&quot;><label>Property address</label><input id=&quot;qaddress&quot; placeholder=&quot;Street, city, state, ZIP&quot;></div>
+<div class=&quot;field&quot;><label>Quote number</label><input id=&quot;qnumber&quot;></div>
+<div class=&quot;field&quot;><label>Quote date</label><input id=&quot;qdate&quot; type=&quot;date&quot;></div>
+<div class=&quot;field&quot;><label>Valid for (days)</label><input id=&quot;qvalid&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;365&quot; value=&quot;30&quot;></div>
+<div class=&quot;field&quot;><label>Discount ($)</label><input id=&quot;qdiscount&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.01&quot; value=&quot;0&quot;></div>
+<div class=&quot;field&quot;><label>Tax / other fee ($, if applicable)</label><input id=&quot;qfee&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.01&quot; value=&quot;0&quot;></div>
+<div class=&quot;field&quot;><label>Email tone</label><select id=&quot;qtone&quot;><option value=&quot;professional&quot;>Professional</option><option value=&quot;friendly&quot;>Friendly</option><option value=&quot;short&quot;>Short and direct</option></select></div>
+<div class=&quot;field&quot;><label>Pricing presentation</label><select id=&quot;qshow&quot;><option value=&quot;itemized&quot;>Itemized quantities and prices</option><option value=&quot;total&quot;>Scope and lump-sum total</option></select></div>
+</div>
+<div class=&quot;field&quot; style=&quot;margin-top:14px&quot;><label>Scope notes / project-specific instructions</label><textarea id=&quot;qscope&quot; rows=&quot;3&quot; placeholder=&quot;e.g. Restripe the existing layout, using the approved colors and existing markings.&quot;></textarea></div>
+<div class=&quot;field&quot;><label>Terms and exclusions (editable)</label><textarea id=&quot;qterms&quot; rows=&quot;4&quot;>Pricing is based on the aerial-image takeoff and is subject to verification of the final scope and site conditions. Scheduling is subject to weather, site access and customer approval. Additional work or changes to the agreed scope will be quoted separately.</textarea></div>
+<div class=&quot;field&quot;><label>Your signature / contact details</label><textarea id=&quot;qsignature&quot; rows=&quot;3&quot;>Craig Varva
+President | Liquid Coatings LLC
+443-510-3696</textarea></div>
+<div class=&quot;toolbar&quot; style=&quot;margin:14px 0&quot;><button class=&quot;primary&quot; id=&quot;qgenerate&quot;>Generate quote &amp; email</button><button id=&quot;qprint&quot; disabled>Print / save proposal PDF</button><button id=&quot;qcopy&quot; disabled>Copy email</button><button id=&quot;qopen&quot; disabled>Open email draft</button><button id=&quot;qai&quot; disabled>Copy AI refinement prompt</button><button id=&quot;qsave&quot; disabled>Save quote details</button></div>
+<div id=&quot;qwarning&quot; class=&quot;note&quot; hidden></div>
+<div id=&quot;qresult&quot; hidden><div class=&quot;total&quot;>Customer quote total<b id=&quot;qtotal&quot;>$0.00</b></div><div id=&quot;qitems&quot; class=&quot;rows&quot;></div><div class=&quot;field&quot; style=&quot;margin-top:15px&quot;><label>Email subject (editable)</label><input id=&quot;qsubject&quot;></div><div class=&quot;field&quot;><label>Email body (editable)</label><textarea id=&quot;qbody&quot; rows=&quot;17&quot;></textarea></div><p class=&quot;muted&quot;>Open email draft launches your default email application. Review the recipient, proposal and attachments, then press Send in your email app. To attach the proposal, first use Print / save proposal PDF. The optional AI prompt can be pasted into ChatGPT to refine your wording; this offline tool does not call an AI service.</p></div>
+`;
+document.querySelector('main > section').append(quotePanel);
+let quoteJump=document.createElement('button');quoteJump.className='primary';quoteJump.textContent='Create customer quote';quoteJump.onclick=()=>quotePanel.scrollIntoView({behavior:'smooth',block:'start'});document.querySelector('header').append(quoteJump);
+let quoteCSS=document.createElement('style');quoteCSS.textContent=`
+.quote-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+#quotePanel textarea{width:100%;resize:vertical;min-height:70px;border:1px solid #c7d4df;border-radius:7px;padding:10px;font:inherit;color:#152736}
+#quotePanel .field{margin-bottom:8px}#qresult .field{margin-top:12px}#quotePrint{display:none}
+.proposal-title{color:#18354b;border-bottom:4px solid #0878b5;padding-bottom:16px;margin-bottom:22px}
+.proposal-meta{display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:14px}.proposal-brand{color:#0878b5;font-weight:800;letter-spacing:.1em;font-size:14px}
+.proposal-total{font-size:22px;font-weight:700;text-align:right;margin:15px 0;color:#18354b}.proposal-table{width:100%;border-collapse:collapse}
+.proposal-table th,.proposal-table td{border-bottom:1px solid #ccd8e2;padding:10px 8px}.proposal-table th{background:#e7f3fa;color:#18354b;text-align:left}
+.proposal-table td:last-child,.proposal-table th:last-child{text-align:right}.proposal-notes{white-space:pre-wrap;font-size:14px;line-height:1.5}
+@media(max-width:760px){.quote-fields{grid-template-columns:1fr 1fr}}
+@media print{@page{size:letter;margin:.6in}body{background:white!important;color:#142434;font:11pt/1.45 Arial,sans-serif}body>*:not(#quotePrint){display:none!important}#quotePrint{display:block!important}.proposal-title{break-after:avoid}.proposal-table tr{break-inside:avoid}.proposal-table th{print-color-adjust:exact;-webkit-print-color-adjust:exact}.proposal-total{break-inside:avoid}}
+`;document.head.append(quoteCSS);
+const quotePrint=document.createElement('article');quotePrint.id='quotePrint';document.body.append(quotePrint);
+const today=new Date(), localDate=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+$('qdate').value=localDate(today);$('qnumber').value='LC-'+localDate(today).replaceAll('-','')+'-'+String(today.getHours()*60+today.getMinutes()).padStart(4,'0');
+let generated=null;
+const val=id=>$(id).value.trim(), cents=n=>Math.round((Number(n)||0)*100)/100, qtyText=n=>Number(n).toLocaleString('en-US',{maximumFractionDigits:2});
+const escHtml=s=>String(s??'').replace(/[&amp;<>&quot;']/g,ch=>({'&amp;':'&amp;amp;','<':'&amp;lt;','>':'&amp;gt;','&quot;':'&amp;quot;',&quot;'&quot;:'&amp;#39;'}[ch]));
+function collectQuote(){
+ const items=[];let lf=rows.reduce((s,r)=>s+(r.free?1:r.lines.length)*(r.len??num('length')),0),lineQty=rows.reduce((s,r)=>s+(r.free?1:r.lines.length),0);
+ if(lf>0||lineQty>0)items.push({desc:'Parking stall / pavement divider lines',qty:lf,unit:'LF',rate:num('rate'),amount:cents(lf*num('rate'))});
+ let t=markupTotals();for(let k of kinds)if(t[k[0]]>0)items.push({desc:k[1],qty:t[k[0]],unit:k[2],rate:rates[k[0]],amount:cents(t[k[0]]*rates[k[0]])});
+ if(num('mob')>0)items.push({desc:'Mobilization',qty:1,unit:'job',rate:num('mob'),amount:cents(num('mob'))});
+ if(num('extras')>0)items.push({desc:'Other pavement markings / work',qty:1,unit:'job',rate:num('extras'),amount:cents(num('extras'))});
+ let subtotal=cents(items.reduce((s,i)=>s+i.amount,0)),discount=cents(Math.min(subtotal,num('qdiscount'))),fee=cents(num('qfee')),total=cents(subtotal-discount+fee);
+ const qdate=val('qdate'),validDays=Math.max(1,Math.min(365,Math.floor(num('qvalid')||30))),validDate=new Date(qdate+'T12:00:00');validDate.setDate(validDate.getDate()+validDays);
+ return {client:val('qcustomer'),company:val('qcompany'),email:val('qemail'),property:val('qproperty')||val('job'),address:val('qaddress'),number:val('qnumber'),date:qdate,valid:!Number.isNaN(validDate.valueOf())?localDate(validDate):'',validDays,tone:val('qtone'),presentation:val('qshow'),scope:val('qscope'),terms:val('qterms'),signature:val('qsignature'),items,subtotal,discount,fee,total,lineQty,stalls:Number($('stallCount').textContent)||0,pending:markings.filter(m=>!m.confirmed).length};
+}
+function quoteKey(q){return JSON.stringify(q)}
+function emailText(q){
+ let first=q.client.split(/\s+/)[0],greeting=first?'Hi '+first+',':'Hello,',property=q.property||'your property',opening=q.tone==='friendly'?'Thank you for the opportunity to help with your parking lot. I’ve put together the following striping quote for '+property+'.':q.tone==='short'?'Please review our striping quote for '+property+'.':'Thank you for the opportunity to provide a pavement striping proposal for '+property+'. Based on the current takeoff, Liquid Coatings LLC proposes the following work:';
+ let scope=q.items.filter(i=>i.desc!=='Mobilization').map(i=>q.presentation==='itemized'?'- '+i.desc+': '+qtyText(i.qty)+' '+i.unit+' — '+money(i.amount):'- '+i.desc+': '+qtyText(i.qty)+' '+i.unit).join('\n');
+ let cost=q.presentation==='itemized'?(q.items.some(i=>i.desc==='Mobilization')?'\nMobilization: '+money(q.items.find(i=>i.desc==='Mobilization').amount):''):'';
+ if(q.discount)cost+='\nDiscount: -'+money(q.discount);if(q.fee)cost+='\nTax / other fee: '+money(q.fee);
+ let closing=q.tone==='short'?'Please let me know if you would like to proceed.':q.tone==='friendly'?'Let me know if you have any questions or would like to get this scheduled. I look forward to working with you.':'Please let me know if you have any questions, would like to discuss the scope, or are ready to schedule the work. We appreciate your consideration.';
+ return [greeting,opening,'Quote '+q.number+(q.address?'\nLocation: '+q.address:''),scope||'Scope to be reviewed.',q.scope?'Project notes:\n'+q.scope:'',cost.trim(),'Total proposed price: '+money(q.total),q.valid?'Quote valid through '+q.valid+'.':'',q.terms?'Terms: '+q.terms:'',closing,'Thank you,\n'+q.signature].filter(Boolean).join('\n\n');
+}
+function buildProposal(q){
+ const e=escHtml;let itemRows=q.items.map(i=>'<tr><td>'+e(i.desc)+'</td><td>'+qtyText(i.qty)+' '+e(i.unit)+'</td>'+(q.presentation==='itemized'?'<td>'+(i.unit==='SF'?i.rate.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:3}):money(i.rate))+'</td><td>'+money(i.amount)+'</td>':'')+'</tr>').join('');
+ return '<div class=&quot;proposal-title&quot;><div class=&quot;proposal-brand&quot;>LIQUID COATINGS LLC</div><h1 style=&quot;margin:5px 0;color:#18354b&quot;>Pavement Striping Proposal</h1><div>Annapolis, Maryland&amp;nbsp; | &amp;nbsp;443-510-3696</div></div><div class=&quot;proposal-meta&quot;><div><b>Prepared for</b><br>'+e(q.client||'Customer')+(q.company?'<br>'+e(q.company):'')+(q.email?'<br>'+e(q.email):'')+'<p><b>Property</b><br>'+e(q.property)+(q.address?'<br>'+e(q.address):'')+'</p></div><div><b>Quote number:</b> '+e(q.number)+'<br><b>Quote date:</b> '+e(q.date)+'<br><b>Valid through:</b> '+e(q.valid)+'</div></div><h2>Proposed scope of work</h2><table class=&quot;proposal-table&quot;><thead><tr><th>Description</th><th>Quantity</th>'+(q.presentation==='itemized'?'<th>Unit rate</th><th>Amount</th>':'')+'</tr></thead><tbody>'+itemRows+'</tbody></table>'+(q.presentation==='itemized'?'<p style=&quot;text-align:right&quot;>Subtotal: '+money(q.subtotal)+'</p>':'')+(q.discount?'<p style=&quot;text-align:right&quot;>Discount: −'+money(q.discount)+'</p>':'')+(q.fee?'<p style=&quot;text-align:right&quot;>Tax / other fee: '+money(q.fee)+'</p>':'')+'<div class=&quot;proposal-total&quot;>Total proposed price: '+money(q.total)+'</div>'+(q.scope?'<h2>Project notes</h2><div class=&quot;proposal-notes&quot;>'+e(q.scope)+'</div>':'')+(q.terms?'<h2>Terms and exclusions</h2><div class=&quot;proposal-notes&quot;>'+e(q.terms)+'</div>':'')+'<h2>Prepared by</h2><div class=&quot;proposal-notes&quot;>'+e(q.signature)+'</div><div style=&quot;margin-top:30px;border-top:1px solid #cad4de;padding-top:10px;color:#607384;font-size:12px&quot;>Thank you for considering Liquid Coatings LLC.</div>';
+}
+function qnotice(s){$('qwarning').textContent=s;$('qwarning').hidden=!s}
+function generateQuote(){
+ if(!val('qnumber')||!val('qdate')){qnotice('Enter a quote number and date.');return}
+ let q=collectQuote();if(!q.property){qnotice('Enter a property / job name before generating the quote.');return}
+ if(!q.items.length||q.items.every(i=>i.desc==='Mobilization')){qnotice('Add verified takeoff quantities or other priced work before generating the quote.');return}
+ if(q.pending&amp;&amp;!confirm(q.pending+' unconfirmed marking candidate(s) are excluded. Have you reviewed the takeoff and wish to continue?'))return;
+ generated=q;$('qsubject').value='Liquid Coatings LLC | Striping quote '+q.number+' | '+q.property;$('qbody').value=emailText(q);$('qtotal').textContent=money(q.total);
+ $('qitems').innerHTML='<table><thead><tr><th>Scope</th><th>Quantity</th><th>Amount</th></tr></thead><tbody>'+q.items.map(i=>'<tr><td>'+escHtml(i.desc)+'</td><td>'+qtyText(i.qty)+' '+escHtml(i.unit)+'</td><td>'+money(i.amount)+'</td></tr>').join('')+'</tbody></table>';
+ quotePrint.innerHTML=buildProposal(q);$('qresult').hidden=false;$('qstatus').textContent='Generated – review';for(let id of ['qprint','qcopy','qopen','qai','qsave'])$(id).disabled=false;
+ qnotice(q.pending?q.pending+' pending candidates excluded. Verify scope before sending.':'');$('qresult').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function freshQuote(){if(!generated){qnotice('Generate the quote first.');return false}if(quoteKey(collectQuote())!==quoteKey(generated)){$('qstatus').textContent='Estimate changed';qnotice('The takeoff, quote details or pricing changed. Generate the quote again before sending or exporting.');return false}return true}
+async function copyQuoteText(s){try{await navigator.clipboard.writeText(s);return true}catch(e){let t=document.createElement('textarea');t.value=s;t.style.position='fixed';t.style.left='-10000px';document.body.appendChild(t);t.select();let ok=document.execCommand('copy');t.remove();return ok}}
+$('qgenerate').onclick=generateQuote;
+$('qprint').onclick=()=>{if(freshQuote()){quotePrint.innerHTML=buildProposal(generated);window.print()}};
+$('qcopy').onclick=async()=>{if(freshQuote()){let ok=await copyQuoteText('Subject: '+val('qsubject')+'\n\n'+val('qbody'));qnotice(ok?'Email copied to clipboard. Paste it into your email app.':'Copy failed. Select and copy the email text manually.')}};
+$('qopen').onclick=()=>{if(!freshQuote())return;let addr=generated.email;if(!/^[^\s@?&amp;,;]+@[^\s@?&amp;,;]+\.[^\s@?&amp;,;]+$/.test(addr)){qnotice('Enter one valid customer email address, then generate the quote again.');$('qemail').focus();return}if(!val('qsubject')||!val('qbody')){qnotice('Enter an email subject and body before opening the draft.');return}let url='mailto:'+encodeURIComponent(addr)+'?subject='+encodeURIComponent(val('qsubject'))+'&amp;body='+encodeURIComponent(val('qbody'));if(url.length>7000){qnotice('The draft is too long for some email apps. Use Copy email instead.');return}qnotice('Opening your email draft. Attach the saved proposal PDF if desired, review the message, then press Send.');window.location.href=url};
+$('qai').onclick=async()=>{if(!freshQuote())return;let prompt='Rewrite the following customer quote email in a polished, '+generated.tone+' tone for Liquid Coatings LLC. Preserve every quantity, price, quote number, dates and terms exactly. Do not invent commitments or discounts. Return a subject and email body.\n\nSubject: '+val('qsubject')+'\n\n'+val('qbody');let ok=await copyQuoteText(prompt);qnotice(ok?'AI refinement prompt copied. Paste into ChatGPT, then replace the editable email text with the revised version. Review numbers before sending.':'Could not copy the prompt.')};
+$('qsave').onclick=()=>{if(!freshQuote())return;let content=JSON.stringify({...generated,subject:val('qsubject'),emailBody:val('qbody')},null,2),url=URL.createObjectURL(new Blob([content],{type:'application/json'}));download('Liquid-Coatings-Quote-'+generated.number.replace(/[^a-z0-9_-]/gi,'_')+'.json',url);setTimeout(()=>URL.revokeObjectURL(url),1000)};
+</script>
+<script>
+// V3.2: branded proposal + private, authorized Gmail sending.
+document.title='Liquid Coatings | Parking Takeoff &amp; Quotes V3.2';
+document.querySelector('h1').textContent='Parking Takeoff &amp; Quotes V3.2';
+const gmailBox=document.createElement('div');gmailBox.className='card pad';gmailBox.style.marginTop='18px';gmailBox.innerHTML=`
+<div class=&quot;topline&quot;><div><h2>Company logo &amp; Gmail delivery</h2><p class=&quot;muted&quot; style=&quot;margin:0&quot;>Add your Liquid Coatings logo to the proposal and branded email.</p></div><span id=&quot;gmailMode&quot; class=&quot;pill&quot; style=&quot;color:#18354b&quot;>Offline mode</span></div>
+<div class=&quot;line&quot; style=&quot;flex-wrap:wrap&quot;><label class=&quot;upload&quot;>Upload company logo<input id=&quot;brandFile&quot; type=&quot;file&quot; accept=&quot;image/png,image/jpeg,image/webp&quot;></label><button id=&quot;brandRemove&quot;>Remove logo</button><img id=&quot;brandThumb&quot; alt=&quot;Company logo preview&quot; hidden style=&quot;max-width:160px;max-height:95px;object-fit:contain;background:#fff;border:1px solid #dce5eb;border-radius:6px;padding:5px&quot;></div>
+<div class=&quot;muted&quot; id=&quot;brandStatus&quot;>Upload your supplied Liquid Coatings logo once to use it on quotes.</div>
+<div class=&quot;toolbar&quot; style=&quot;margin-top:14px&quot;><button id=&quot;gmailSend&quot; class=&quot;primary&quot; disabled>Send branded quote via Gmail</button><button id=&quot;gmailDraft&quot; disabled>Open Gmail draft</button><button id=&quot;gmailPreview&quot; disabled>Preview branded email</button></div>
+<p class=&quot;muted&quot; id=&quot;gmailInfo&quot;></p>
+<div class=&quot;note&quot; id=&quot;gmailNotice&quot; hidden></div>
+<div id=&quot;emailPreview&quot; hidden style=&quot;border:1px solid #ccd8e2;border-radius:8px;overflow:hidden;margin-top:15px&quot;></div>
+`;
+quotePanel.querySelector('.toolbar').after(gmailBox);
+let logoData='', gmailBusy=false, lastSentKey='';
+const connected=typeof google!=='undefined'&amp;&amp;google.script&amp;&amp;google.script.run;
+$('gmailMode').textContent=connected?'Google account connected via Apps Script':'Offline / draft mode';
+$('gmailInfo').textContent=connected?'The Gmail send button uses the authorized Google account. It sends only after you review and confirm the recipient.':'Direct Gmail sending requires the private Google Apps Script setup. In this offline file, you can open a Gmail draft and attach your branded proposal PDF.';
+function gnotice(s){$('gmailNotice').textContent=s;$('gmailNotice').hidden=!s}
+function showLogo(){let im=$('brandThumb');im.hidden=!logoData;if(logoData)im.src=logoData;else im.removeAttribute('src');$('brandStatus').textContent=logoData?'Logo ready. It will appear in the proposal and the direct Gmail email.':'Upload your supplied Liquid Coatings logo once to use it on quotes.'}
+try{logoData=localStorage.getItem('liquidCoatingsLogoV32')||''}catch(e){}showLogo();
+$('brandFile').onchange=e=>{let f=e.target.files[0];if(!f)return;let im=new Image(),url=URL.createObjectURL(f);im.onload=()=>{let z=document.createElement('canvas'),scale=Math.min(1,480/im.width,320/im.height);z.width=Math.max(1,Math.round(im.width*scale));z.height=Math.max(1,Math.round(im.height*scale));z.getContext('2d').drawImage(im,0,0,z.width,z.height);logoData=z.toDataURL('image/png');try{localStorage.setItem('liquidCoatingsLogoV32',logoData)}catch(e){}showLogo();URL.revokeObjectURL(url);e.target.value='';gnotice('Logo added. It is ready for your next quote.')};im.onerror=()=>{URL.revokeObjectURL(url);gnotice('Could not open that logo. Try a PNG, JPEG or WebP image.')};im.src=url};
+$('brandRemove').onclick=()=>{logoData='';try{localStorage.removeItem('liquidCoatingsLogoV32')}catch(e){}showLogo()};
+const plainBuildProposal=buildProposal;buildProposal=function(q){let out=plainBuildProposal(q);if(logoData)out=out.replace('<div class=&quot;proposal-title&quot;>','<div class=&quot;proposal-title&quot;><img alt=&quot;Liquid Coatings LLC logo&quot; src=&quot;'+escHtml(logoData)+'&quot; style=&quot;display:block;width:225px;max-height:150px;object-fit:contain;margin:0 0 10px&quot;>');return out};
+function emailHTML(q,body,logo){return '<div style=&quot;max-width:640px;margin:0 auto;font-family:Arial,sans-serif;color:#18354b&quot;><div style=&quot;background:#f1f8fc;border-bottom:4px solid #0878b5;padding:20px&quot;>'+(logo?'<img alt=&quot;Liquid Coatings LLC&quot; src=&quot;'+escHtml(logo)+'&quot; width=&quot;220&quot; style=&quot;max-width:100%;height:auto;display:block;margin:0 0 12px&quot;>':'<strong>LIQUID COATINGS LLC</strong>')+'<div style=&quot;font-size:21px;font-weight:bold;margin-top:10px&quot;>Pavement Striping Proposal</div><div style=&quot;font-size:14px;color:#506575&quot;>'+escHtml(q.property)+' · '+escHtml(q.number)+'</div></div><div style=&quot;padding:20px;line-height:1.55;font-size:15px&quot;>'+escHtml(body).replaceAll('\n','<br>')+'</div><div style=&quot;background:#142e45;color:#fff;text-align:center;padding:14px;font-size:13px&quot;>Liquid Coatings LLC · Annapolis, Maryland · 443-510-3696</div></div>'}
+const previousGenerate=$('qgenerate').onclick;
+$('qgenerate').onclick=()=>{previousGenerate();if(generated){$('gmailSend').disabled=!connected;$('gmailDraft').disabled=$('gmailPreview').disabled=false;$('emailPreview').hidden=true;gnotice('Review your generated quote and customer email before sending.')}};
+const gmailAddress=()=>{let addr=generated?.email||'';return /^[^\s@?&amp;,;]+@[^\s@?&amp;,;]+\.[^\s@?&amp;,;]+$/.test(addr)?addr:''};
+$('gmailPreview').onclick=()=>{if(!freshQuote())return;$('emailPreview').innerHTML=emailHTML(generated,val('qbody'),logoData);$('emailPreview').hidden=false;$('emailPreview').scrollIntoView({behavior:'smooth',block:'start'})};
+$('gmailDraft').onclick=()=>{if(!freshQuote())return;let addr=gmailAddress();if(!addr){gnotice('Enter a valid customer email and regenerate the quote.');return}let link='https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to='+encodeURIComponent(addr)+'&amp;su='+encodeURIComponent(val('qsubject'))+'&amp;body='+encodeURIComponent(val('qbody'));if(link.length>7000){gnotice('The email is too long for the draft link. Use Copy email instead.');return}window.open(link,'_blank','noopener,noreferrer');gnotice('Gmail draft opened. Save your branded proposal PDF and attach it before sending. The draft link itself is plain text.')};
+$('gmailSend').onclick=()=>{if(!connected){gnotice('Direct sending is available after the private Apps Script installation.');return}if(gmailBusy||!freshQuote())return;let addr=gmailAddress();if(!addr){gnotice('Enter a valid customer email and regenerate the quote.');return}if(!logoData){gnotice('Upload the Liquid Coatings logo before sending a branded quote.');return}if(!val('qsubject')||!val('qbody')){gnotice('Enter a subject and message.');return}let payload={to:addr,subject:val('qsubject'),body:val('qbody'),quoteNumber:generated.number,property:generated.property,total:generated.total,logo:logoData};
+let key=JSON.stringify(payload);if(key===lastSentKey){gnotice('This exact email was already sent. Check your Gmail before sending again.');return}
+if(!confirm('Send this branded quote to '+addr+' for '+money(generated.total)+'?'))return;gmailBusy=true;$('gmailSend').disabled=true;gnotice('Sending through your authorized Google account…');
+google.script.run.withSuccessHandler(result=>{gmailBusy=false;$('gmailSend').disabled=false;if(result&amp;&amp;result.ok){lastSentKey=key;gnotice('Quote sent successfully to '+addr+'.');$('qstatus').textContent='Email sent'}else gnotice('The server did not confirm sending. Check Gmail before retrying.');}).withFailureHandler(error=>{gmailBusy=false;$('gmailSend').disabled=false;gnotice('Send not confirmed: '+(error&amp;&amp;error.message?error.message:'Check your Google account and deployment.')+' Check Gmail before retrying.');}).sendBrandedQuote(payload)};
+</script>
+<script>
+// V3.3: include the customer-facing aerial takeoff image in the Gmail message.
+document.title='Liquid Coatings | Parking Takeoff &amp; Quotes V3.3';
+document.querySelector('h1').textContent='Parking Takeoff &amp; Quotes V3.3';
+const aerialOptions=document.createElement('div');
+aerialOptions.className='field';
+aerialOptions.style.marginTop='15px';
+aerialOptions.innerHTML='<label>Image included in customer email</label><select id=&quot;emailImageMode&quot;><option value=&quot;marked&quot;>Annotated aerial image – reviewed takeoff</option><option value=&quot;original&quot;>Original aerial image</option><option value=&quot;none&quot;>No aerial image</option></select><p class=&quot;muted&quot;>The image appears beneath the quote in the branded email. Unconfirmed special-marking candidates and unfinished clicks are excluded from the annotated image.</p><button id=&quot;downloadEmailImage&quot;>Download selected aerial image</button>';
+gmailBox.querySelector('.toolbar').before(aerialOptions);
+function emailAerial(){
+ const mode=$('emailImageMode').value;
+ if(mode==='none')return null;
+ if(!image)return null;
+ let src=image;
+ if(mode==='marked'){
+   const all=markings,oldDraft=draft,oldManual=manualStart,oldMarkDraft=markDraft;
+   try{markings=all.filter(m=>m.confirmed);draft=[];manualStart=null;markDraft=null;draw();const safe=document.createElement('canvas');safe.width=c.width;safe.height=c.height;safe.getContext('2d').drawImage(c,0,0);src=safe;}
+   finally{markings=all;draft=oldDraft;manualStart=oldManual;markDraft=oldMarkDraft;draw()}
+ }
+ const z=document.createElement('canvas'),scale=Math.min(1,1600/Math.max(src.width,src.height));
+ z.width=Math.max(1,Math.round(src.width*scale));z.height=Math.max(1,Math.round(src.height*scale));
+ let x=z.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,z.width,z.height);x.drawImage(src,0,0,z.width,z.height);
+ let data=z.toDataURL('image/jpeg',.86);
+ if(data.length>2000000)data=z.toDataURL('image/jpeg',.65);
+ return {data,caption:mode==='marked'?'Aerial takeoff – proposed pavement markings':'Aerial reference – property overview',filename:mode==='marked'?'Liquid-Coatings-Annotated-Aerial.jpg':'Liquid-Coatings-Property-Aerial.jpg'};
+}
+function aerialBlock(a){if(!a)return '';return '<div style=&quot;padding:20px;border-top:1px solid #d9e4eb&quot;><div style=&quot;font-weight:bold;font-size:16px;margin-bottom:10px&quot;>'+escHtml(a.caption)+'</div><img alt=&quot;'+escHtml(a.caption)+'&quot; src=&quot;'+escHtml(a.data)+'&quot; style=&quot;display:block;width:100%;max-width:600px;height:auto;border:1px solid #ccd8e2;border-radius:6px&quot;><div style=&quot;font-size:12px;color:#607384;margin-top:7px&quot;>Aerial reference for the proposed work. Final layout and site conditions to be verified.</div></div>'}
+const previousEmailHtml=emailHTML;emailHTML=function(q,body,logo,a){let out=previousEmailHtml(q,body,logo);return a?out.replace('<div style=&quot;background:#142e45;color:#fff;text-align:center',aerialBlock(a)+'<div style=&quot;background:#142e45;color:#fff;text-align:center'):out};
+$('downloadEmailImage').onclick=()=>{let a=emailAerial();if(!a){gnotice('Choose an image inclusion option and upload a parking lot image first.');return}download(a.filename,a.data);gnotice('Aerial image downloaded. You can attach it manually to a Gmail draft.')};
+$('gmailPreview').onclick=()=>{if(!freshQuote())return;let a=emailAerial();if($('emailImageMode').value!=='none'&amp;&amp;!a){gnotice('No aerial image is loaded. Upload an image or choose No aerial image.');return}$('emailPreview').innerHTML=emailHTML(generated,val('qbody'),logoData,a);$('emailPreview').hidden=false;$('emailPreview').scrollIntoView({behavior:'smooth',block:'start'})};
+const priorDraft=$('gmailDraft').onclick;$('gmailDraft').onclick=()=>{priorDraft();if(image&amp;&amp;$('emailImageMode').value!=='none')gnotice('Gmail draft is plain text. Click Download selected aerial image and attach it along with your branded proposal PDF.')};
+$('gmailSend').onclick=()=>{if(!connected){gnotice('Direct sending is available after the private Apps Script installation.');return}if(gmailBusy||!freshQuote())return;let addr=gmailAddress();if(!addr){gnotice('Enter a valid customer email and regenerate the quote.');return}if(!logoData){gnotice('Upload the Liquid Coatings logo before sending a branded quote.');return}if(!val('qsubject')||!val('qbody')){gnotice('Enter a subject and message.');return}
+let aerial=emailAerial();if($('emailImageMode').value!=='none'&amp;&amp;!aerial){gnotice('No aerial image is loaded. Upload an image or choose No aerial image.');return}
+let payload={to:addr,subject:val('qsubject'),body:val('qbody'),quoteNumber:generated.number,property:generated.property,total:generated.total,logo:logoData,aerial:aerial?.data||'',aerialCaption:aerial?.caption||''};
+let key=JSON.stringify(payload);if(key===lastSentKey){gnotice('This exact email was already sent. Check your Gmail before sending again.');return}
+if(!confirm('Send this branded quote '+(aerial?'with the selected aerial image ':'')+'to '+addr+' for '+money(generated.total)+'?'))return;gmailBusy=true;$('gmailSend').disabled=true;gnotice('Sending through your authorized Google account…');
+google.script.run.withSuccessHandler(result=>{gmailBusy=false;$('gmailSend').disabled=false;if(result&amp;&amp;result.ok){lastSentKey=key;gnotice('Quote '+(aerial?'and aerial image ':'')+'sent successfully to '+addr+'.');$('qstatus').textContent='Email sent'}else gnotice('The server did not confirm sending. Check Gmail before retrying.');}).withFailureHandler(error=>{gmailBusy=false;$('gmailSend').disabled=false;gnotice('Send not confirmed: '+(error&amp;&amp;error.message?error.message:'Check your Google account and deployment.')+' Check Gmail before retrying.');}).sendBrandedQuote(payload)};
+</script>
+<script>
+// V4: sealcoating square-foot takeoff and itemized mobilization, integrated with quotes.
+document.title='Liquid Coatings | Pavement Estimator V4';
+document.querySelector('h1').textContent='Pavement Estimator V4';
+document.querySelector('header p').textContent='Striping, sealcoating, mobilization and branded customer quotes';
+const serviceCard=document.createElement('div');serviceCard.className='card pad';serviceCard.id='serviceCard';serviceCard.style.margin='14px 0';
+serviceCard.innerHTML=`
+<div class=&quot;topline&quot;><div><h2>Additional service estimating</h2><div class=&quot;muted&quot;>Calculate sealcoating and mobilization charges alongside the striping takeoff.</div></div><span id=&quot;svcTotal&quot; class=&quot;pill&quot; style=&quot;color:#18354b&quot;>$150.00</span></div>
+<div class=&quot;toolbar&quot; style=&quot;margin-top:14px&quot;><button id=&quot;tabSeal&quot; class=&quot;active&quot;>Sealcoating</button><button id=&quot;tabMob&quot;>Mobilization</button></div>
+<div id=&quot;sealTab&quot;>
+<div class=&quot;settings&quot; style=&quot;margin:15px 0&quot;><div class=&quot;field&quot;><label>Sealcoating selling rate ($ per SF)</label><input id=&quot;sealRate&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.001&quot; value=&quot;0.20&quot;></div><div class=&quot;field&quot;><label>Coats included in rate</label><select id=&quot;sealCoats&quot;><option value=&quot;1&quot;>1 coat</option><option value=&quot;2&quot; selected>2 coats</option><option value=&quot;3&quot;>3 coats</option></select></div></div>
+<p class=&quot;muted&quot;>Enter measured square footage for each paved area. Deduct islands, sidewalks or uncoated areas. The starting rate is an editable example for the complete number of coats.</p>
+<div class=&quot;line&quot; style=&quot;flex-wrap:wrap&quot;><button id=&quot;sealAdd&quot;>+ Add paved area</button><button id=&quot;sealExclude&quot;>+ Add exclusion</button><button id=&quot;sealClear&quot;>Clear areas</button></div>
+<div class=&quot;rows&quot;><table><thead><tr><th>Area name</th><th>Include / deduct</th><th>Square feet</th><th>Source</th><th></th></tr></thead><tbody id=&quot;sealAreas&quot;></tbody></table></div>
+<div class=&quot;stats&quot; style=&quot;margin-top:15px&quot;><div class=&quot;metric&quot;><b id=&quot;sealGross&quot;>0</b><small>Gross SF</small></div><div class=&quot;metric&quot;><b id=&quot;sealDeduct&quot;>0</b><small>Deducted SF</small></div><div class=&quot;metric&quot;><b id=&quot;sealNet&quot;>0</b><small>Billable SF</small></div><div class=&quot;metric&quot;><b id=&quot;sealAmount&quot;>$0.00</b><small>Sealcoating</small></div></div>
+<div class=&quot;notice&quot;><b>Optional aerial area measurement</b><p>Use a straight-down image and a known distance from Google Earth. Calibrate once, then trace pavement boundaries or exclusions. Measurements from tilted images are approximate.</p><div class=&quot;settings&quot;><div class=&quot;field&quot;><label>Known reference distance (ft)</label><input id=&quot;sealRef&quot; type=&quot;number&quot; min=&quot;1&quot; step=&quot;.1&quot; value=&quot;50&quot;></div><div class=&quot;field&quot;><label>Calibrated scale</label><input id=&quot;sealScale&quot; readonly value=&quot;Not calibrated&quot;></div></div><div class=&quot;line&quot; style=&quot;flex-wrap:wrap&quot;><button id=&quot;sealCalibrate&quot;>Calibrate scale</button><button id=&quot;sealTrace&quot;>Trace paved area</button><button id=&quot;sealTraceExclude&quot;>Trace exclusion</button><button id=&quot;sealFinish&quot; disabled>Finish polygon</button><button id=&quot;sealCancel&quot;>Cancel</button></div><p id=&quot;sealStatus&quot; class=&quot;muted&quot;>Enter known square footage or calibrate to start tracing.</p></div>
+</div>
+<div id=&quot;mobTab&quot; hidden>
+<div class=&quot;field&quot; style=&quot;margin-top:15px&quot;><label>Mobilization pricing method</label><select id=&quot;mobMethod&quot;><option value=&quot;flat&quot;>Flat mobilization charge</option><option value=&quot;detail&quot;>Itemized costs + markup</option></select></div>
+<div id=&quot;mobFlatBlock&quot;><div class=&quot;field&quot; style=&quot;margin-top:12px&quot;><label>Flat mobilization charge ($)</label><input id=&quot;mobFlat&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.01&quot; value=&quot;150&quot;></div></div>
+<div id=&quot;mobDetailBlock&quot; hidden><p class=&quot;muted&quot;>Enter your actual mobilization costs. Add a markup if desired. These internal costs will be exported to your worksheet; the customer quote shows a single combined mobilization charge.</p><div class=&quot;rows&quot;><table><thead><tr><th>Cost category</th><th>Cost ($)</th><th></th></tr></thead><tbody id=&quot;mobRows&quot;></tbody></table></div><div class=&quot;line&quot;><button id=&quot;mobAdd&quot;>+ Add expense</button></div><div class=&quot;field&quot; style=&quot;margin-top:12px&quot;><label>Markup on mobilization costs (%)</label><input id=&quot;mobMarkup&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.1&quot; value=&quot;0&quot;></div><div class=&quot;stats&quot; style=&quot;margin-top:12px&quot;><div class=&quot;metric&quot;><b id=&quot;mobCost&quot;>$0.00</b><small>Internal cost</small></div><div class=&quot;metric&quot;><b id=&quot;mobMarkupAmount&quot;>$0.00</b><small>Markup</small></div></div></div>
+<div class=&quot;total&quot;>Mobilization charge<b id=&quot;mobCharge&quot;>$150.00</b></div><p class=&quot;muted&quot;>This is a single charge added to the estimate, not an additional charge on top of the earlier mobilization input.</p>
+</div>`;
+document.querySelector('main > section').insertBefore(serviceCard, panel);
+let serviceJump=document.createElement('button');serviceJump.className='primary';serviceJump.textContent='Sealcoating &amp; mobilization';serviceJump.onclick=()=>serviceCard.scrollIntoView({behavior:'smooth',block:'start'});document.querySelector('header').append(serviceJump);
+let style4=document.createElement('style');style4.textContent='#sealAreas input,#sealAreas select,#mobRows input{width:100%;font:inherit;font-size:14px;padding:7px;border:1px solid #c7d4df;border-radius:6px}#sealAreas input[type=number],#mobRows input[type=number]{min-width:90px}#sealAreas input[type=text],#mobRows input[type=text]{min-width:140px}#sealAreas select{min-width:80px}#sealAreas button,#mobRows button{padding:5px 8px}';document.head.append(style4);
+let sealAreas=[{id:1,name:'Parking lot',deduct:false,sf:0,points:null}],sealId=2,ftPerPixel=0,areaMode='',areaDraft=[],areaRefPoint=null;
+let mobItems=['Travel &amp; fuel','Equipment transport','Crew mobilization','Setup / traffic control','Other mobilization'].map((name,i)=>({id:i+1,name,cost:0})),mobNext=6;
+function switchServiceTab(which){$('sealTab').hidden=which!=='seal';$('mobTab').hidden=which!=='mob';$('tabSeal').classList.toggle('active',which==='seal');$('tabMob').classList.toggle('active',which==='mob')}
+$('tabSeal').onclick=()=>switchServiceTab('seal');$('tabMob').onclick=()=>switchServiceTab('mob');
+function sealTotals(){let gross=0,exclude=0;for(let a of sealAreas){if(a.deduct)exclude+=a.sf;else gross+=a.sf}let net=Math.max(0,gross-exclude);return {gross,exclude,net,rate:num('sealRate'),coats:Math.max(1,Number($('sealCoats').value)||1),amount:cents(net*num('sealRate'))}}
+function mobTotals(){let cost=cents(mobItems.reduce((s,i)=>s+i.cost,0)),markup=cents(cost*num('mobMarkup')/100);return {cost,markup,charge:$('mobMethod').value==='detail'?cents(cost+markup):cents(num('mobFlat'))}}
+function actualLineFeet(){return rows.reduce((sum,r)=>sum+(r.free?1:r.lines.length)*(r.len??num('length')),0)}
+function updateServiceTotals(){let s=sealTotals(),m=mobTotals();$('sealGross').textContent=qtyText(s.gross);$('sealDeduct').textContent=qtyText(s.exclude);$('sealNet').textContent=qtyText(s.net);$('sealAmount').textContent=money(s.amount);$('mobCost').textContent=money(m.cost);$('mobMarkupAmount').textContent=money(m.markup);$('mobCharge').textContent=money(m.charge);$('svcTotal').textContent=money(s.amount+m.charge);$('mob').value=m.charge;let t=markupTotals(),stripe=cents(actualLineFeet()*num('rate')),spec=kinds.reduce((sum,k)=>sum+cents(t[k[0]]*rates[k[0]]),0);$('price').textContent=money(cents(stripe+spec+cents(num('extras'))+s.amount+m.charge))}
+const beforeSvcRender=renderMarkings;renderMarkings=function(){beforeSvcRender();updateServiceTotals()};
+const originalMob=$('mob');originalMob.value='150';originalMob.readOnly=true;originalMob.title='Edit mobilization using the Mobilization tab';originalMob.addEventListener('click',()=>{switchServiceTab('mob');serviceCard.scrollIntoView({behavior:'smooth',block:'start'})});
+originalMob.closest('.field').querySelector('label').textContent='Mobilization (from tab) ($)';
+document.querySelector('aside .total').firstChild.textContent='Combined estimated price';
+function renderSealAreas(){let body=$('sealAreas');body.replaceChildren();for(let a of sealAreas){let tr=document.createElement('tr');tr.innerHTML='<td><input aria-label=&quot;Area name&quot; type=&quot;text&quot;></td><td><select aria-label=&quot;Area type&quot;><option value=&quot;include&quot;>Include</option><option value=&quot;deduct&quot;>Deduct</option></select></td><td><input aria-label=&quot;Area square feet&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.1&quot;></td><td>'+(a.points?'Traced':'Manual')+'</td><td><button>Delete</button></td>';let [name,area]=tr.querySelectorAll('input'),sel=tr.querySelector('select');name.value=a.name;area.value=a.sf;sel.value=a.deduct?'deduct':'include';name.onchange=()=>{a.name=name.value.trim()||'Area';draw()};area.onchange=()=>{a.sf=Math.max(0,Number(area.value)||0);if(a.points)a.points=null;renderSealAreas()};sel.onchange=()=>{a.deduct=sel.value==='deduct';renderSealAreas()};tr.querySelector('button').onclick=()=>{sealAreas=sealAreas.filter(x=>x.id!==a.id);renderSealAreas()};body.append(tr)}updateServiceTotals();draw()}
+function newArea(deduct,points=null,sf=0){sealAreas.push({id:sealId++,name:deduct?'Exclusion '+sealId:'Paved area '+sealId,deduct,sf,points});renderSealAreas()}
+$('sealAdd').onclick=()=>newArea(false);$('sealExclude').onclick=()=>newArea(true);$('sealClear').onclick=()=>{if(confirm('Clear all sealcoating areas?')){sealAreas=[];renderSealAreas()}};
+for(let id of ['sealRate','sealCoats','mobFlat','mobMarkup'])$(id).addEventListener('input',updateServiceTotals);
+function renderMob(){let body=$('mobRows');body.replaceChildren();for(let m of mobItems){let tr=document.createElement('tr');tr.innerHTML='<td><input aria-label=&quot;Cost category&quot; type=&quot;text&quot;></td><td><input aria-label=&quot;Cost amount&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;.01&quot;></td><td><button>Delete</button></td>';let [name,cost]=tr.querySelectorAll('input');name.value=m.name;cost.value=m.cost;name.onchange=()=>{m.name=name.value.trim()||'Other expense'};cost.oninput=()=>{m.cost=Math.max(0,Number(cost.value)||0);updateServiceTotals()};tr.querySelector('button').onclick=()=>{mobItems=mobItems.filter(x=>x.id!==m.id);renderMob()};body.append(tr)}updateServiceTotals()}
+$('mobAdd').onclick=()=>{mobItems.push({id:mobNext++,name:'Additional expense',cost:0});renderMob()};
+$('mobMethod').onchange=()=>{let detail=$('mobMethod').value==='detail';$('mobFlatBlock').hidden=detail;$('mobDetailBlock').hidden=!detail;updateServiceTotals()};
+// Calibrated polygons: points are in original working-image coordinates.
+function polygonArea(points){let area=0;for(let i=0;i<points.length;i++){let a=points[i],b=points[(i+1)%points.length];area+=a.x*b.y-b.x*a.y}return Math.abs(area)/2}
+const drawBeforeArea=draw;draw=function(){drawBeforeArea();if(!image)return;ctx.save();const lw=Math.max(2,c.width/650);function outline(points,deduct,finished){if(!points.length)return;ctx.beginPath();ctx.moveTo(points[0].x,points[0].y);for(let p of points.slice(1))ctx.lineTo(p.x,p.y);if(finished)ctx.closePath();ctx.strokeStyle=deduct?'#ff6b6b':'#00e6d0';ctx.lineWidth=lw*1.5;ctx.setLineDash(finished?[]:[6,4]);if(finished){ctx.fillStyle=deduct?'rgba(255,85,85,.12)':'rgba(0,230,208,.10)';ctx.fill()}ctx.stroke();ctx.setLineDash([]);for(let p of points){ctx.fillStyle=ctx.strokeStyle;ctx.beginPath();ctx.arc(p.x,p.y,lw,0,Math.PI*2);ctx.fill()}}for(let a of sealAreas)if(a.points){outline(a.points,a.deduct,true);let p=a.points[0];ctx.font='bold '+Math.max(13,c.width/130)+'px system-ui';let label=a.name+' · '+qtyText(a.sf)+' SF';ctx.fillStyle='#132d42';ctx.fillRect(p.x,p.y-20,ctx.measureText(label).width+8,20);ctx.fillStyle=a.deduct?'#ff6b6b':'#00e6d0';ctx.fillText(label,p.x+4,p.y-5)}if(areaDraft.length)outline(areaDraft,areaMode==='exclude',false);if(areaRefPoint)outline([areaRefPoint],false,false);ctx.restore()};
+function areaMsg(s){$('sealStatus').textContent=s;message(s)}
+function stopArea(){areaMode='';areaDraft=[];areaRefPoint=null;$('sealFinish').disabled=true;draw()}
+function startArea(mode){if(!image){areaMsg('Upload a parking lot image first.');return}if(mode!=='calibrate'&amp;&amp;!ftPerPixel){areaMsg('Calibrate the image scale first using a known distance.');return}if(mode==='calibrate'&amp;&amp;!num('sealRef')){areaMsg('Enter a known reference distance in feet.');return}stopArea();areaMode=mode;draft=[];manualStart=null;markMode='';markDraft=null;areaMsg(mode==='calibrate'?'Click both endpoints of your known reference distance on the image.':'Click each corner around the pavement boundary, then click Finish polygon.');$('stage').scrollIntoView({behavior:'smooth',block:'center'})}
+$('sealCalibrate').onclick=()=>startArea('calibrate');$('sealTrace').onclick=()=>startArea('trace');$('sealTraceExclude').onclick=()=>startArea('exclude');$('sealCancel').onclick=()=>{stopArea();areaMsg('Area drawing canceled.')};
+const oldSetMode4=setMode;setMode=function(m){stopArea();oldSetMode4(m)};const oldSpecialMode4=specialMode;specialMode=function(m){stopArea();oldSpecialMode4(m)};
+let cClick4=c.onclick;c.onclick=e=>{if(!areaMode){cClick4(e);return}if(!image)return;let p=coords(e);if(areaMode==='calibrate'){if(!areaRefPoint){areaRefPoint=p;areaMsg('Click the second reference endpoint.');draw();return}let distPx=Math.hypot(p.x-areaRefPoint.x,p.y-areaRefPoint.y);if(distPx<2){areaMsg('The reference points are too close. Try again.');areaRefPoint=null;draw();return}ftPerPixel=num('sealRef')/distPx;$('sealScale').value=ftPerPixel.toFixed(4)+' ft/px';for(let a of sealAreas)if(a.points)a.sf=Math.round(polygonArea(a.points)*ftPerPixel*ftPerPixel*10)/10;stopArea();renderSealAreas();areaMsg('Image calibrated. You may now trace sealcoating areas.')}else{areaDraft.push(p);$('sealFinish').disabled=areaDraft.length<3;areaMsg(areaDraft.length+' corners selected. Click more corners or Finish polygon.');draw()}};
+$('sealFinish').onclick=()=>{if(areaDraft.length<3||!ftPerPixel)return;let points=areaDraft.slice(),sf=Math.round(polygonArea(points)*ftPerPixel*ftPerPixel*10)/10;if(sf<=0){areaMsg('The traced area is too small or invalid. Try again.');return}let deduct=areaMode==='exclude';stopArea();newArea(deduct,points,sf);areaMsg(qtyText(sf)+' square feet added as '+(deduct?'an exclusion.':'paved area.'))};
+const priorFile4=$('file').onchange;$('file').onchange=e=>{let previous=image;priorFile4(e);if(!e.target.value)return;let timer=setInterval(()=>{if(image!==previous){clearInterval(timer);stopArea();ftPerPixel=0;$('sealScale').value='Not calibrated';sealAreas=sealAreas.filter(a=>!a.points);renderSealAreas();areaMsg('New image loaded. Manual areas retained; recalibrate for new traces.')}},80);setTimeout(()=>clearInterval(timer),10000)};
+const oldEmailAerial4=emailAerial;emailAerial=function(){let d=areaDraft,p=areaRefPoint;try{areaDraft=[];areaRefPoint=null;return oldEmailAerial4()}finally{areaDraft=d;areaRefPoint=p;draw()}};
+// Use the same sealcoating and mobilization amounts in the quote, PDF, CSV and Gmail.
+const collectQuote3=collectQuote;collectQuote=function(){let q=collectQuote3(),s=sealTotals(),m=mobTotals();if(s.net>0)q.items.unshift({desc:'Asphalt sealcoating ('+s.coats+' '+(s.coats===1?'coat':'coats')+')',qty:s.net,unit:'SF',rate:s.rate,amount:s.amount});q.subtotal=cents(q.items.reduce((sum,i)=>sum+i.amount,0));q.discount=cents(Math.min(q.subtotal,num('qdiscount')));q.total=cents(q.subtotal-q.discount+q.fee);q.sealcoating=s;q.mobilization={method:$('mobMethod').value,...m};q.sealAreas=sealAreas.map(a=>({name:a.name,deduct:a.deduct,sf:a.sf}));return q};
+const emailText3=emailText;emailText=function(q){return emailText3(q).replaceAll('pavement striping proposal','pavement maintenance proposal').replaceAll('striping quote','pavement maintenance quote')};
+const buildProposal3=buildProposal;buildProposal=function(q){return buildProposal3(q).replace('Pavement Striping Proposal','Pavement Maintenance Proposal')};
+const emailHTML3=emailHTML;emailHTML=function(q,body,logo,a){return emailHTML3(q,body,logo,a).replace('Pavement Striping Proposal','Pavement Maintenance Proposal')};
+const generate3=$('qgenerate').onclick;$('qgenerate').onclick=()=>{let previous=generated;generate3();if(generated&amp;&amp;generated!==previous)$('qsubject').value='Liquid Coatings LLC | Pavement maintenance quote '+generated.number+' | '+generated.property};
+$('csv').onclick=()=>{let esc=v=>'&quot;'+String(v).replaceAll('&quot;','&quot;&quot;')+'&quot;',totals=markupTotals(),s=sealTotals(),m=mobTotals(),data=[['Property',$('job').value],['Row','Paint lines','Estimated stalls','Length per line (ft)','Total LF'],...rows.map(r=>{let n=r.free?1:r.lines.length,len=r.len??num('length');return[r.free?'Manual line':'Row '+r.id,n,r.free?0:Math.max(0,n-1),len,n*len]}),['Total parking lines',$('lineCount').textContent],['Estimated stalls',$('stallCount').textContent],['Total LF',actualLineFeet()],['Parking line rate',num('rate')],['Parking line total',cents(actualLineFeet()*num('rate'))],[],['Special marking','Confirmed quantity','Unit','Rate','Total'],...kinds.map(k=>[k[1],totals[k[0]],k[2],rates[k[0]],cents(totals[k[0]]*rates[k[0]])]),['Pending candidates excluded',markings.filter(m=>!m.confirmed).length],[],['Sealcoating area','Include/deduct','Square feet','Source'],...sealAreas.map(a=>[a.name,a.deduct?'Deduct':'Include',a.sf,a.points?'Traced':'Manual']),['Gross SF',s.gross],['Excluded SF',s.exclude],['Billable SF',s.net],['Coats',s.coats],['Rate per SF',s.rate],['Sealcoating total',s.amount],[],['Mobilization method',$('mobMethod').value],...($('mobMethod').value==='detail'?[['Internal category','Cost'],...mobItems.map(i=>[i.name,i.cost]),['Internal cost',m.cost],['Markup',m.markup]]:[]),['Mobilization charge',m.charge],['Other charges',num('extras')],['Estimated price',$('price').textContent]].map(a=>a.map(esc).join(',')).join('\n');let url=URL.createObjectURL(new Blob([data],{type:'text/csv'}));download('Liquid-Coatings-Pavement-Estimate-V4.csv',url);setTimeout(()=>URL.revokeObjectURL(url),1000)};
+renderSealAreas();renderMob();updateServiceTotals();
+</script></body></html>
+"></iframe></section></main><script>const $ = (selector) => document.querySelector(selector);
+const tools = [
+  ['home','Overview','⌂',''],
+["daily-log","Daily job log","▤","Save job notes, crew activity and photos."],["materials","Materials calculator","▦","Estimate materials, waste and costs."],["support","AI question support","?","Prepare a detailed question for ChatGPT."],["maintenance","Maintenance calendar","▣","Plan property service and recurring visits."],["profit","Job profit tracker","$","Track income, labor, materials and billing costs."],["marketing","Marketing studio","✎","Draft ads, flyers and outreach."],["comparison","Before and after","◐","Compare photos or preview sealcoating."],["equipment","Equipment and inspections","✓","Track readiness, inspections and balances owed."],
+  ['lead-desk','Lead Desk','◎','Find prospects, manage follow-ups, and draft outreach.'],
+  ['estimator','Parking estimator','▤','Estimate striping, sealcoating, and mobilization.'],
+  ['weather','Weather score','☀','Check four services against the forecast.'],
+  ["rwis","Maryland RWIS","°","Check observed pavement temperature at Maryland road-weather stations."],
+  ['properties','Property research','⌖','Search satellite imagery and open Google Earth.'],
+  ['training','Video training','▷','Find demonstrations for all five service areas.'],
+  ['manual','Tool manuals','▧','Get step-by-step instructions for each tool.'],
+  ['growth','Weekly growth','✓','Work a fresh sales and follow-up checklist each week.'],
+  ['work','Jobber work playbook','▣','Track prep, production, and closeout by job number.'],
+  ['crm','Jobber CRM handoff','⇄','Queue client details and track Jobber handoffs.']
+];
+function node(tag, text, classes) {
+  const element = document.createElement(tag);
+  if (text != null) element.textContent = text;
+  if (classes) element.className = classes;
+  return element;
+}
+function link(text, href, external = false, classes) {
+  const a = node('a', text, classes);
+  a.href = href;
+  if (external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+  return a;
+}
+for (const [id,title,icon,description] of tools) {
+  const standalone = id.endsWith('.html');
+  const href = standalone ? id : '#' + id;
+  const nav = link(null,href,standalone);
+  nav.dataset.page = id;
+  const symbol = node('span',icon,'symbol');
+  symbol.setAttribute('aria-hidden','true');
+  nav.append(symbol,document.createTextNode(title));
+  $('#nav').append(nav);
+  if (description) {
+    const card = link(null,href,standalone,'card card-link');
+    card.append(symbol.cloneNode(true),node('h3',title),node('p',description));
+    $('#cards').append(card);
+  }
+}
+function route() {
+  const page = location.hash.substring(1);
+  const id = [...document.querySelectorAll('.view')].some(section => section.id === page) ? page : 'home';
+  for (const section of document.querySelectorAll('.view')) section.hidden = section.id !== id;
+  for (const a of document.querySelectorAll('nav a')) {
+    if (a.dataset.page === id) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  }
+  $('#crumb').textContent = 'Operations / ' + tools.find(tool => tool[0] === id)[1];
+}
+window.addEventListener('hashchange', () => { route(); window.scrollTo(0,0); });
+route();
+
+const eastern = 'America/New_York';
+function localTime(date, timeZone = eastern) {
+  return new Intl.DateTimeFormat('sv-SE',{timeZone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).format(date).replace(' ','T');
+}
+$('#today').textContent = new Intl.DateTimeFormat('en-US',{timeZone:eastern,weekday:'short',month:'short',day:'numeric',year:'numeric'}).format(new Date());
+$('#weather-form').elements.start.value = localTime(new Date(Date.now()+3600000)).slice(0,14)+'00';
+function read(key, fallback) {
+  try { return JSON.parse(localStorage.getItem('lc-hq:'+key)) ?? fallback; } catch { return fallback; }
+}
+function save(key, value) {
+  try { localStorage.setItem('lc-hq:'+key,JSON.stringify(value)); return true; }
+  catch { alert('This browser could not save the change. Check storage permissions and try again.'); return false; }
+}
+function values(form) { return Object.fromEntries([...new FormData(form)].map(([k,v])=>[k,v.trim()])); }
+function check(label, checked, change) {
+  const row = node('label',null,'check');
+  const box = node('input');
+  box.type = 'checkbox';
+  box.checked = checked;
+  box.addEventListener('change',()=>{ if (change(box.checked) === false) box.checked = !box.checked; });
+  row.append(box,document.createTextNode(label));
+  return row;
+}
+
+$('#property-form').addEventListener('submit',event=>{
+  event.preventDefault();
+  const {address} = values(event.currentTarget);
+  if (!address) return;
+  const query = encodeURIComponent(address);
+  const map = $('#property-map');
+  map.src = 'https://maps.google.com/maps?q='+query+'&t=k&z=18&output=embed';
+  map.hidden = false;
+  const actions = node('div',null,'actions');
+  actions.append(link('Open in Google Earth','https://earth.google.com/web/search/'+query,true),link('Open in Google Maps','https://www.google.com/maps/search/?api=1&query='+query,true));
+  $('#map-action').replaceChildren(actions);
+});
+
+const lessons = [
+ ['Sealcoating','Mixing, preparation, coverage and application','SealMaster asphalt sealcoating application training'],
+ ['Line striping','Layout, tip selection, stencil work and cleanup','Graco LineLazer pavement marking training'],
+ ['Paving','Asphalt placement, joints and compaction','Asphalt Institute asphalt paving compaction training'],
+ ['Sport courts','Surface prep, acrylic coats and line layout','SportMaster sport court resurfacing installation training'],
+ ['Crack sealing','Crack preparation, routing and hot-pour application','Crafco asphalt crack sealing training']
+];
+for(const [title,description,query] of lessons) {
+  const card = node('article',null,'card');
+  card.append(node('h3',title),node('p',description),link('Find training videos','https://www.youtube.com/results?search_query='+encodeURIComponent(query),true));
+  $('#training-cards').append(card);
+}
+const manuals = [
+ ['Lead Desk','Open the existing Lead Desk. Search for commercial properties, verify contact details, then add qualified prospects and set a follow-up. Review the draft and recipient before sending. Gmail requires your existing Apps Script web app URL and its authorization. Data from a previously downloaded copy stays in that browser origin.'],
+ ['Parking estimator','Open the V4 Estimator. Upload a clear overhead image, calibrate it with a known reference distance, then review the detected or manually counted markings. Enter sealcoat area and mobilization, check rates and totals, then preview your quote. Gmail and team features require the corresponding existing server setup.'],
+ ['Weather score','Enter the property ZIP or town and the site’s local start time. Set work hours and the post-work dry window from your product instructions. Select the correct location if several appear. Review the hourly table and check actual pavement and material conditions at the site.'],
+ ['Property research','Search for the street address and verify the map pin. Open the matching Google Earth search to inspect imagery and measure with the Earth ruler. Confirm field dimensions and current conditions before quoting.'],
+ ['Video training','Pick the service, open the video results, and choose the matching manufacturer and equipment model. Review its written instructions before field use.'],
+ ['Weekly growth playbook','Choose any date in the week you want to track. Check off completed tasks and review Friday’s results. Each week has its own checklist saved in the current browser.'],
+ ['Jobber work playbook','Review upcoming work in Jobber. Add the job number, property, and scheduled date here. Use the job checklist for work planning, field execution, and closeout. Update the actual schedule and job record in Jobber.'],
+ ['Jobber CRM handoff','Use Queue in HQ on a Lead Desk record, or enter contact details here. Review the queue, copy the record to Jobber, and save its Jobber ID here. The CSV is a handoff file. Live sync needs a Jobber developer app, approved scopes and account authorization.']
+];
+for (const [title,description] of manuals) {
+  const item = node('details');
+  item.append(node('summary',title),node('p',description));
+  $('#manual-list').append(item);
+}
+const growth = [
+ 'Monday · Pull five commercial properties or bid opportunities. Prioritize locations with worn markings or visible pavement issues.',
+ 'Monday · Review open estimates and choose the three accounts most likely to schedule work.',
+ 'Tuesday · Verify the property manager or facilities contact and send five tailored introductions.',
+ 'Wednesday · Schedule a walkthrough and document quantities, photos, access limits, and traffic needs.',
+ 'Wednesday · Build a scoped quote. Offer a bundled option where striping, sealcoating, or repairs fit together.',
+ 'Thursday · Follow up on open quotes and log each next step and due date.',
+ 'Friday · Ask a completed customer for a review or referral and save approved project photos.',
+ 'Friday · Count leads, walkthroughs, quotes, and wins. Carry unfinished follow-ups into next week.'
+];
+function monday(value) {
+  const date = new Date(value+'T12:00:00Z');
+  date.setUTCDate(date.getUTCDate()-((date.getUTCDay()+6)%7));
+  return date.toISOString().slice(0,10);
+}
+const currentWeek = monday(localTime(new Date()).slice(0,10));
+$('#growth-week').value = currentWeek;
+function renderGrowth() {
+  const week = monday($('#growth-week').value || currentWeek);
+  const done = read('growth:'+week,{});
+  const show = ()=>{
+    $('#growth-progress').textContent = 'Week of '+week+' · '+Object.values(done).filter(Boolean).length+' of '+growth.length+' complete';
+    const count = Object.values(read('growth:'+currentWeek,{})).filter(Boolean).length;
+    $('#week-progress').textContent = 'This week · '+count+'/'+growth.length+' growth tasks';
+  };
+  $('#growth-list').replaceChildren(...growth.map((task,index)=>check(task,!!done[index],value=>{
+    const next = {...done,[index]:value};
+    if (!save('growth:'+week,next)) return false;
+    done[index] = value;
+    show();
+  })));
+  show();
+}
+$('#growth-week').addEventListener('change',renderGrowth);
+renderGrowth();
+
+const workSteps = [
+ 'Confirm scope, site contact, access, parking closures, and crew arrival in Jobber.',
+ 'Review job weather, product limits, and contingency date.',
+ 'Stage equipment, materials, traffic controls, and safety gear.',
+ 'Photograph existing conditions and confirm layout with the site contact.',
+ 'Complete the approved work and document any scope changes in Jobber.',
+ 'Take final photos, confirm reopen instructions, and close out the job in Jobber.'
+];
+let jobs = read('jobs',[]);
+function renderJobs() {
+  const content = [];
+  const sorted = [...jobs].sort((a,b)=>a.date.localeCompare(b.date));
+  for (const job of sorted) {
+    const item = node('details');
+    const heading = node('summary');
+    function progress() {
+      heading.textContent = job.date+' · #'+job.number+' · '+job.title+' · '+Object.values(job.done).filter(Boolean).length+'/'+workSteps.length;
+    }
+    progress();
+    item.append(heading,...workSteps.map((task,index)=>check(task,!!job.done[index],value=>{
+      const done = {...job.done,[index]:value};
+      const next = jobs.map(record=>record.number===job.number?{...record,done}:record);
+      if (!save('jobs',next)) return false;
+      jobs = next;
+      job.done = done;
+      progress();
+    })));
+    content.push(item);
+  }
+  $('#work-list').replaceChildren(...content);
+}
+$('#work-form').addEventListener('submit',event=>{
+  event.preventDefault();
+  const form = event.currentTarget;
+  const entry = values(form);
+  if (!entry.number || !entry.title) return;
+  const prior = jobs.find(job=>job.number===entry.number);
+  const next = [...jobs.filter(job=>job.number!==entry.number),{...entry,done:prior?.done ?? {}}];
+  if (!save('jobs',next)) return;
+  jobs = next;
+  form.reset();
+  $('#work-status').textContent = prior?'Job schedule updated.':'Job added to the playbook.';
+  renderJobs();
+});
+renderJobs();
+
+let leads = read('leads',[]);
+const columns = ['first','last','company','email','phone','address','notes','jobberId'];
+function renderLeads() {
+  $('#crm-export').disabled = !leads.length;
+  $('#crm-list').replaceChildren(...leads.map(lead=>{
+    const card = node('article',null,'panel');
+    const name = [lead.first,lead.last].filter(Boolean).join(' ');
+    card.append(node('h3',[lead.company,name].filter(Boolean).join(' · ')),node('p',[lead.email,lead.phone,lead.address,lead.notes].filter(Boolean).join(' · ')));
+    const state = node('p',lead.jobberId?'Recorded in Jobber · '+lead.jobberId:'Pending handoff',lead.jobberId?'good':'flag');
+    const form = node('form',null,'inline');
+    const label = node('label','Jobber record ID');
+    const input = node('input');
+    input.required = true;
+    input.maxLength = 140;
+    input.value = lead.jobberId;
+    label.append(input);
+    const copy = node('button','Copy lead details');
+    copy.type = 'button';
+    copy.addEventListener('click', async ()=>{
+      try {
+        await navigator.clipboard.writeText(columns.filter(k=>lead[k]).map(k=>k+': '+lead[k]).join('\n'));
+        copy.textContent = 'Copied';
+      } catch { $('#crm-status').textContent = 'Clipboard access is unavailable. Use the CSV export.'; }
+    });
+    form.append(label,node('button','Save Jobber ID'),copy);
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      const jobberId = input.value.trim();
+      if (!jobberId) return;
+      const next = leads.map(record=>record.id===lead.id?{...record,jobberId}:record);
+      if (!save('leads',next)) return;
+      leads = next;
+      renderLeads();
+    });
+    card.append(state,form);
+    return card;
+  }));
+}
+$('#crm-form').addEventListener('submit',event=>{
+  event.preventDefault();
+  const form = event.currentTarget;
+  const entry = values(form);
+  if (!entry.first && !entry.last && !entry.company) { $('#crm-status').textContent = 'Enter a person or company name.'; return; }
+  if (entry.email && leads.some(lead=>lead.email.toLowerCase()===entry.email.toLowerCase() && lead.address.toLowerCase()===entry.address.toLowerCase())) {
+    $('#crm-status').textContent = 'That email and property are already in the queue.';
+    return;
+  }
+  const next = [{...entry,id:crypto.randomUUID(),jobberId:''},...leads];
+  if (!save('leads',next)) return;
+  leads = next;
+  form.reset();
+  $('#crm-status').textContent = 'Lead queued for Jobber.';
+  renderLeads();
+});
+$('#crm-export').addEventListener('click',()=>{
+  const escape = value => '"'+(/^[\s]*[=+@-]|^[\t\r\n]/.test(value)?"'"+value:value).replaceAll('"','""')+'"';
+  const csv = [['First name','Last name','Company','Email','Phone','Property address','Notes','Jobber record ID'],...leads.map(lead=>columns.map(k=>lead[k]||''))].map(row=>row.map(escape).join(',')).join('\r\n');
+  const url = URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));
+  const file = link(null,url);
+  file.download = 'Liquid-Coatings-Jobber-Handoff.csv';
+  file.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+renderLeads();
+
+const serviceRules = [
+ {name:'Line striping',min:50,max:95,wind:15,after:true},
+ {name:'Sealcoating',min:50,max:95,wind:15,after:true},
+ {name:'Paving',min:45,max:105,wind:25,after:false},
+ {name:'Crack sealing',min:40,max:100,wind:20,after:false}
+];
+function assess(rows, workHours, service) {
+  const work = rows.slice(0,workHours);
+  const rain = intervals => intervals.some(r=>r.rain>0 || r.chance>=40);
+  return [
+    [work.some(r=>r.temp<service.min || r.temp>service.max),'Air temperature outside '+service.min+'–'+service.max+'°F'],
+    [work.some(r=>r.wind>service.wind),'Wind above '+service.wind+' mph'],
+    [rain(work),'Forecast precipitation or 40%+ hourly chance during work'],
+    [service.after && rain(rows.slice(workHours)),'Forecast precipitation or 40%+ hourly chance after work']
+  ].filter(([fails])=>fails).map(([,reason])=>reason);
+}
+async function getJson(url) {
+  const response = await fetch(url,{signal:AbortSignal.timeout(15000)});
+  if (!response.ok) throw new Error('The weather provider returned HTTP '+response.status+'.');
+  return response.json();
+}
+const weatherForm = $('#weather-form');
+let requestId = 0;
+function locationName(place) { return [...new Set([place.name,place.admin2,place.admin1].filter(Boolean))].join(', '); }
+function status(message) { $('#weather-status').textContent = message; }
+async function showForecast(place, job, id) {
+  $('#choices').replaceChildren();
+  status('Loading forecast for '+locationName(place)+'…');
+  const params = new URLSearchParams({
+    latitude:place.latitude,longitude:place.longitude,timezone:place.timezone || 'auto',
+    forecast_days:16,temperature_unit:'fahrenheit',wind_speed_unit:'mph',precipitation_unit:'inch',
+    hourly:'temperature_2m,precipitation_probability,precipitation,wind_speed_10m'
+  });
+  try {
+    const forecast = await getJson('https://api.open-meteo.com/v1/forecast?'+params);
+    if (id!==requestId) return;
+    if (job.start<localTime(new Date(),forecast.timezone).slice(0,14)+'00') throw new Error('Choose the current hour or a future time at this location.');
+    const hour = forecast.hourly;
+    const start = hour.time.indexOf(job.start.slice(0,14)+'00');
+    const count = Number(job.hours)+Number(job.after)+(job.start.endsWith(':00')?0:1);
+    if (start<0 || hour.time.length<start+count) throw new Error('That full window falls outside the forecast. Choose a closer date or shorten the window.');
+    const rows = hour.time.slice(start,start+count).map((time,offset)=>{
+      const i = start+offset;
+      return {time,temp:hour.temperature_2m[i],wind:hour.wind_speed_10m[i],rain:hour.precipitation[i],chance:hour.precipitation_probability[i]};
+    });
+    if (rows.some(r=>[r.temp,r.wind,r.rain,r.chance].some(v=>!Number.isFinite(v)))) throw new Error('The provider has incomplete data for this window. Choose another time.');
+    const workHours = Number(job.hours)+(job.start.endsWith(':00')?0:1);
+    const cards = node('div',null,'cards');
+    for (const service of serviceRules) {
+      const flags = assess(rows,workHours,service);
+      const card = node('article',null,'card');
+      const verdict = flags.length?'Hold':'Weather looks workable';
+      card.append(node('h3',service.name),node('p',verdict+' · '+(100-25*flags.length)+'/100',flags.length?'flag':'good'));
+      if (flags.length) {
+        const list = node('ul');
+        list.append(...flags.map(reason=>node('li',reason)));
+        card.append(list);
+      }
+      card.append(node('p','Planning limits: '+service.min+'–'+service.max+'°F · wind up to '+service.wind+' mph','note'));
+      cards.append(card);
+    }
+    const table = node('table');
+    const header = table.createTHead().insertRow();
+    for (const label of ['Local time','Window','Air temp','Wind','Precipitation','Rain chance']) {
+      const th = node('th',label);
+      th.scope='col';
+      header.append(th);
+    }
+    const body = table.createTBody();
+    for (const [i,r] of rows.entries()) {
+      const tr = body.insertRow();
+      for (const value of [r.time.replace('T',' '),i<workHours?'Work':'After work',r.temp+'°F',r.wind+' mph',r.rain+' in',r.chance+'%']) tr.append(node('td',value));
+    }
+    const panel = node('div',null,'panel tablewrap');
+    panel.append(node('h2','Hourly forecast'),table);
+    const results = $('#weather-results');
+    results.replaceChildren(cards,panel);
+    cards.style.marginBottom='14px';
+    status(locationName(place)+' · '+forecast.timezone+' · starts '+job.start.replace('T',' '));
+  } catch (error) {
+    if (requestId===id) status('Forecast unavailable. '+error.message);
+  }
+}
+weatherForm.addEventListener('submit',async event=>{
+  event.preventDefault();
+  const job = values(weatherForm);
+  const id = ++requestId;
+  $('#weather-results').replaceChildren();
+  $('#choices').replaceChildren();
+  status('Finding the location…');
+  try {
+    const parts = job.place.split(',').map(part=>part.trim());
+    const term = parts[0];
+    const state = parts[1]?.toLowerCase();
+    const stateNames = {md:'maryland',dc:'district of columbia',va:'virginia',de:'delaware',pa:'pennsylvania',nj:'new jersey',wv:'west virginia'};
+    const params = new URLSearchParams({name:term,count:12,language:'en',countryCode:'US'});
+    const data = await getJson('https://geocoding-api.open-meteo.com/v1/search?'+params);
+    if (id!==requestId) return;
+    const places = (data.results ?? []).filter(p=>!state || p.admin1?.toLowerCase()===(stateNames[state]||state));
+    if (!places.length) { status('No matching location. Try a 5-digit ZIP code or a nearby town.'); return; }
+    if (places.length===1) { await showForecast(places[0],job,id); return; }
+    status('Choose the forecast location.');
+    for (const place of places) {
+      const button = node('button',locationName(place));
+      button.addEventListener('click',()=>showForecast(place,job,id));
+      $('#choices').append(button);
+    }
+  } catch (error) {
+    if (id===requestId) status('Location lookup unavailable. '+error.message);
+  }
+});
+
+try {
+  const handoff = sessionStorage.getItem('lc-hq:lead-handoff');
+  if (handoff) {
+    const lead = JSON.parse(handoff);
+    for (const key of columns) if ($('#crm-form').elements[key] && typeof lead[key]==='string') $('#crm-form').elements[key].value=lead[key];
+    $('#crm-status').textContent = 'Lead Desk details loaded. Review them and select Queue lead.';
+    sessionStorage.removeItem('lc-hq:lead-handoff');
+  }
+} catch {}
+
+const money = amount => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(amount);
+const workDate = localTime(new Date()).slice(0,10);
+const storePromise = new Promise((resolve,reject)=>{
+  const open = indexedDB.open('liquid-coatings-hq-tools',1);
+  open.onupgradeneeded = () => open.result.createObjectStore('records',{keyPath:'key'});
+  open.onsuccess = () => resolve(open.result);
+  open.onerror = () => reject(open.error);
+});
+storePromise.catch(()=>{});
+async function recordOperation(mode, prepare) {
+  const db = await storePromise;
+  return new Promise((resolve,reject)=>{
+    const transaction = db.transaction('records',mode);
+    const request = prepare(transaction.objectStore('records'));
+    transaction.oncomplete = () => resolve(request.result);
+    transaction.onabort = () => reject(transaction.error || new Error('Storage operation cancelled.'));
+    transaction.onerror = () => reject(transaction.error);
+  });
+}
+function inputFor(field) {
+  const [name,title,type,choices] = field;
+  const label = node('label',title);
+  const input = node(type==='select'?'select':type==='notes'?'textarea':'input');
+  input.name = name;
+  if (type==='select') input.append(...choices.map(choice=>node('option',choice)));
+  else if (type==='notes') input.rows = 3;
+  else {
+    input.type = type;
+    if (type==='number') { input.min='0'; input.step='.01'; }
+    if (type==='file') { input.accept='image/*'; input.multiple=true; }
+  }
+  input.required = ['name','date'].includes(name);
+  label.append(input);
+  return label;
+}
+function downloadFile(filename, body, type) {
+  const url = URL.createObjectURL(new Blob([body],{type}));
+  const anchor = link(null,url);
+  anchor.download = filename;
+  anchor.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function copyText(source,status) {
+  try { await navigator.clipboard.writeText(source.value); status.textContent='Copied.'; }
+  catch { source.focus(); source.select(); status.textContent='Text selected. Press Ctrl + C to copy.'; }
+}
+function imageFrom(source) {
+  return new Promise((resolve,reject)=>{
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = () => reject(new Error('Could not open that image. Try a JPG, PNG, or WebP file.'));
+    img.src = source;
+  });
+}
+async function resizePhoto(file) {
+  const url = URL.createObjectURL(file);
+  try {
+    const image = await imageFrom(url);
+    const scale = Math.min(1,1600/Math.max(image.width,image.height));
+    const canvas = node('canvas');
+    canvas.width = Math.max(1,Math.round(image.width*scale));
+    canvas.height = Math.max(1,Math.round(image.height*scale));
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(image,0,0,canvas.width,canvas.height);
+    return canvas.toDataURL('image/jpeg',.82);
+  } finally { URL.revokeObjectURL(url); }
+}
+function setupRecords(id, fields, format, update = ()=>{}) {
+  const target = $('#'+id+'-tool');
+  const form = node('form',null,'panel');
+  const inputs = node('div',null,'fields');
+  inputs.append(...fields.map(inputFor));
+  const submit = node('button','Save record','primary');
+  const reset = node('button','Cancel edit');
+  reset.type = 'button';
+  reset.hidden = true;
+  const status = node('p');
+  status.setAttribute('role','status');
+  const list = node('div');
+  const buttons = node('div',null,'actions');
+  buttons.append(submit,reset);
+  form.append(inputs,buttons,status);
+  target.append(form,list);
+  let current;
+  function clear() {
+    current = undefined;
+    form.reset();
+    if (form.elements.date) form.elements.date.value = workDate;
+    reset.hidden = true;
+    submit.textContent = 'Save record';
+  }
+  clear();
+  reset.onclick = () => { clear(); status.textContent = ''; };
+  function edit(record) {
+    current = record;
+    form.reset();
+    for (const [name,,type] of fields) if (type!=='file') form.elements[name].value = record[name] ?? '';
+    reset.hidden = false;
+    submit.textContent = 'Save changes';
+    status.textContent = 'Editing '+record.name+'.';
+    form.scrollIntoView({block:'start'});
+    form.elements.name.focus({preventScroll:true});
+  }
+  async function render() {
+    try {
+      const all = await recordOperation('readonly',store=>store.getAll());
+      const records = all.filter(record=>record.tool===id).sort((a,b)=>(b.date||'').localeCompare(a.date||'') || a.name.localeCompare(b.name));
+      update(records,edit);
+      list.replaceChildren(...records.map(record=>{
+        const card = node('article',null,'panel tool-record');
+        const editButton = node('button','Edit');
+        editButton.onclick = () => edit(record);
+        card.append(node('h3',record.name),...format(record));
+        if (record.photos?.length) {
+          const gallery = node('div',null,'thumbs');
+          for (const [index,src] of record.photos.entries()) {
+            const image = node('img');
+            image.src = src;
+            image.alt = 'Job photo '+(index+1);
+            const anchor = link(null,src);
+            anchor.download = 'job-photo-'+(index+1)+'.jpg';
+            anchor.append(image);
+            gallery.append(anchor);
+          }
+          card.append(gallery);
+        }
+        card.append(editButton);
+        return card;
+      }));
+    } catch { status.textContent = 'Records could not be loaded. Check this browser’s storage settings.'; }
+  }
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();
+    const entry = Object.fromEntries(fields.filter(([, ,type])=>type!=='file').map(([name])=>[name,form.elements[name].value.trim()]));
+    if (!entry.name) { status.textContent = 'Enter a name before saving.'; return; }
+    const photos = [...(form.elements.photos?.files || [])];
+    if (photos.length+(current?.photos?.length||0)>8) { status.textContent='Save up to eight photos per entry.'; return; }
+    if (id==='equipment' && entry.check==='Checked' && !entry.inspection) { status.textContent='Enter the inspection date.'; return; }
+    submit.disabled = true;
+    reset.disabled = true;
+    try {
+      const images = await Promise.all(photos.map(resizePhoto));
+      const record = {...entry,tool:id,key:current?.key ?? id+':'+crypto.randomUUID(),photos:[...(current?.photos||[]),...images]};
+      await recordOperation('readwrite',store=>store.put(record));
+      clear();
+      status.textContent = 'Saved in this browser.';
+      await render();
+    } catch (error) { status.textContent = 'Could not save. '+error.message; }
+    finally { submit.disabled = false; reset.disabled = false; }
+  });
+  render();
+  return render;
+}
+const display = (...values) => values.filter(Boolean).map(value=>node('p',value));
+setupRecords('daily-log',[
+  ['name','Job or property','text'],['date','Work date','date'],['crew','Crew and hours','text'],
+  ['weather','Site conditions','text'],['work','Work completed and quantities','notes'],
+  ['issues','Issues or work left','notes'],['photos','Job photos (up to eight total)','file']
+],r=>display(r.date,r.crew&&'Crew: '+r.crew,r.weather,r.work,r.issues));
+
+$('#maintenance-month').value = workDate.slice(0,7);
+const refreshCalendar = setupRecords('maintenance',[
+  ['name','Property','text'],['date','Next service date','date'],
+  ['service','Service','select',['Inspection','Line striping','Sealcoating','Crack sealing','Paving','Sport courts','Other']],
+  ['frequency','Repeat','select',['One time','Monthly','Quarterly','Annually']],
+  ['address','Property address','text'],['notes','Work or follow-up notes','notes']
+],r=>display(r.date+' · '+r.service+' · '+r.frequency,r.address,r.notes),(records,edit)=>{
+  const value = $('#maintenance-month').value;
+  if (!value) return;
+  const [year,month] = value.split('-').map(Number);
+  const entries = new Map();
+  const last = new Date(year,month,0).getDate();
+  const first = new Date(year,month-1,1).getDay();
+  const periods = {'One time':0,Monthly:1,Quarterly:3,Annually:12};
+  for (const record of records) {
+    const [y,m,d] = record.date.split('-').map(Number);
+    const offset = (year-y)*12+month-m;
+    const repeat = periods[record.frequency];
+    if (offset!==0 && !(offset>0 && repeat && offset%repeat===0)) continue;
+    const day = Math.min(d,last);
+    entries.set(day,[...(entries.get(day)||[]),record]);
+  }
+  const cells = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(day=>node('div',day,'calendar-header'));
+  for (let i=0;i<first;i++) cells.push(node('div',null,'calendar-day'));
+  for (let d=1;d<=last;d++) {
+    const cell = node('div',d,'calendar-day');
+    for (const record of entries.get(d)||[]) {
+      const button = node('button',record.name+' · '+record.service);
+      button.onclick = () => edit(record);
+      cell.append(button);
+    }
+    cells.push(cell);
+  }
+  $('#maintenance-grid').replaceChildren(...cells);
+});
+$('#maintenance-month').onchange = refreshCalendar;
+
+function jobTotals(r) {
+  const income = Number(r.income);
+  const costs = Number(r.workers)+Number(r.materials)+Number(r.billing)+Number(r.other);
+  return {income,costs,profit:income-costs};
+}
+setupRecords('profit',[
+  ['name','Job name or number','text'],['date','Date','date'],['income','Job income ($)','number'],
+  ['workers','Worker pay ($)','number'],['materials','Materials ($)','number'],
+  ['billing','Billing or processing costs ($)','number'],['other','Other job costs ($)','number'],
+  ['notes','Notes','notes']
+],r=>{
+  const total = jobTotals(r);
+  return display(r.date,'Income '+money(total.income)+' · costs '+money(total.costs),
+    'Worker pay '+money(+r.workers)+' · materials '+money(+r.materials)+' · billing '+money(+r.billing)+' · other '+money(+r.other),
+    'Profit '+money(total.profit)+' · margin '+(total.income ? (100*total.profit/total.income).toFixed(1)+'%' : 'unavailable'),r.notes);
+},records=>{
+  const totals = records.map(jobTotals).reduce((sum,r)=>({income:sum.income+r.income,costs:sum.costs+r.costs,profit:sum.profit+r.profit}),{income:0,costs:0,profit:0});
+  $('#profit-summary').textContent = records.length+' jobs · Income '+money(totals.income)+' · Costs '+money(totals.costs)+' · Profit '+money(totals.profit);
+});
+setupRecords('equipment',[
+  ['name','Equipment','text'],['serial','Model / serial number','text'],
+  ['balance','Balance owed ($)','number'],['payment','Monthly payment ($)','number'],
+  ['inspection','Last inspection date','date'],['condition','Condition','select',['Ready','Service due','Out of service']],
+  ['check','Pre-use check','select',['Pending','Checked']],['lender','Lender','text'],
+  ['notes','Inspection notes (fluid, leaks, safety, wear)','notes']
+],r=>display('Owed '+money(+r.balance)+' · payment '+money(+r.payment)+' per month',r.serial,r.lender,r.condition+' · '+r.check+(r.inspection?' · '+r.inspection:''),r.notes),records=>{
+  $('#equipment-summary').textContent = records.length+' items · Total owed '+money(records.reduce((sum,r)=>sum+Number(r.balance),0))+' · Monthly payments '+money(records.reduce((sum,r)=>sum+Number(r.payment),0));
+});
+
+const materialForm = $('#materials-form');
+const materialModes = {
+  'Sealcoating':['Area (sq ft)','Coverage (sq ft/gal)','gal',true],
+  'Sport court coating':['Area (sq ft)','Coverage (sq ft/gal)','gal',true],
+  'Line striping':['Total line length (ft)','Coverage (ft/gal at your line width)','gal',true],
+  'Crack sealing':['Total crack length (ft)','Yield (ft/lb at your crack size)','lb',false],
+  'Asphalt paving':['Paving area (sq ft)','Compacted density (lb/cu ft)','tons',false]
+};
+function materialsMode() {
+  const [quantity,coverage,,coats] = materialModes[materialForm.elements.service.value];
+  $('#material-quantity-label').firstChild.nodeValue = quantity;
+  $('#material-coverage-label').firstChild.nodeValue = coverage;
+  const label = $('#material-coats-label');
+  const paving = materialForm.elements.service.value==='Asphalt paving';
+  label.hidden = !coats && !paving;
+  label.firstChild.nodeValue = paving?'Compacted depth (in)':'Coats';
+  Object.assign(materialForm.elements.coats,{disabled:label.hidden,min:paving?'.1':'1',max:paving?'36':'20',step:paving?'any':'1'});
+  $('#materials-result').textContent = '';
+}
+materialForm.elements.service.onchange = materialsMode;
+materialsMode();
+materialForm.onsubmit = event=>{
+  event.preventDefault();
+  const v = values(materialForm);
+  const [,,unit,usesCoats] = materialModes[v.service];
+  const paving = v.service==='Asphalt paving';
+  const base = paving ? +v.quantity*(+v.coats/12)*+v.coverage/2000 : +v.quantity/+v.coverage*(usesCoats?+v.coats:1);
+  const needed = base*(1+ +v.waste/100);
+  const buy = Math.ceil(needed-1e-9);
+  $('#materials-result').textContent = 'With waste: '+needed.toFixed(2)+' '+unit+' · Purchase estimate: '+buy+' '+unit+(v.price?' · Cost '+money(buy*+v.price):'');
+};
+
+$('#support-form').onsubmit = event=>{
+  event.preventDefault();
+  const {topic,question} = values(event.currentTarget);
+  if (!question) return;
+  $('#support-prompt').value = 'I run Liquid Coatings LLC, a Maryland pavement maintenance and coatings business. Topic: '+topic+'. Give a practical answer with next steps. Ask for any material, equipment, or site details you need. Question: '+question;
+  $('#support-results').hidden = false;
+};
+$('#copy-question').onclick = () => copyText($('#support-prompt'),$('#support-status'));
+$('#marketing-form').onsubmit = event=>{
+  event.preventDefault();
+  const v = values(event.currentTarget);
+  const body = 'Liquid Coatings LLC provides '+v.service+' in '+v.area+'. We can walk the site with you, document the work, and put together an estimate that fits your property and schedule.';
+  const offer = v.offer ? '\n\n'+v.offer : '';
+  const formats = {
+    'Social post':v.service+' for '+v.audience+'\n\n'+body+offer+'\n\n'+v.action,
+    'Short ad':v.service+' in '+v.area+'\n\nFor '+v.audience+'. Plan your next project with Liquid Coatings LLC.'+offer+'\n\n'+v.action,
+    'Outreach email':'Subject: '+v.service+' for your property\n\nHi [First name],\n\n'+body+offer+'\n\n'+v.action+'\n\nCraig Varva\nLiquid Coatings LLC',
+    'Flyer copy':v.service.toUpperCase()+'\nLiquid Coatings LLC · '+v.area+'\n\nFor '+v.audience+'\n\n'+body+offer+'\n\n'+v.action,
+    'Quote follow-up':'Subject: Following up on '+v.service+'\n\nHi [First name],\n\nI wanted to check whether you had any questions about the estimate. I can review the scope with you and discuss scheduling around site access.'+offer+'\n\n'+v.action+'\n\nCraig Varva\nLiquid Coatings LLC'
+  };
+  $('#marketing-draft').value = formats[v.format];
+  $('#marketing-status').textContent = '';
+  $('#marketing-results').hidden = false;
+};
+$('#copy-marketing').onclick = () => copyText($('#marketing-draft'),$('#marketing-status'));
+$('#download-marketing').onclick = () => downloadFile('Liquid-Coatings-Marketing-Draft.txt',$('#marketing-draft').value,'text/plain;charset=utf-8');
+let beforeImage;
+let beforeSource;
+let afterSource;
+let selection = [];
+const imageRequest = {before:0,after:0};
+const editorCanvas = $('#concept-canvas');
+function drawSelection() {
+  const ctx = editorCanvas.getContext('2d');
+  ctx.drawImage(beforeImage,0,0,editorCanvas.width,editorCanvas.height);
+  if (!selection.length) return;
+  ctx.beginPath();
+  for (const [x,y] of selection) ctx.lineTo(x,y);
+  if (selection.length>=3) {
+    ctx.closePath();
+    ctx.fillStyle='rgba(131,225,252,.22)';
+    ctx.fill();
+  }
+  ctx.strokeStyle='#83e1fc';
+  ctx.lineWidth=3;
+  ctx.stroke();
+  for (const [x,y] of selection) {
+    ctx.beginPath();
+    ctx.arc(x,y,5,0,Math.PI*2);
+    ctx.fillStyle='#fff';
+    ctx.fill();
+  }
+}
+function renderComparison() {
+  $('#comparison-result').hidden = !(beforeSource && afterSource);
+  if (!beforeSource || !afterSource) return;
+  $('#before-preview').src = beforeSource;
+  $('#after-preview').src = afterSource;
+}
+async function photoChanged(event, key) {
+  const file = event.target.files[0];
+  const status = $('#comparison-status');
+  const id = ++imageRequest[key];
+  $('#download-concept').hidden = true;
+  status.textContent = '';
+  if (key==='before') {
+    beforeSource = undefined;
+    beforeImage = undefined;
+    $('#concept-editor').hidden = true;
+  } else afterSource = undefined;
+  renderComparison();
+  if (!file) return;
+  try {
+    const src = await resizePhoto(file);
+    const image = await imageFrom(src);
+    if (id!==imageRequest[key]) return;
+    if (key==='before') {
+      beforeSource = src;
+      beforeImage = image;
+      editorCanvas.width = image.width;
+      editorCanvas.height = image.height;
+      selection = [];
+      drawSelection();
+      $('#concept-editor').hidden = false;
+    } else afterSource = src;
+    renderComparison();
+  } catch (error) {
+    if (id===imageRequest[key]) status.textContent = error.message;
+  }
+}
+$('#before-photo').onchange = event=>photoChanged(event,'before');
+$('#after-photo').onchange = event=>photoChanged(event,'after');
+editorCanvas.onclick = event=>{
+  if (!beforeImage) return;
+  const bounds = editorCanvas.getBoundingClientRect();
+  selection.push([(event.clientX-bounds.left)*editorCanvas.width/bounds.width,(event.clientY-bounds.top)*editorCanvas.height/bounds.height]);
+  drawSelection();
+};
+$('#concept-clear').onclick = () => { selection = []; drawSelection(); };
+$('#concept-make').onclick = () => {
+  if (!beforeImage || selection.length<3) {
+    $('#comparison-status').textContent = 'Mark at least three pavement boundary points.';
+    return;
+  }
+  const canvas = node('canvas');
+  canvas.width = editorCanvas.width;
+  canvas.height = editorCanvas.height;
+  const ctx = canvas.getContext('2d');
+  ctx.drawImage(beforeImage,0,0);
+  ctx.save();
+  ctx.beginPath();
+  for (const [x,y] of selection) ctx.lineTo(x,y);
+  ctx.closePath();
+  ctx.clip();
+  ctx.fillStyle = 'rgba(16,21,27,.31)';
+  ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.restore();
+  const location = Math.round(canvas.height*.04);
+  const size = Math.max(12,Math.round(canvas.width*.024));
+  ctx.font = '700 '+size+'px sans-serif';
+  const label = 'SEALCOATING CONCEPT';
+  ctx.textBaseline = 'top';
+  ctx.fillStyle = '#141c25';
+  ctx.fillRect(location,location,ctx.measureText(label).width+size,size*1.8);
+  ctx.fillStyle = '#fff';
+  ctx.fillText(label,location+size/2,location+size*.4);
+  afterSource = canvas.toDataURL('image/png');
+  renderComparison();
+  $('#download-concept').href = afterSource;
+  $('#download-concept').hidden = false;
+  $('#comparison-status').textContent = 'Concept generated. Move the slider to compare.';
+};
+$('#compare-slider').oninput = event=>{
+  const reveal = Number(event.target.value);
+  $('#after-preview').style.clipPath = 'inset(0 '+(100-reveal)+'% 0 0)';
+  $('#compare-divider').style.left = reveal+'%';
+};
+
+const writtenTraining = {
+  Sealcoating:['Confirm pavement condition, product coverage, and dry-weather window.','Clean and prepare the surface. Complete specified asphalt repairs and protect curbs, structures, and drains.','Mix and apply to the manufacturer’s rate. Keep the lot closed for the required cure time.'],
+  'Line striping':['Verify the approved layout and measure markings before setting up.','Confirm the paint, tip, and line width. Check pavement dryness and test the spray pattern.','Allow paint to dry, inspect markings, and reopen according to the paint instructions.'],
+  Paving:['Confirm scope, base condition, drainage, lift thickness, and mix with the supplier.','Plan deliveries and rolling so the crew can work through the mix’s compaction window.','Check grades, joints, edges, and finish before reopening.'],
+  'Sport courts':['Review the coating system and surface requirements. Check drainage and repair approved defects.','Follow coat and drying instructions for the specified system.','Confirm dimensions and colors before applying game lines.'],
+  'Crack sealing':['Identify cracks approved for sealing and check sealant compatibility.','Prepare cracks to the specified dimensions and remove debris and moisture.','Apply within the sealant’s temperature range. Inspect finished areas and confirm reopening time.']
+};
+const trainingNav = node('div',null,'actions training-tabs');
+const videoTab = node('button','Videos');
+const textTab = node('button','Text help');
+const written = node('div');
+written.hidden = true;
+for (const [title,steps] of Object.entries(writtenTraining)) {
+  const detail = node('details');
+  const list = node('ol');
+  list.append(...steps.map(step=>node('li',step)));
+  detail.append(node('summary',title),list);
+  written.append(detail);
+}
+function selectTraining(textMode) {
+  $('#training-cards').hidden = textMode;
+  written.hidden = !textMode;
+  videoTab.setAttribute('aria-pressed',String(!textMode));
+  textTab.setAttribute('aria-pressed',String(textMode));
+}
+videoTab.onclick = () => selectTraining(false);
+textTab.onclick = () => selectTraining(true);
+trainingNav.append(videoTab,textTab);
+$('#training-cards').before(trainingNav);
+$('#training-cards').after(written);
+selectTraining(false);
+
+
+$('#rwis-form').onsubmit = event => {
+  event.preventDefault();
+  const input = values(event.currentTarget);
+  const out = $('#rwis-result');
+  const station = input.station.trim();
+  if (!station) { out.textContent = 'Enter the station or roadway name.'; return; }
+  if (input.observed > localTime(new Date())) { out.textContent = 'Enter an observation time that has already passed.'; return; }
+  const difference = Math.round((Number(input.temp) - Number(input.minimum)) * 100) / 100;
+  const ageMinutes = (Date.parse(localTime(new Date())+'Z') - Date.parse(input.observed+'Z')) / 60000;
+  const comparison = difference === 0 ? 'at the product minimum' : Math.abs(difference)+' °F '+(difference < 0 ? 'below' : 'above')+' the product minimum';
+  out.textContent = station+' · '+input.temp+' °F · observed '+input.observed.replace('T',' ')+' ET · '+comparison+'. '+(ageMinutes >= 60 ? 'Reading is over an hour old. Check for a newer observation. ' : '')+'Verify pavement temperature on site.';
+};
+
+let facebookPhotoUrl;
+$('#facebook-photo').onchange = event => {
+  const file = event.target.files[0];
+  const preview = $('#facebook-image');
+  if (facebookPhotoUrl) URL.revokeObjectURL(facebookPhotoUrl);
+  preview.removeAttribute('src');
+  preview.hidden = true;
+  facebookPhotoUrl = file ? URL.createObjectURL(file) : undefined;
+  if (facebookPhotoUrl) {
+    preview.src = facebookPhotoUrl;
+    preview.hidden = false;
+  }
+};
+function facebookCaption(v) {
+  const heading = v.service+' in '+v.area;
+  const intros = {
+    'Service spotlight':heading,
+    'Project highlight':'Project spotlight · '+heading,
+    'Seasonal reminder':'Planning '+v.service.toLowerCase()+' in '+v.area+'?'
+  };
+  const body = v.detail || 'Liquid Coatings LLC helps property owners and managers plan work around parking access and business hours.';
+  return [intros[v.kind],body,v.action].join('\n\n');
+}
+$('#facebook-form').onsubmit = event => {
+  event.preventDefault();
+  const draft = values(event.currentTarget);
+  draft.service = draft.service.trim();
+  draft.area = draft.area.trim();
+  draft.action = draft.action.trim();
+  if (!draft.service || !draft.area || !draft.action) return;
+  $('#facebook-caption').value = facebookCaption(draft);
+  $('#facebook-preview').hidden = false;
+  $('#facebook-status').textContent = 'Draft ready for review.';
+};
+$('#facebook-copy').onclick = () => copyText($('#facebook-caption'),$('#facebook-status'));
+</script></body></html>
