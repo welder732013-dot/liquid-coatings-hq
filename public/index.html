@@ -17,7 +17,7 @@ select{background:#0b1725;color:var(--text);border:1px solid #47607a;border-radi
 <section id="support" class="view" hidden><h1>AI question support</h1><p>Build a question with Liquid Coatings context, then open ChatGPT to get an answer.</p><div class="panel"><form id="support-form"><label>Topic<select name="topic"><option>Using HQ</option><option>Field troubleshooting</option><option>Estimating and pricing</option><option>Customer communication</option><option>Equipment</option></select></label><label>Your question<textarea name="question" required></textarea></label><button class="primary">Prepare question</button></form><div id="support-results" hidden><label>Prompt<textarea id="support-prompt" rows="6"></textarea></label><div class="actions"><button type="button" id="copy-question">Copy question</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a></div><p id="support-status" role="status"></p></div></div></section>
 <section id="maintenance" class="view" hidden><h1>Property maintenance calendar</h1><p>Track site visits and recurring service dates for each property.</p><div class="panel"><label>Calendar month<input id="maintenance-month" type="month"></label><div id="maintenance-grid" class="calendar-grid"></div></div><div id="maintenance-tool"></div></section>
 <section id="profit" class="view" hidden><h1>Job profit tracker</h1><p>Compare job income against worker pay, materials, and billing costs.</p><div id="profit-summary" class="panel" role="status"></div><div id="profit-tool"></div></section>
-<section id="marketing" class="view" hidden><h1>Marketing studio</h1><p>Build editable ads, outreach emails, social posts, flyers, and follow-ups.</p><div class="panel"><form id="marketing-form"><div class="fields"><label>Format<select name="format"><option>Social post</option><option>Short ad</option><option>Outreach email</option><option>Flyer copy</option><option>Quote follow-up</option></select></label><label>Service<input name="service" placeholder="Parking lot striping" required></label><label>Audience<input name="audience" placeholder="Maryland property managers" required></label><label>Service area<input name="area" value="Maryland" required></label></div><label>Offer or project detail<input name="offer" placeholder="Optional"></label><label>Contact or call to action<input name="action" value="Request a site walkthrough and estimate." required></label><button class="primary">Build draft</button></form><div id="marketing-results" hidden><label>Editable draft<textarea id="marketing-draft" rows="9"></textarea></label><div class="actions"><button id="copy-marketing">Copy draft</button><button id="download-marketing">Download draft</button></div><p id="marketing-status" role="status"></p></div></div><div class="panel" id="facebook-builder"><h2>Facebook business post</h2><form id="facebook-form"><div class="fields"><label>Post type<select name="kind"><option>Service spotlight</option><option>Project highlight</option><option>Seasonal reminder</option></select></label><label>Service<input name="service" value="Parking lot line striping" required maxlength="100"></label><label>Service area<input name="area" value="Maryland" required maxlength="100"></label><label>Optional job photo<input type="file" id="facebook-photo" accept="image/*"></label></div><label>Job details or offer<textarea name="detail" maxlength="600"></textarea></label><label>Call to action<input name="action" value="Message Liquid Coatings LLC to schedule a site walkthrough." required maxlength="180"></label><button class="primary">Create Facebook post</button></form><div id="facebook-preview" hidden><h3>Review your post</h3><label>Editable caption<textarea id="facebook-caption" rows="8"></textarea></label><img id="facebook-image" alt="Preview of selected Facebook photo" style="max-width:100%;max-height:340px;object-fit:contain" hidden><div class="actions"><button id="facebook-copy">Copy caption</button><a class="primary" href="https://business.facebook.com/" target="_blank" rel="noopener noreferrer">Open Meta Business Suite</a></div><p>Choose your Liquid Coatings Page, select Create post, paste the caption and attach the original photo. Select Publish when ready.</p><p id="facebook-status" role="status"></p></div></div></section>
+<section id="marketing" class="view" hidden><h1>Marketing studio</h1><p>Build editable ads, outreach emails, social posts, flyers, and follow-ups.</p><div class="panel"><form id="marketing-form"><div class="fields"><label>Format<select name="format"><option>Social post</option><option>Short ad</option><option>Outreach email</option><option>Flyer copy</option><option>Quote follow-up</option></select></label><label>Service<input name="service" placeholder="Parking lot striping" required></label><label>Audience<input name="audience" placeholder="Maryland property managers" required></label><label>Service area<input name="area" value="Maryland" required></label></div><label>Offer or project detail<input name="offer" placeholder="Optional"></label><label>Contact or call to action<input name="action" value="Request a site walkthrough and estimate." required></label><button class="primary">Build draft</button></form><div id="marketing-results" hidden><label>Editable draft<textarea id="marketing-draft" rows="9"></textarea></label><div class="actions"><button id="copy-marketing">Copy draft</button><button id="download-marketing">Download draft</button></div><p id="marketing-status" role="status"></p></div></div><div id="flyer-tools" hidden><h3>Flyer image</h3><div class="fields"><label>Flyer headline<input id="flyer-headline" maxlength="74"></label><label>Contact or website<input id="flyer-contact" maxlength="110"></label><label>Optional job photo<input id="flyer-photo" type="file" accept="image/*"></label></div><label>Flyer description<textarea id="flyer-description" rows="3" maxlength="250"></textarea></label><div class="actions"><button id="flyer-refresh" type="button">Update flyer image</button><button id="flyer-download" type="button">Download PNG</button><button id="flyer-ai" type="button">Copy AI writing prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a></div><p id="flyer-status" role="status"></p><canvas id="flyer-canvas" width="1080" height="1350" role="img" aria-label="Liquid Coatings flyer preview" style="display:block;width:100%;max-width:520px;height:auto;border:1px solid var(--line);border-radius:10px"></canvas></div><div class="panel" id="facebook-builder"><h2>Facebook business post</h2><form id="facebook-form"><div class="fields"><label>Post type<select name="kind"><option>Service spotlight</option><option>Project highlight</option><option>Seasonal reminder</option></select></label><label>Service<input name="service" value="Parking lot line striping" required maxlength="100"></label><label>Service area<input name="area" value="Maryland" required maxlength="100"></label><label>Optional job photo<input type="file" id="facebook-photo" accept="image/*"></label></div><label>Job details or offer<textarea name="detail" maxlength="600"></textarea></label><label>Call to action<input name="action" value="Message Liquid Coatings LLC to schedule a site walkthrough." required maxlength="180"></label><button class="primary">Create Facebook post</button></form><div id="facebook-preview" hidden><h3>Review your post</h3><label>Editable caption<textarea id="facebook-caption" rows="8"></textarea></label><img id="facebook-image" alt="Preview of selected Facebook photo" style="max-width:100%;max-height:340px;object-fit:contain" hidden><div class="actions"><button id="facebook-copy">Copy caption</button><a class="primary" href="https://business.facebook.com/" target="_blank" rel="noopener noreferrer">Open Meta Business Suite</a></div><p>Choose your Liquid Coatings Page, select Create post, paste the caption and attach the original photo. Select Publish when ready.</p><p id="facebook-status" role="status"></p></div></div></section>
 <section id="comparison" class="view" hidden><h1>Before and after</h1><p>Compare two photos, or mark the pavement on the original and generate a sealcoating concept.</p><div class="panel"><div class="fields"><label>Before photo<input id="before-photo" type="file" accept="image/*"></label><label>After photo (optional)<input id="after-photo" type="file" accept="image/*"></label></div><p id="comparison-status" role="status"></p><div id="concept-editor" hidden><p>Tap at least three points around the pavement you want to darken.</p><canvas id="concept-canvas" role="img" aria-label="Pavement selection on the before photo"></canvas><div class="actions"><button id="concept-clear">Reset points</button><button class="primary" id="concept-make">Generate sealcoat concept</button></div></div><div id="comparison-result" hidden><div class="compare-stage"><img id="before-preview" alt="Before"><img id="after-preview" alt="After"><span id="compare-divider"></span></div><label>Reveal after image<input id="compare-slider" type="range" min="0" max="100" value="50"></label><div class="actions"><a id="download-concept" download="liquid-coatings-sealcoat-concept.png" hidden>Download concept</a></div></div></div></section>
 <section id="equipment" class="view" hidden><h1>Equipment and inspections</h1><p>Track what you own, what you owe, and the most recent inspection for each item.</p><div id="equipment-summary" class="panel"></div><div id="equipment-tool"></div></section>
 <section id="lead-desk" class="view" hidden><iframe title="lead-desk" style="width:100%;height:80vh;border:0" srcdoc="<!doctype html>
@@ -1502,4 +1502,130 @@ $('#facebook-form').onsubmit = event => {
   $('#facebook-status').textContent = 'Draft ready for review.';
 };
 $('#facebook-copy').onclick = () => copyText($('#facebook-caption'),$('#facebook-status'));
+
+const flyerForm = $('#marketing-form');
+const flyerTools = $('#flyer-tools');
+const flyerCanvas = $('#flyer-canvas');
+const flyerStatus = $('#flyer-status');
+let flyerPhoto;
+let flyerPhotoRequest = 0;
+
+function flyerLines(ctx, value, width, maxLines) {
+  const lines = [];
+  for (const word of value.trim().split(/\s+/).filter(Boolean)) {
+    if (lines.length && ctx.measureText(lines.at(-1) + ' ' + word).width <= width) {
+      lines[lines.length - 1] += ' ' + word;
+    } else lines.push(word);
+  }
+  if (lines.length > maxLines) lines[maxLines - 1] += '…';
+  return lines.slice(0, maxLines);
+}
+function flyerText(ctx, content, x, y, width, maxLines, lineHeight) {
+  const lines = flyerLines(ctx, content, width, maxLines);
+  lines.forEach((line, index) => ctx.fillText(line, x, y + index * lineHeight, width));
+  return y + lines.length * lineHeight;
+}
+function renderFlyer() {
+  const ctx = flyerCanvas.getContext('2d');
+  const vars = values(flyerForm);
+  const headline = $('#flyer-headline').value.trim() || vars.service;
+  const details = $('#flyer-description').value.trim();
+  const contact = $('#flyer-contact').value.trim();
+  const accent = '#8deaff';
+  ctx.textBaseline = 'top';
+  ctx.fillStyle = '#101c29';
+  ctx.fillRect(0, 0, 1080, 1350);
+  ctx.fillStyle = accent;
+  ctx.fillRect(0, 0, 1080, 16);
+  ctx.font = 'bold 35px system-ui';
+  ctx.fillText('LIQUID COATINGS LLC', 74, 59, 925);
+  ctx.font = '600 25px system-ui';
+  ctx.fillStyle = '#c3d6e7';
+  ctx.fillText(vars.area.toUpperCase(), 74, 109, 925);
+  if (flyerPhoto) {
+    const ratio = Math.max(930 / flyerPhoto.width, 415 / flyerPhoto.height);
+    const width = flyerPhoto.width * ratio;
+    const height = flyerPhoto.height * ratio;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(74, 170, 932, 415);
+    ctx.clip();
+    ctx.drawImage(flyerPhoto, 74 + (932 - width) / 2, 170 + (415 - height) / 2, width, height);
+    ctx.restore();
+  }
+  ctx.fillStyle = '#f6fbff';
+  ctx.font = '900 76px system-ui';
+  const titleY = flyerPhoto ? 622 : 224;
+  const detailY = flyerText(ctx, headline.toUpperCase(), 74, titleY, 932, 3, 80) + 25;
+  ctx.fillStyle = '#ccdce8';
+  ctx.font = '400 32px system-ui';
+  flyerText(ctx, details, 74, detailY, 925, 4, 42);
+  if (!flyerPhoto) {
+    ctx.save();
+    ctx.translate(570, 920);
+    ctx.rotate(-0.36);
+    ctx.fillStyle = '#294256';
+    ctx.fillRect(-540, -40, 720, 13);
+    ctx.fillStyle = accent;
+    ctx.fillRect(-425, 5, 845, 19);
+    ctx.fillStyle = '#eac65b';
+    ctx.fillRect(-340, 54, 850, 10);
+    ctx.restore();
+  }
+  ctx.fillStyle = '#d4f6ff';
+  ctx.fillRect(74, 1100, 932, 175);
+  ctx.fillStyle = '#102237';
+  ctx.font = 'bold 31px system-ui';
+  const contactY = flyerText(ctx, vars.action, 103, 1128, 874, 2, 37) + 5;
+  ctx.font = '600 25px system-ui';
+  flyerText(ctx, contact, 103, contactY, 874, 1, 30);
+}
+flyerForm.addEventListener('submit', () => {
+  const vars = values(flyerForm);
+  flyerTools.hidden = vars.format !== 'Flyer copy';
+  if (flyerTools.hidden) return;
+  $('#flyer-headline').value = vars.service;
+  $('#flyer-description').value = (vars.offer || 'Commercial and residential service for ' + vars.audience + '.').slice(0,250);
+  renderFlyer();
+  flyerStatus.textContent = 'Flyer ready. Edit the wording or add a job photo before downloading.';
+});
+$('#flyer-photo').addEventListener('change', async event => {
+  const file = event.currentTarget.files[0];
+  const request = ++flyerPhotoRequest;
+  if (!file) { flyerPhoto = undefined; renderFlyer(); return; }
+  const url = URL.createObjectURL(file);
+  try {
+    const photo = await imageFrom(url);
+    if (request !== flyerPhotoRequest) return;
+    flyerPhoto = photo;
+    renderFlyer();
+    flyerStatus.textContent = 'Job photo added.';
+  } catch {
+    if (request === flyerPhotoRequest) flyerStatus.textContent = 'Choose a JPG, PNG or WebP image.';
+  } finally { URL.revokeObjectURL(url); }
+});
+$('#flyer-refresh').onclick = () => { renderFlyer(); flyerStatus.textContent = 'Flyer updated.'; };
+$('#flyer-download').onclick = () => {
+  renderFlyer();
+  flyerCanvas.toBlob(blob => {
+    if (!blob) { flyerStatus.textContent = 'The PNG could not be generated.'; return; }
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = 'Liquid-Coatings-Flyer.png';
+    anchor.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    flyerStatus.textContent = 'Flyer PNG ready to save.';
+  }, 'image/png');
+};
+$('#flyer-ai').onclick = async () => {
+  const vars = values(flyerForm);
+  const prompt = 'Write a short flyer for Liquid Coatings LLC. Service: ' + vars.service + '. Audience: ' + vars.audience + '. Area: ' + vars.area + '. Offer or job detail: ' + (vars.offer || 'none provided') + '. Call to action: ' + vars.action + '. Return a headline under 74 characters and description under 250 characters. Use only provided facts.';
+  try {
+    await navigator.clipboard.writeText(prompt);
+    flyerStatus.textContent = 'Prompt copied. Open ChatGPT, paste it and use the suggested wording in the flyer fields.';
+  } catch {
+    flyerStatus.textContent = prompt;
+  }
+};
 </script></body></html>
