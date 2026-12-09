@@ -18,7 +18,7 @@ select{background:#0b1725;color:var(--text);border:1px solid #47607a;border-radi
 <section id="maintenance" class="view" hidden><h1>Property maintenance calendar</h1><p>Track site visits and recurring service dates for each property.</p><div class="panel"><label>Calendar month<input id="maintenance-month" type="month"></label><div id="maintenance-grid" class="calendar-grid"></div></div><div id="maintenance-tool"></div></section>
 <section id="profit" class="view" hidden><h1>Job profit tracker</h1><p>Compare job income against worker pay, materials, and billing costs.</p><div id="profit-summary" class="panel" role="status"></div><div id="profit-tool"></div></section>
 <section id="marketing" class="view" hidden><h1>Marketing studio</h1><p>Build editable ads, outreach emails, social posts, flyers, and follow-ups.</p><div class="panel"><form id="marketing-form"><div class="fields"><label>Format<select name="format"><option>Social post</option><option>Short ad</option><option>Outreach email</option><option>Flyer copy</option><option>Quote follow-up</option></select></label><label>Service<input name="service" placeholder="Parking lot striping" required></label><label>Audience<input name="audience" placeholder="Maryland property managers" required></label><label>Service area<input name="area" value="Maryland" required></label></div><label>Offer or project detail<input name="offer" placeholder="Optional"></label><label>Contact or call to action<input name="action" value="Request a site walkthrough and estimate." required></label><button class="primary">Build draft</button></form><div id="marketing-results" hidden><label>Editable draft<textarea id="marketing-draft" rows="9"></textarea></label><div class="actions"><button id="copy-marketing">Copy draft</button><button id="download-marketing">Download draft</button></div><p id="marketing-status" role="status"></p></div></div><div id="flyer-tools" hidden><h3>Flyer image</h3><div class="fields"><label>Flyer headline<input id="flyer-headline" maxlength="74"></label><label>Contact or website<input id="flyer-contact" maxlength="110"></label><label>Optional job photo<input id="flyer-photo" type="file" accept="image/*"></label></div><label>Flyer description<textarea id="flyer-description" rows="3" maxlength="250"></textarea></label><div class="actions"><button id="flyer-refresh" type="button">Update flyer image</button><button id="flyer-download" type="button">Download PNG</button><button id="flyer-ai" type="button">Copy AI writing prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a></div><p id="flyer-status" role="status"></p><canvas id="flyer-canvas" width="1080" height="1350" role="img" aria-label="Liquid Coatings flyer preview" style="display:block;width:100%;max-width:520px;height:auto;border:1px solid var(--line);border-radius:10px"></canvas></div><div class="panel" id="facebook-builder"><h2>Facebook business post</h2><form id="facebook-form"><div class="fields"><label>Post type<select name="kind"><option>Service spotlight</option><option>Project highlight</option><option>Seasonal reminder</option></select></label><label>Service<input name="service" value="Parking lot line striping" required maxlength="100"></label><label>Service area<input name="area" value="Maryland" required maxlength="100"></label><label>Optional job photo<input type="file" id="facebook-photo" accept="image/*"></label></div><label>Job details or offer<textarea name="detail" maxlength="600"></textarea></label><label>Call to action<input name="action" value="Message Liquid Coatings LLC to schedule a site walkthrough." required maxlength="180"></label><button class="primary">Create Facebook post</button></form><div id="facebook-preview" hidden><h3>Review your post</h3><label>Editable caption<textarea id="facebook-caption" rows="8"></textarea></label><img id="facebook-image" alt="Preview of selected Facebook photo" style="max-width:100%;max-height:340px;object-fit:contain" hidden><div class="actions"><button id="facebook-copy">Copy caption</button><a class="primary" href="https://business.facebook.com/" target="_blank" rel="noopener noreferrer">Open Meta Business Suite</a></div><p>Choose your Liquid Coatings Page, select Create post, paste the caption and attach the original photo. Select Publish when ready.</p><p id="facebook-status" role="status"></p></div></div></section>
-<section id="comparison" class="view" hidden><h1>Before and after</h1><p>Compare two photos, or mark the pavement on the original and generate a sealcoating concept.</p><div class="panel"><div class="fields"><label>Before photo<input id="before-photo" type="file" accept="image/*"></label><label>After photo (optional)<input id="after-photo" type="file" accept="image/*"></label></div><p id="comparison-status" role="status"></p><div id="concept-editor" hidden><p>Tap at least three points around the pavement you want to darken.</p><canvas id="concept-canvas" role="img" aria-label="Pavement selection on the before photo"></canvas><div class="actions"><button id="concept-clear">Reset points</button><button class="primary" id="concept-make">Generate sealcoat concept</button></div></div><div id="comparison-result" hidden><div class="compare-stage"><img id="before-preview" alt="Before"><img id="after-preview" alt="After"><span id="compare-divider"></span></div><label>Reveal after image<input id="compare-slider" type="range" min="0" max="100" value="50"></label><div class="actions"><a id="download-concept" download="liquid-coatings-sealcoat-concept.png" hidden>Download concept</a></div></div></div></section>
+<section id="comparison" class="view" hidden><h1>Before and after</h1><p>Compare two photos, or preview fresh black sealcoat and parking lot striping on your original image.</p><div class="panel"><div class="fields"><label>Before photo<input id="before-photo" type="file" accept="image/*"></label><label>After photo (optional)<input id="after-photo" type="file" accept="image/*"></label></div><p id="comparison-status" role="status"></p><div id="concept-editor" hidden><div class="actions"><button id="concept-outline" type="button" aria-pressed="true">Outline asphalt</button><button id="concept-stripe" type="button" aria-pressed="false">Trace stripes</button><button id="concept-undo" type="button">Undo last point or stripe</button><button id="concept-clear" type="button">Reset</button></div><p id="concept-instructions">Tap at least three corners around the asphalt.</p><div class="fields"><label>Stripe color<select id="concept-paint"><option value="#f8f7ef">White</option><option value="#f5ce45">Yellow</option></select></label><label>Stripe width (photo pixels)<input id="concept-width" type="range" min="1" max="30" value="6"></label></div><label class="check"><input id="concept-existing" type="checkbox" checked>Refresh visible markings inside the outline</label><canvas id="concept-canvas" role="img" aria-label="Pavement outline and traced stripes on the before photo"></canvas><div class="actions"><button class="primary" id="concept-make" type="button">Generate sealcoat and striping</button></div></div><div id="comparison-result" hidden><div class="compare-stage"><img id="before-preview" alt="Before"><img id="after-preview" alt="After"><span id="compare-divider"></span></div><label>Reveal after image<input id="compare-slider" type="range" min="0" max="100" value="50"></label><div class="actions"><a id="download-concept" download="liquid-coatings-sealcoat-and-striping.png" hidden>Download concept</a></div></div></div></section>
 <section id="equipment" class="view" hidden><h1>Equipment and inspections</h1><p>Track what you own, what you owe, and the most recent inspection for each item.</p><div id="equipment-summary" class="panel"></div><div id="equipment-tool"></div></section>
 <section id="lead-desk" class="view" hidden><iframe title="lead-desk" style="width:100%;height:80vh;border:0" srcdoc="<!doctype html>
 <html lang=&quot;en&quot;><meta charset=&quot;utf-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;><title>Liquid Coatings | Lead Desk</title>
@@ -1309,29 +1309,50 @@ $('#marketing-form').onsubmit = event=>{
 };
 $('#copy-marketing').onclick = () => copyText($('#marketing-draft'),$('#marketing-status'));
 $('#download-marketing').onclick = () => downloadFile('Liquid-Coatings-Marketing-Draft.txt',$('#marketing-draft').value,'text/plain;charset=utf-8');
+
 let beforeImage;
 let beforeSource;
 let afterSource;
 let selection = [];
+let stripes = [];
+let stripeStart;
+let editingMode = 'outline';
 const imageRequest = {before:0,after:0};
 const editorCanvas = $('#concept-canvas');
-function drawSelection() {
-  const ctx = editorCanvas.getContext('2d');
-  ctx.drawImage(beforeImage,0,0,editorCanvas.width,editorCanvas.height);
-  if (!selection.length) return;
+
+function pavementPath(ctx) {
   ctx.beginPath();
-  for (const [x,y] of selection) ctx.lineTo(x,y);
-  if (selection.length>=3) {
-    ctx.closePath();
-    ctx.fillStyle='rgba(131,225,252,.22)';
-    ctx.fill();
-  }
-  ctx.strokeStyle='#83e1fc';
-  ctx.lineWidth=3;
-  ctx.stroke();
-  for (const [x,y] of selection) {
+  selection.forEach(([x,y],i)=>i===0?ctx.moveTo(x,y):ctx.lineTo(x,y));
+  if (selection.length>=3) ctx.closePath();
+}
+function drawStripes(ctx, preview=false) {
+  ctx.lineCap = 'butt';
+  for (const stripe of stripes) {
+    ctx.lineWidth = stripe.width;
+    ctx.strokeStyle = stripe.color;
+    if (preview) ctx.lineWidth = Math.max(2, stripe.width);
     ctx.beginPath();
-    ctx.arc(x,y,5,0,Math.PI*2);
+    ctx.moveTo(...stripe.start);
+    ctx.lineTo(...stripe.end);
+    ctx.stroke();
+  }
+}
+function drawSelection() {
+  if (!beforeImage) return;
+  const ctx = editorCanvas.getContext('2d');
+  ctx.clearRect(0,0,editorCanvas.width,editorCanvas.height);
+  ctx.drawImage(beforeImage,0,0,editorCanvas.width,editorCanvas.height);
+  if (selection.length) {
+    pavementPath(ctx);
+    if (selection.length>=3) { ctx.fillStyle='rgba(131,225,252,.15)'; ctx.fill(); }
+    ctx.strokeStyle='#83e1fc';
+    ctx.lineWidth=3;
+    ctx.stroke();
+  }
+  drawStripes(ctx,true);
+  for (const point of [...selection,...(stripeStart?[stripeStart]:[])]) {
+    ctx.beginPath();
+    ctx.arc(...point,5,0,Math.PI*2);
     ctx.fillStyle='#fff';
     ctx.fill();
   }
@@ -1342,7 +1363,7 @@ function renderComparison() {
   $('#before-preview').src = beforeSource;
   $('#after-preview').src = afterSource;
 }
-async function photoChanged(event, key) {
+async function photoChanged(event,key) {
   const file = event.target.files[0];
   const status = $('#comparison-status');
   const id = ++imageRequest[key];
@@ -1351,6 +1372,9 @@ async function photoChanged(event, key) {
   if (key==='before') {
     beforeSource = undefined;
     beforeImage = undefined;
+    selection = [];
+    stripes = [];
+    stripeStart = undefined;
     $('#concept-editor').hidden = true;
   } else afterSource = undefined;
   renderComparison();
@@ -1364,7 +1388,7 @@ async function photoChanged(event, key) {
       beforeImage = image;
       editorCanvas.width = image.width;
       editorCanvas.height = image.height;
-      selection = [];
+      setConceptMode('outline');
       drawSelection();
       $('#concept-editor').hidden = false;
     } else afterSource = src;
@@ -1375,45 +1399,116 @@ async function photoChanged(event, key) {
 }
 $('#before-photo').onchange = event=>photoChanged(event,'before');
 $('#after-photo').onchange = event=>photoChanged(event,'after');
-editorCanvas.onclick = event=>{
+
+function setConceptMode(mode) {
+  editingMode = mode;
+  stripeStart = undefined;
+  $('#concept-outline').setAttribute('aria-pressed',String(mode==='outline'));
+  $('#concept-stripe').setAttribute('aria-pressed',String(mode==='stripe'));
+  $('#concept-instructions').textContent = mode==='outline'
+    ? 'Tap at least three corners around the asphalt. Follow the lot boundary and avoid curbs, grass, and vehicles.'
+    : 'Tap the two ends of each parking stripe. Use the color and width controls to match the photo.';
+  drawSelection();
+}
+$('#concept-outline').onclick = () => setConceptMode('outline');
+$('#concept-stripe').onclick = () => setConceptMode('stripe');
+editorCanvas.onclick = event => {
   if (!beforeImage) return;
   const bounds = editorCanvas.getBoundingClientRect();
-  selection.push([(event.clientX-bounds.left)*editorCanvas.width/bounds.width,(event.clientY-bounds.top)*editorCanvas.height/bounds.height]);
+  const point = [(event.clientX-bounds.left)*editorCanvas.width/bounds.width,
+    (event.clientY-bounds.top)*editorCanvas.height/bounds.height];
+  if (editingMode==='outline') selection.push(point);
+  else if (!stripeStart) stripeStart = point;
+  else {
+    stripes.push({start:stripeStart,end:point,color:$('#concept-paint').value,width:Number($('#concept-width').value)});
+    stripeStart = undefined;
+  }
   drawSelection();
 };
-$('#concept-clear').onclick = () => { selection = []; drawSelection(); };
+$('#concept-clear').onclick = () => {
+  selection = [];
+  stripes = [];
+  setConceptMode('outline');
+};
+$('#concept-undo').onclick = () => {
+  if (editingMode==='outline') selection.pop();
+  else if (stripeStart) stripeStart = undefined;
+  else stripes.pop();
+  drawSelection();
+};
+
+function coatPavement(ctx,width,height,restoreMarkings) {
+  const pixels = ctx.getImageData(0,0,width,height);
+  const data = pixels.data;
+  const luminance = new Uint8Array(width*height);
+  for (let p=0,i=0;i<data.length;i+=4,p++) {
+    luminance[p] = .213*data[i]+.715*data[i+1]+.072*data[i+2];
+  }
+  const sampleDistance = Math.max(3,Math.round(width/170));
+  for (let y=0;y<height;y++) {
+    for (let x=0;x<width;x++) {
+      const p = y*width+x;
+      const i = p*4;
+      const tone = luminance[p];
+      const red = data[i], green = data[i+1], blue = data[i+2];
+      let black = 10 + .19*tone;
+      if (restoreMarkings) {
+        const left = luminance[y*width+Math.max(0,x-sampleDistance)];
+        const right = luminance[y*width+Math.min(width-1,x+sampleDistance)];
+        const above = luminance[Math.max(0,y-sampleDistance)*width+x];
+        const below = luminance[Math.min(height-1,y+sampleDistance)*width+x];
+        const contrast = tone - Math.min(Math.max(left,right),Math.max(above,below));
+        const neutral = Math.max(red,green,blue)-Math.min(red,green,blue)<35;
+        const yellow = red>green*.94 && green>blue+22;
+        const strength = Math.max(0,Math.min(1,(contrast-18)/48,(tone-112)/62));
+        if (strength>0 && (neutral || yellow)) {
+          data[i] = black+(248-black)*strength;
+          data[i+1] = black+((yellow?210:247)-black)*strength;
+          data[i+2] = (black+3)+((yellow?70:243)-(black+3))*strength;
+          continue;
+        }
+      }
+      data[i] = black;
+      data[i+1] = black+1;
+      data[i+2] = black+3;
+    }
+  }
+  ctx.putImageData(pixels,0,0);
+}
 $('#concept-make').onclick = () => {
   if (!beforeImage || selection.length<3) {
     $('#comparison-status').textContent = 'Mark at least three pavement boundary points.';
     return;
   }
-  const canvas = node('canvas');
-  canvas.width = editorCanvas.width;
-  canvas.height = editorCanvas.height;
+  const canvas = document.createElement('canvas');
+  const coat = document.createElement('canvas');
+  canvas.width = coat.width = editorCanvas.width;
+  canvas.height = coat.height = editorCanvas.height;
   const ctx = canvas.getContext('2d');
+  const coatCtx = coat.getContext('2d',{willReadFrequently:true});
   ctx.drawImage(beforeImage,0,0);
+  coatCtx.drawImage(beforeImage,0,0);
+  coatPavement(coatCtx,coat.width,coat.height,$('#concept-existing').checked);
   ctx.save();
-  ctx.beginPath();
-  for (const [x,y] of selection) ctx.lineTo(x,y);
-  ctx.closePath();
+  pavementPath(ctx);
   ctx.clip();
-  ctx.fillStyle = 'rgba(16,21,27,.31)';
-  ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(coat,0,0);
+  drawStripes(ctx);
   ctx.restore();
-  const location = Math.round(canvas.height*.04);
-  const size = Math.max(12,Math.round(canvas.width*.024));
+  const inset = Math.max(8,Math.round(canvas.height*.035));
+  const size = Math.max(12,Math.round(canvas.width*.021));
   ctx.font = '700 '+size+'px sans-serif';
-  const label = 'SEALCOATING CONCEPT';
   ctx.textBaseline = 'top';
-  ctx.fillStyle = '#141c25';
-  ctx.fillRect(location,location,ctx.measureText(label).width+size,size*1.8);
-  ctx.fillStyle = '#fff';
-  ctx.fillText(label,location+size/2,location+size*.4);
+  const label = 'PAVEMENT CONCEPT';
+  ctx.fillStyle='#141c25';
+  ctx.fillRect(inset,inset,ctx.measureText(label).width+size,size*1.7);
+  ctx.fillStyle='#fff';
+  ctx.fillText(label,inset+size/2,inset+size*.35);
   afterSource = canvas.toDataURL('image/png');
   renderComparison();
   $('#download-concept').href = afterSource;
   $('#download-concept').hidden = false;
-  $('#comparison-status').textContent = 'Concept generated. Move the slider to compare.';
+  $('#comparison-status').textContent = 'Concept ready. Use the slider to compare'+(stripes.length?' · '+stripes.length+' traced striping lines.':'.');
 };
 $('#compare-slider').oninput = event=>{
   const reveal = Number(event.target.value);
